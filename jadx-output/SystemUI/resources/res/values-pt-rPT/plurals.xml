@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="one">Há %d dia</item>
+        <item quantity="many">%d days ago</item>
+        <item quantity="other">Há %d dias</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="one">Há %d min</item>
+        <item quantity="many">%d min ago</item>
+        <item quantity="other">Há %d min</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="one">Há %d ano</item>
+        <item quantity="many">%d yr ago</item>
+        <item quantity="other">Há %d anos</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Página %1$d de %2$d</item>
+        <item quantity="other">Página %1$d de %2$d</item>
+    </plurals>
+    <plurals name="flashback_support_app_unit">
+        <item quantity="one">%d aplicação</item>
+        <item quantity="other">%d aplicações</item>
+    </plurals>
+    <plurals name="keyguard_countdown_password_times">
+        <item quantity="one">Tente novamente em %d segundo</item>
+        <item quantity="other">Tente novamente em %d segundos</item>
+    </plurals>
+    <plurals name="keyguard_face_failed_attempts_countdown">
+        <item quantity="one">O desbloqueio facial não pode ser utilizado agora. Tente novamente em %d segundo.</item>
+        <item quantity="other">O desbloqueio facial não pode ser utilizado agora. Tente novamente em %d segundos.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_failed_attempts_countdown">
+        <item quantity="one">O desbloqueio por impressão digital ou facial não pode ser utilizado agora. Tente novamente em %d segundo.</item>
+        <item quantity="other">O desbloqueio por impressão digital ou facial não pode ser utilizado agora. Tente novamente em %d segundos.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_failed_attempts_countdown">
+        <item quantity="one">O desbloqueio por impressão digital não pode ser utilizado agora. Tente novamente em %d segundo.</item>
+        <item quantity="other">O desbloqueio por impressão digital não pode ser utilizado agora. Tente novamente em %d segundos.</item>
+    </plurals>
+    <plurals name="keyguard_olock_too_many_failed_attempts_countdown">
+        <item quantity="one">Tente novamente dentro de %d segundo</item>
+        <item quantity="other">Tente novamente dentro de %d segundos</item>
+    </plurals>
+    <plurals name="keyguard_password_failed_attempts_countdown">
+        <item quantity="one">Telefone bloqueado. Tente novamente em %d segundo.</item>
+        <item quantity="other">Telefone bloqueado. Tente novamente em %d segundos.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d nova notificação</item>
+        <item quantity="other">%d novas notificações</item>
+    </plurals>
+    <plurals name="new_notification_count">
+        <item quantity="one">%d notificação</item>
+        <item quantity="other">%d notificações</item>
+    </plurals>
+    <plurals name="notification_child_count">
+        <item quantity="one">%d notificação</item>
+        <item quantity="other">%d notificações</item>
+    </plurals>
+    <plurals name="notification_count_content">
+        <item quantity="one">Tem %1$d nova modificação no clone do sistema. Mudar para o clone para a visualizar.</item>
+        <item quantity="other">Tem %1$d novas notificações do clone do sistema. Mudar para o clone para as ver.</item>
+    </plurals>
+    <plurals name="notification_count_content_from_main">
+        <item quantity="one">Tem %1$d nova notificação do sistema principal. Mudar para o sistema principal para a ver.</item>
+        <item quantity="other">Tem %1$d novas notificações no sistema principal. Mudar para o sistema principal para as ver.</item>
+    </plurals>
+    <plurals name="notification_hidden_content">
+        <item quantity="one">%d notificação</item>
+        <item quantity="other">%d notificações</item>
+    </plurals>
+    <plurals name="oplus_qs_more_button_fgs_adaptation">
+        <item quantity="one">%d serviço ativo</item>
+        <item quantity="other">%d serviços ativos</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_notify_des">
+        <item quantity="one">O seu dispositivo entrará no modo de super poupança de energia em %d segundos. Só podem ser utilizadas várias aplicações e não é possível sair do modo manualmente. Sairá automaticamente depois de o dispositivo ser carregado até 2%%.</item>
+        <item quantity="other">O seu dispositivo entrará no modo de super poupança de energia em %d segundos. Só podem ser utilizadas várias aplicações e não é possível sair do modo manualmente. Sairá automaticamente depois de o dispositivo ser carregado até 2%%.</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_unlock_des">
+        <item quantity="one">O seu dispositivo entrará no modo de super poupança de energia em %d segundos. Só podem ser utilizadas várias aplicações e não é possível sair do modo manualmente. Sairá automaticamente depois de o dispositivo ser carregado até 2%%.</item>
+        <item quantity="other">O seu dispositivo entrará no modo de super poupança de energia em %d segundos. Só podem ser utilizadas várias aplicações e não é possível sair do modo manualmente. Sairá automaticamente depois de o dispositivo ser carregado até 2%%.</item>
+    </plurals>
+    <plurals name="qs_detail_hotspot_ap_device">
+        <item quantity="one">%s dispositivo ligado</item>
+        <item quantity="other">%s dispositivos ligados</item>
+    </plurals>
+    <plurals name="qs_hotspot_secondary_label_platform_devices">
+        <item quantity="one">%d dispositivo</item>
+        <item quantity="other">%d dispositivos</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d nova notificação</item>
+        <item quantity="other">%d novas notificações</item>
+    </plurals>
+</resources>

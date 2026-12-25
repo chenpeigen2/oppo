@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="one">Acum %d zi</item>
+        <item quantity="few">Acum %d zile</item>
+        <item quantity="other">Acum %d de zile</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="one">Acum %d minut</item>
+        <item quantity="few">Acum %d minute</item>
+        <item quantity="other">Acum %d de minute</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="one">Acum %d an</item>
+        <item quantity="few">Acum %d ani</item>
+        <item quantity="other">Acum %d de ani</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Pagina %1$d din %2$d</item>
+        <item quantity="few">Pagina %1$d din %2$d</item>
+        <item quantity="other">Pagina %1$d din %2$d</item>
+    </plurals>
+    <plurals name="flashback_support_app_unit">
+        <item quantity="one">%d aplicație</item>
+        <item quantity="few">%d aplicații</item>
+        <item quantity="other">%d aplicații</item>
+    </plurals>
+    <plurals name="keyguard_countdown_password_times">
+        <item quantity="one">Încercați din nou peste %d s</item>
+        <item quantity="few">Încercați din nou peste %d secunde</item>
+        <item quantity="other">Încercați din nou peste %d de secunde</item>
+    </plurals>
+    <plurals name="keyguard_face_failed_attempts_countdown">
+        <item quantity="one">Deblocarea facială nu se poate utiliza acum. Încercați din nou peste %d s.</item>
+        <item quantity="few">Deblocarea facială nu se poate utiliza acum. Încercați din nou peste %d secunde.</item>
+        <item quantity="other">Deblocarea facială nu se poate utiliza acum. Încercați din nou peste %d de secunde.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_failed_attempts_countdown">
+        <item quantity="one">Deblocarea cu amprenta și Deblocarea facială nu se pot utiliza acum. Încercați din nou peste %d s.</item>
+        <item quantity="few">Deblocarea cu amprenta și Deblocarea facială nu se pot utiliza acum. Încercați din nou peste %d secunde.</item>
+        <item quantity="other">Deblocarea cu amprenta și Deblocarea facială nu se pot utiliza acum. Încercați din nou peste %d de secunde.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_failed_attempts_countdown">
+        <item quantity="one">Deblocarea cu amprentă nu se poate utiliza acum. Încercați din nou peste %d s.</item>
+        <item quantity="few">Deblocarea cu amprentă nu se poate utiliza acum. Încercați din nou peste %d secunde.</item>
+        <item quantity="other">Deblocarea cu amprentă nu se poate utiliza acum. Încercați din nou peste %d de secunde.</item>
+    </plurals>
+    <plurals name="keyguard_olock_too_many_failed_attempts_countdown">
+        <item quantity="one">Încercați din nou peste %d secundă</item>
+        <item quantity="few">Încercați din nou peste %d secunde</item>
+        <item quantity="other">Încercați din nou peste %d de secunde</item>
+    </plurals>
+    <plurals name="keyguard_password_failed_attempts_countdown">
+        <item quantity="one">Telefon blocat. Încercați din nou peste %d s.</item>
+        <item quantity="few">Telefon blocat. Încercați din nou peste %d secunde.</item>
+        <item quantity="other">Telefon blocat. Încercați din nou peste %d de secunde.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d notificare nouă</item>
+        <item quantity="few">%d notificări noi</item>
+        <item quantity="other">%d de notificări noi</item>
+    </plurals>
+    <plurals name="new_notification_count">
+        <item quantity="one">%d notificare</item>
+        <item quantity="few">%d notificări</item>
+        <item quantity="other">%d de notificări</item>
+    </plurals>
+    <plurals name="notification_child_count">
+        <item quantity="one">%d notificare</item>
+        <item quantity="few">%d notificări</item>
+        <item quantity="other">%d de notificări</item>
+    </plurals>
+    <plurals name="notification_count_content">
+        <item quantity="one">Aveți %1$d notificare nouă de la sistemul clonă. Comutați la clonă pentru a o afișa.</item>
+        <item quantity="few">Aveți %1$d notificări noi de la sistemul clonă. Comutați la clonă pentru a le vizualiza.</item>
+        <item quantity="other">Aveți %1$d notificări noi de la sistemul clonă. Comutați la clonă pentru a le afișa.</item>
+    </plurals>
+    <plurals name="notification_count_content_from_main">
+        <item quantity="one">Aveți %1$d notificare nouă de la sistemul principal. Comutați la sistemul principal pentru a o afișa.</item>
+        <item quantity="few">Aveți %1$d notificări noi de la sistemul principal. Comutați la sistemul principal pentru a le vizualiza.</item>
+        <item quantity="other">Aveți %1$d notificări noi de la sistemul principal. Comutați la sistemul principal pentru a le afișa.</item>
+    </plurals>
+    <plurals name="notification_hidden_content">
+        <item quantity="one">%d notificare</item>
+        <item quantity="few">%d notificări</item>
+        <item quantity="other">%d de notificări</item>
+    </plurals>
+    <plurals name="oplus_qs_more_button_fgs_adaptation">
+        <item quantity="one">%d serviciu activ</item>
+        <item quantity="few">%d servicii active</item>
+        <item quantity="other">%d de servicii active</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_notify_des">
+        <item quantity="one">Dispozitivul va intra în modul Super economisire energie în %d secunde. Pot fi utilizate doar câteva aplicații și nu puteți ieși manual din acest mod. Se va ieși automat din acest mod după ce dispozitivul a fost încărcat la 2%%.</item>
+        <item quantity="few">Dispozitivul va intra în modul Super economisire energie în %d secunde. Pot fi utilizate doar câteva aplicații și nu puteți ieși manual din acest mod. Se va ieși automat din acest mod după ce dispozitivul a fost încărcat la 2%%.</item>
+        <item quantity="other">Dispozitivul va intra în modul Super economisire energie în %d secunde. Pot fi utilizate doar câteva aplicații și nu puteți ieși manual din acest mod. Se va ieși automat din acest mod după ce dispozitivul a fost încărcat la 2%%.</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_unlock_des">
+        <item quantity="one">Dispozitivul va intra în modul Super economisire energie în %d secunde. Pot fi utilizate doar câteva aplicații și nu puteți ieși manual din acest mod. Se va ieși automat din acest mod după ce dispozitivul a fost încărcat la 2%%.</item>
+        <item quantity="few">Dispozitivul va intra în modul Super economisire energie în %d secunde. Pot fi utilizate doar câteva aplicații și nu puteți ieși manual din acest mod. Se va ieși automat din acest mod după ce dispozitivul a fost încărcat la 2%%.</item>
+        <item quantity="other">Dispozitivul va intra în modul Super economisire energie în %d secunde. Pot fi utilizate doar câteva aplicații și nu puteți ieși manual din acest mod. Se va ieși automat din acest mod după ce dispozitivul a fost încărcat la 2%%.</item>
+    </plurals>
+    <plurals name="qs_detail_hotspot_ap_device">
+        <item quantity="one">%s dispozitiv conectat</item>
+        <item quantity="few">%s dispozitive conectate</item>
+        <item quantity="other">%s dispozitive conectate</item>
+    </plurals>
+    <plurals name="qs_hotspot_secondary_label_platform_devices">
+        <item quantity="one">%d dispozitiv</item>
+        <item quantity="few">%d dispozitive</item>
+        <item quantity="other">%d dispozitive</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d notificare nouă</item>
+        <item quantity="few">%d notificări noi</item>
+        <item quantity="other">%d notificări noi</item>
+    </plurals>
+</resources>

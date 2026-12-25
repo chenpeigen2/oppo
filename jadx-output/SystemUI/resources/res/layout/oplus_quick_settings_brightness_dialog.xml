@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_gravity="top|center_horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="@dimen/qs_brightness_mirror_side_padding"
+    style="@style/BrightnessDialogContainer">
+    <com.oplus.systemui.qs.widget.OplusToggleSliderView
+        android:gravity="center_vertical"
+        android:layout_gravity="center_vertical"
+        android:id="@+id/brightness_slider"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/qs_brightness_slider_bar_height_simple_mode"
+        android:contentDescription="@string/accessibility_brightness"
+        android:importantForAccessibility="no"/>
+</LinearLayout>

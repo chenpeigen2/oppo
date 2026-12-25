@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="coui_bottom_sheet_bg_bottom_corner_radius">0dp</dimen>
+    <dimen name="coui_full_page_statement_button_width">280dp</dimen>
+    <dimen name="coui_larger_btn_width">320dp</dimen>
+    <dimen name="layout_grid_margin_small">24dp</dimen>
+    <dimen name="shade_panel_margin_horizontal">24dp</dimen>
+    <dimen name="shade_panel_width">412dp</dimen>
+    <dimen name="sud_glif_expressive_footer_bar_padding_end">24dp</dimen>
+    <dimen name="sud_glif_expressive_footer_bar_padding_start">4dp</dimen>
+</resources>

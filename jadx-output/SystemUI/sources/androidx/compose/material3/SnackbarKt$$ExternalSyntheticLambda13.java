@@ -1,0 +1,54 @@
+package androidx.compose.material3;
+
+import androidx.compose.material3.internal.Icons$Filled;
+import androidx.compose.runtime.Composer;
+import androidx.compose.runtime.ComposerKt;
+import androidx.compose.ui.Modifier;
+import kotlin.Unit;
+import kotlin.jvm.functions.Function2;
+
+/* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+/* loaded from: classes5.dex */
+public final /* synthetic */ class SnackbarKt$$ExternalSyntheticLambda13 implements Function2 {
+    public final /* synthetic */ int $r8$classId;
+    public /* synthetic */ String f$0;
+
+    @Override // kotlin.jvm.functions.Function2
+    public final Object invoke(Object obj, Object obj2) {
+        switch (this.$r8$classId) {
+            case 0:
+                String str = this.f$0;
+                Composer composer = (Composer) obj;
+                int iIntValue = ((Integer) obj2).intValue();
+                if (composer.shouldExecute((iIntValue & 3) != 2, iIntValue & 1)) {
+                    if (ComposerKt.isTraceInProgress()) {
+                        ComposerKt.traceEventStart(-132223210, iIntValue, -1, "androidx.compose.material3.Snackbar.<anonymous>.<anonymous>.<anonymous> (Snackbar.kt:254)");
+                    }
+                    TextKt.m1734TextNvy7gAk(str, null, 0L, null, 0L, null, null, null, 0L, null, null, 0L, 0, false, 0, 0, null, null, composer, 0, 0, 262142);
+                    if (ComposerKt.isTraceInProgress()) {
+                        ComposerKt.traceEventEnd();
+                    }
+                } else {
+                    composer.skipToGroupEnd();
+                }
+                break;
+            default:
+                String str2 = this.f$0;
+                Composer composer2 = (Composer) obj;
+                int iIntValue2 = ((Integer) obj2).intValue();
+                if (composer2.shouldExecute((iIntValue2 & 3) != 2, iIntValue2 & 1)) {
+                    if (ComposerKt.isTraceInProgress()) {
+                        ComposerKt.traceEventStart(1306131274, iIntValue2, -1, "androidx.compose.material3.Snackbar.<anonymous>.<anonymous>.<anonymous> (Snackbar.kt:260)");
+                    }
+                    IconKt.m1372Iconww6aTOc(Icons$Filled.INSTANCE.getClose$material3(), str2, (Modifier) null, 0L, composer2, 0, 12);
+                    if (ComposerKt.isTraceInProgress()) {
+                        ComposerKt.traceEventEnd();
+                    }
+                } else {
+                    composer2.skipToGroupEnd();
+                }
+                break;
+        }
+        return Unit.INSTANCE;
+    }
+}

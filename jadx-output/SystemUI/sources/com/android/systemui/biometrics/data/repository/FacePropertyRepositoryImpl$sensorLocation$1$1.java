@@ -1,0 +1,63 @@
+package com.android.systemui.biometrics.data.repository;
+
+import android.graphics.Point;
+import android.util.RotationUtils;
+import android.util.Size;
+import com.android.systemui.display.shared.model.DisplayRotation;
+import com.android.systemui.display.shared.model.DisplayRotationKt;
+import kotlin.ResultKt;
+import kotlin.Unit;
+import kotlin.coroutines.Continuation;
+import kotlin.coroutines.intrinsics.IntrinsicsKt__IntrinsicsKt;
+import kotlin.coroutines.jvm.internal.SuspendLambda;
+import kotlin.jvm.functions.Function5;
+import okio.Path$$ExternalSyntheticBUOutline0;
+
+/* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+/* loaded from: classes3.dex */
+final class FacePropertyRepositoryImpl$sensorLocation$1$1 extends SuspendLambda implements Function5 {
+    /* synthetic */ float F$0;
+    /* synthetic */ Object L$0;
+    /* synthetic */ Object L$1;
+    /* synthetic */ Object L$2;
+    int label;
+    final /* synthetic */ FacePropertyRepositoryImpl this$0;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public FacePropertyRepositoryImpl$sensorLocation$1$1(FacePropertyRepositoryImpl facePropertyRepositoryImpl, Continuation continuation) {
+        super(5, continuation);
+        this.this$0 = facePropertyRepositoryImpl;
+    }
+
+    @Override // kotlin.jvm.functions.Function5
+    public final Object invoke(Object obj, Object obj2, Object obj3, Object obj4, Object obj5) {
+        float fFloatValue = ((Number) obj4).floatValue();
+        FacePropertyRepositoryImpl$sensorLocation$1$1 facePropertyRepositoryImpl$sensorLocation$1$1 = new FacePropertyRepositoryImpl$sensorLocation$1$1(this.this$0, (Continuation) obj5);
+        facePropertyRepositoryImpl$sensorLocation$1$1.L$0 = (Point) obj;
+        facePropertyRepositoryImpl$sensorLocation$1$1.L$1 = (DisplayRotation) obj2;
+        facePropertyRepositoryImpl$sensorLocation$1$1.L$2 = (Size) obj3;
+        facePropertyRepositoryImpl$sensorLocation$1$1.F$0 = fFloatValue;
+        return facePropertyRepositoryImpl$sensorLocation$1$1.invokeSuspend(Unit.INSTANCE);
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Object invokeSuspend(Object obj) {
+        Point point = (Point) this.L$0;
+        DisplayRotation displayRotation = (DisplayRotation) this.L$1;
+        Size size = (Size) this.L$2;
+        float f = this.F$0;
+        IntrinsicsKt__IntrinsicsKt.getCOROUTINE_SUSPENDED();
+        if (this.label != 0) {
+            Path$$ExternalSyntheticBUOutline0.m$1("call to 'resume' before 'invoke' with coroutine");
+            return null;
+        }
+        ResultKt.throwOnFailure(obj);
+        this.this$0.getClass();
+        if (point == null) {
+            return null;
+        }
+        Point point2 = new Point((int) (point.x * f), (int) (point.y * f));
+        RotationUtils.rotatePoint(point2, DisplayRotationKt.toRotation(displayRotation), size.getWidth(), size.getHeight());
+        return point2;
+    }
+}

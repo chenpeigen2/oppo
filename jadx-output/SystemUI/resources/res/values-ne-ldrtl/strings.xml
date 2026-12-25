@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dual_shade_educational_tooltip_notifs">नोटिफिकेसनहरू खोल्न सिरानको दायाँतिरबाट तलतिर स्वाइप गर्नुहोस्</string>
+    <string name="dual_shade_educational_tooltip_qs">द्रुत सेटिङ खोल्न सिरानको बायाँतिरबाट तलतिर स्वाइप गर्नुहोस्</string>
+</resources>

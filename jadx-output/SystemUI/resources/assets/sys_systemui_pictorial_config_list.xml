@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (C) 2020 The Oplus product
+  ~ the config file define the pictorial app list
+  ~ it work with switching the pictorial app
+  ~ pkg:the pictorial app's package
+  ~ id:what app is work
+  ~ style:what style selected
+  ~ enable:it work on new app;make the pictorial app enbale,the file,only one app is enable
+  ~ clear:it work on old app;when the new app working , previous app will clear or not
+  ~ tips:it work on new app;it will show pictorlail tips or not
+  -->
+<filter-conf>
+    <version>1.0.0</version>
+    <filter-name>pictorial_config_list</filter-name>
+    <config>
+        <app>
+            <id>1</id>
+            <style>2</style>
+            <pkg>com.haokan.pictorial</pkg>
+            <enable>false</enable>
+            <clear>false</clear>
+            <tips>true</tips>
+        </app>
+        <app>
+            <id>2</id>
+            <pkg>com.glance.internet</pkg>
+            <enable>false</enable>
+            <clear>false</clear>
+            <tips>true</tips>
+            <style>1</style>
+            <buried>true</buried>
+        </app>
+        <app>
+            <pkg>com.heytap.pictorial</pkg>
+            <enable>false</enable>
+            <clear>false</clear>
+            <tips>false</tips>
+        </app>
+        <app>
+            <pkg>com.mashanghui.app</pkg>
+            <enable>false</enable>
+            <clear>false</clear>
+            <tips>true</tips>
+        </app>
+        <app>
+            <id>3</id>
+            <style>3</style>
+            <pkg>com.taboola.scoop</pkg>
+            <enable>false</enable>
+            <clear>false</clear>
+            <tips>true</tips>
+        </app>
+        <app>
+            <id>4</id>
+            <pkg>com.glance.lockscreenOp</pkg>
+            <enable>false</enable>
+            <clear>false</clear>
+            <tips>true</tips>
+            <style>4</style>
+            <buried>true</buried>
+        </app>
+    </config>
+</filter-conf>

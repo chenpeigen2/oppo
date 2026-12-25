@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="battery_options">
+        <item>དུས་རྟག་ཏུ་བརྒྱ་ཆ་ནང་འགྲེམ་སྟོན་བྱ།</item>
+        <item>གློག་གསོག་བྱེད་སྐབས་གློག་རྫས་གློག་ཁུངས་ཀྱི་བརྒྱ་ཆ་འགྲེམ་སྟོན་བྱ། (ཐོག་མ་ནས་ཡོད་པ།)</item>
+        <item>རྟགས་རིས་འདི་འགྲེམ་སྟོན་མི་བྱ།</item>
+    </array>
+    <array name="clock_options">
+        <item>འགྲེམ་སྟོན་བྱེད་པའི་ཆུ་ཚོད། སྐར་མ་དང་སྐར་ཆ།</item>
+        <item>འགྲེམ་སྟོན་བྱེད་པའི་ཆུ་ཚོད་དང་སྐར་མ། (ཐོག་མ་ནས་ཡོད་པ།)</item>
+        <item>རྟགས་རིས་འདི་འགྲེམ་སྟོན་མི་བྱ།</item>
+    </array>
+    <array name="nav_bar_layouts">
+        <item>རྒྱུན་ལྡན།</item>
+        <item>གཅེས་བསྡུས།</item>
+        <item>གཡོན་དུ་འཇོག</item>
+        <item>གཡས་སུ་འཇོག</item>
+    </array>
+</resources>

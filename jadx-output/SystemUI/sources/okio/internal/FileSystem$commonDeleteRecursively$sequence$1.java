@@ -1,0 +1,68 @@
+package okio.internal;
+
+import kotlin.ResultKt;
+import kotlin.Unit;
+import kotlin.collections.ArrayDeque;
+import kotlin.coroutines.Continuation;
+import kotlin.coroutines.intrinsics.IntrinsicsKt__IntrinsicsKt;
+import kotlin.coroutines.jvm.internal.RestrictedSuspendLambda;
+import kotlin.coroutines.jvm.internal.SpillingKt;
+import kotlin.jvm.functions.Function2;
+import kotlin.sequences.SequenceScope;
+import okio.FileSystem;
+import okio.Path;
+import okio.Path$$ExternalSyntheticBUOutline0;
+
+/* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+/* renamed from: okio.internal.-FileSystem$commonDeleteRecursively$sequence$1, reason: invalid class name */
+/* loaded from: classes8.dex */
+final class FileSystem$commonDeleteRecursively$sequence$1 extends RestrictedSuspendLambda implements Function2 {
+    final /* synthetic */ Path $fileOrDirectory;
+    final /* synthetic */ FileSystem $this_commonDeleteRecursively;
+    private /* synthetic */ Object L$0;
+    int label;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public FileSystem$commonDeleteRecursively$sequence$1(FileSystem fileSystem, Path path, Continuation continuation) {
+        super(2, continuation);
+        this.$this_commonDeleteRecursively = fileSystem;
+        this.$fileOrDirectory = path;
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Continuation create(Object obj, Continuation continuation) {
+        FileSystem$commonDeleteRecursively$sequence$1 fileSystem$commonDeleteRecursively$sequence$1 = new FileSystem$commonDeleteRecursively$sequence$1(this.$this_commonDeleteRecursively, this.$fileOrDirectory, continuation);
+        fileSystem$commonDeleteRecursively$sequence$1.L$0 = obj;
+        return fileSystem$commonDeleteRecursively$sequence$1;
+    }
+
+    @Override // kotlin.jvm.functions.Function2
+    public final Object invoke(Object obj, Object obj2) {
+        return ((FileSystem$commonDeleteRecursively$sequence$1) create((SequenceScope) obj, (Continuation) obj2)).invokeSuspend(Unit.INSTANCE);
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Object invokeSuspend(Object obj) {
+        SequenceScope sequenceScope = (SequenceScope) this.L$0;
+        Object coroutine_suspended = IntrinsicsKt__IntrinsicsKt.getCOROUTINE_SUSPENDED();
+        int i = this.label;
+        if (i == 0) {
+            ResultKt.throwOnFailure(obj);
+            FileSystem fileSystem = this.$this_commonDeleteRecursively;
+            ArrayDeque arrayDeque = new ArrayDeque();
+            Path path = this.$fileOrDirectory;
+            this.L$0 = SpillingKt.nullOutSpilledVariable(sequenceScope);
+            this.label = 1;
+            if (FileSystem.collectRecursively(sequenceScope, fileSystem, arrayDeque, path, false, true, this) == coroutine_suspended) {
+                return coroutine_suspended;
+            }
+        } else {
+            if (i != 1) {
+                Path$$ExternalSyntheticBUOutline0.m$1("call to 'resume' before 'invoke' with coroutine");
+                return null;
+            }
+            ResultKt.throwOnFailure(obj);
+        }
+        return Unit.INSTANCE;
+    }
+}

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="sku_pad_password_kbd_qwerty_bottom_verticalGap">9dp</dimen>
+    <dimen name="sku_pad_password_kbd_symbols_bottom_verticalGap">9dp</dimen>
+</resources>

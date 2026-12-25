@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@drawable/kgd_fingerprint*,@drawable/kgd_onscreen_fingerprint*,@drawable/kgd_osfingerprint*,@drawable/padlock_unlock_anim*,@drawable/padlock_lock_anim*,@drawable/faceunlock_padlock_to_face_anim*,@drawable/faceunlock_face_to_padlock*,@drawable/faceunlock_face_to_unlock*,@drawable/faceunlock_failed_anim*,@drawable/faceunlock_detecting_anim*,@drawable/kgd_wired_charging*,
+        @drawable/commonscanunlock_detecting_anim*,@drawable/commonscanunlock_failed_anim*,@drawable/commonscanunlock_scan_to_padlock_anim*,
+        @drawable/palmunlock_detecting_anim*,@drawable/palmunlock_failed_anim*,@drawable/palmunlock_palm_to_padlock_anim*,
+        @layout/notification_full_screen_*,@drawable/fullscreen_banner_*,@drawable/simple_banner_*,@drawable/notification_simple_banner_*,
+        @layout/notification_envelope_*,@drawable/envelope_*,@drawable/notification_envelope_*,
+        @xml/accessoryservic*,
+        @xml/onet_dbs_subscriber*,
+        @style/*coui*,@style/*COUI*,
+        @drawable/status_nodevice_card_bg_inactive,@drawable/status_rectangle_card_bg_active,
+        @drawable/status_rectangle_card_bg_inactive,@drawable/status_square_card_bg_active,
+        @drawable/status_square_card_bg_inactive,
+        @drawable/status_qs_device_classic_pattern_container_bg,
+        @drawable/status_qs_device_classic_rectangle_card_bg_active,
+        @drawable/status_qs_device_classic_rectangle_card_bg_inactive,
+        @color/status_qs_device_charging_image_color,
+        @color/status_qs_device_charging_image_color_under,
+        @drawable/systemui_icon,
+        @drawable/affordance_add_new,
+        @drawable/affordance_add_icon,
+        @string/affordance_settings_none,
+        @string/affordance_settings_pictorial,
+        @string/default_app_dialer_and_incall"
+    />
+

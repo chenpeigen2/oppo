@@ -1,0 +1,2125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    android:sharedUserId="android.uid.systemui"
+    android:versionCode="179902"
+    android:versionName="17.99.02.1020"
+    android:compileSdkVersion="37"
+    android:compileSdkVersionCodename="17"
+    coreApp="true"
+    package="com.android.systemui"
+    platformBuildVersionCode="37"
+    platformBuildVersionName="17">
+    <uses-sdk
+        android:minSdkVersion="37"
+        android:targetSdkVersion="37"/>
+    <uses-permission android:name="android.permission.MANAGE_ROLE_HOLDERS"/>
+    <uses-permission android:name="android.permission.MANAGE_USB"/>
+    <uses-permission android:name="android.permission.USE_BIOMETRIC_INTERNAL"/>
+    <uses-permission android:name="com.oplus.permission.safe.CAMERA"/>
+    <uses-permission android:name="com.oplus.permission.safe.FINGERPRINT"/>
+    <uses-permission android:name="android.permission.CONTROL_DEVICE_STATE"/>
+    <uses-permission android:name="com.oplus.permission.safe.KEY_EVENT"/>
+    <uses-permission android:name="com.oplus.healthservice.permission.STEP_PROVIDER"/>
+    <uses-permission android:name="com.oplus.permission.safe.READ_COMMON"/>
+    <uses-permission android:name="com.oplus.permission.safe.PHONE"/>
+    <uses-permission android:name="com.oplus.permission.safe.PHONE"/>
+    <uses-permission android:name="heytap.speechassist.permission.ACTIVATE_SPEECH_ASSIST"/>
+    <uses-permission android:name="android.permission.WRITE_APN_SETTINGS"/>
+    <uses-permission android:name="com.oplus.permission.devicecase.ACCESS"/>
+    <uses-permission android:name="com.oplus.permission.safe.WINDOW"/>
+    <uses-permission android:name="android.permission.INTERNAL_SYSTEM_WINDOW"/>
+    <uses-permission android:name="android.permission.TURN_SCREEN_ON"/>
+    <permission
+        android:name="com.oplus.systemui.permission.PANEL_STATE"
+        android:protectionLevel="signature"/>
+    <uses-permission android:name="com.aiunit.aon.aidlservice.permission.ACCESS_SERVICE"/>
+    <uses-permission android:name="com.safe.permission.provider"/>
+    <uses-permission android:name="com.oplus.permission.safe.SAU"/>
+    <uses-permission android:name="oplus.permission.safe.UPDATE"/>
+    <uses-permission android:name="com.oplus.permission.safe.ASSISTANT"/>
+    <uses-permission android:name="com.oplus.permission.safe.CONNECTIVITY"/>
+    <uses-permission android:name="com.oplus.findmyphone.permission.SEND_KEYGUARD_UNLOCK"/>
+    <uses-permission android:name="android.permission.MANAGE_FINGERPRINT"/>
+    <uses-permission android:name="com.oplus.permission.safe.PROTECT"/>
+    <uses-permission android:name="com.oplus.permission.safe.AI_APP"/>
+    <uses-permission android:name="com.oppo.permission.safe.SECURITY"/>
+    <uses-permission android:name="android.permission.BIND_TRUST_AGENT"/>
+    <uses-permission android:name="android.permission.PROVIDE_TRUST_AGENT"/>
+    <uses-permission android:name="com.heytap.accessory.permission.ACCESSORY_FRAMEWORK"/>
+    <uses-permission android:name="android.permission.LAUNCH_OPLUS_MEDIA_CONTROLLER"/>
+    <uses-permission android:name="com.oplus.seedlingservice.permission.BASE_SERVICE"/>
+    <permission
+        android:name="com.oplus.permission.notifictionmanager.BADGE_READ"
+        android:protectionLevel="signatureOrSystem"/>
+    <permission
+        android:name="com.oplus.systemui.media.permission.BACK_STAGE_MEDIA_PROJECTION"
+        android:protectionLevel="signatureOrSystem"/>
+    <uses-permission android:name="com.oplus.permission.safe.SATELLITE_COMMUNICATION"/>
+    <uses-permission android:name="com.oplus.permission.safe.SETTINGS"/>
+    <uses-permission android:name="oppo.permission.OPPO_COMPONENT_SAFE"/>
+    <uses-permission android:name="oplus.permission.OPLUS_COMPONENT_SAFE"/>
+    <uses-permission android:name="com.oplus.permission.safe.SECURITY"/>
+    <uses-permission android:name="com.oplus.permission.safe.POWER"/>
+    <uses-permission android:name="android.permission.SET_WALLPAPER_COMPONENT"/>
+    <uses-permission android:name="android.permission.HARDWARE_TEST"/>
+    <uses-permission android:name="com.oplus.permission.wallpaper.WALLPAPER_UPDATE"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.READ_WALLPAPER_INTERNAL"/>
+    <uses-permission android:name="com.oplus.permission.safe.FACE"/>
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <uses-permission android:name="android.permission.MANAGE_TOAST_RATE_LIMITING"/>
+    <uses-permission android:name="com.oplus.permission.safe.MEDIA"/>
+    <uses-permission android:name="com.oplus.permission.safe.PRIVATE"/>
+    <uses-permission android:name="com.oplus.camera.permission.ENTRY_PROVIDER"/>
+    <uses-permission android:name="com.oplus.permission.safe.BLUETOOTH"/>
+    <uses-permission android:name="com.oplus.permission.safe.APP_MANAGER"/>
+    <uses-permission android:name="com.oplus.screenrecorder.permission.LAUNCH_SERVICE"/>
+    <permission
+        android:name="com.oplus.permission.KEY_MAGIC_SERVICE"
+        android:protectionLevel="signatureOrSystem"/>
+    <queries>
+        <package android:name="com.oplus.framework.network.drs"/>
+        <package android:name="com.oplus.statistics.rom"/>
+        <package android:name="com.nearme.statistics.rom"/>
+        <intent>
+            <action android:name="android.intent.action.CREATE_NOTE"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.TTS_SERVICE"/>
+        </intent>
+        <intent>
+            <action android:name="com.android.setupwizard.action.PARTNER_CUSTOMIZATION"/>
+        </intent>
+        <intent>
+            <action android:name="com.google.android.setupcompat.restore.restoreprogress.RESTORE_PROGRESS_SERVICE_ACTION"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.MAIN"/>
+        </intent>
+        <package android:name="com.coloros.ocrscanner"/>
+        <package android:name="com.motricity.verizon.ssoengine"/>
+        <package android:name="com.verizon.loginengine.unbranded"/>
+        <package android:name="com.verizon.mips.services"/>
+        <package android:name="com.oplus.synergy"/>
+        <package android:name="com.oplus.linker"/>
+        <package android:name="com.heytap.accessory"/>
+        <package android:name="com.heytap.mydevices"/>
+        <package android:name="com.coloros.assistantscreen"/>
+        <package android:name="com.oplus.metis"/>
+        <package android:name="com.oplus.pantanal.ums"/>
+        <package android:name="com.oplus.utrace.agent"/>
+        <provider
+            android:name="androidx.car.app.connection.provider"
+            android:authorities="androidx.car.app.connection"/>
+    </queries>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <permission
+        android:name="com.oplus.systemui.plugins.qs.permission.RESET_QS_LAYOUT"
+        android:protectionLevel="signatureOrSystem"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.STORAGE_INTERNAL"/>
+    <uses-permission android:name="android.permission.WRITE_MEDIA_STORAGE"/>
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.INJECT_EVENTS"/>
+    <uses-permission android:name="android.permission.MODIFY_TOUCH_MODE_STATE"/>
+    <uses-permission android:name="android.permission.DUMP"/>
+    <uses-permission android:name="android.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="android.permission.READ_DEVICE_CONFIG"/>
+    <uses-permission android:name="android.permission.READ_DEVICE_CONFIG"/>
+    <uses-permission android:name="android.permission.STATUS_BAR_SERVICE"/>
+    <uses-permission android:name="android.permission.STATUS_BAR"/>
+    <uses-permission android:name="android.permission.EXPAND_STATUS_BAR"/>
+    <uses-permission android:name="android.permission.REMOTE_AUDIO_PLAYBACK"/>
+    <uses-permission android:name="android.permission.MANAGE_USERS"/>
+    <uses-permission android:name="android.permission.READ_PROFILE"/>
+    <uses-permission android:name="android.permission.READ_CONTACTS"/>
+    <uses-permission android:name="android.permission.CONFIGURE_WIFI_DISPLAY"/>
+    <uses-permission android:name="android.permission.CONFIGURE_WIFI_DISPLAY"/>
+    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS"/>
+    <uses-permission android:name="android.permission.GET_APP_OPS_STATS"/>
+    <uses-permission android:name="android.permission.USE_RESERVED_DISK"/>
+    <uses-permission android:name="android.permission.MANAGE_CONTENT_SUGGESTIONS"/>
+    <uses-permission android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN"/>
+    <uses-permission
+        android:name="android.permission.BLUETOOTH_ADVERTISE"
+        android:usesPermissionFlags="neverForLocation"/>
+    <uses-permission
+        android:name="android.permission.BLUETOOTH_CONNECT"
+        android:usesPermissionFlags="neverForLocation"/>
+    <uses-permission
+        android:name="android.permission.BLUETOOTH_SCAN"
+        android:usesPermissionFlags="neverForLocation"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_PRIVILEGED"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.READ_PRIVILEGED_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.READ_PRECISE_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.OVERRIDE_WIFI_CONFIG"/>
+    <uses-permission android:name="android.permission.MANAGE_NETWORK_POLICY"/>
+    <uses-permission android:name="android.permission.OBSERVE_NETWORK_POLICY"/>
+    <uses-permission android:name="android.permission.NETWORK_SETTINGS"/>
+    <uses-permission android:name="android.permission.TETHER_PRIVILEGED"/>
+    <uses-permission android:name="android.permission.READ_NETWORK_USAGE_HISTORY"/>
+    <uses-permission android:name="android.permission.REQUEST_NETWORK_SCORES"/>
+    <uses-permission android:name="android.permission.CONTROL_VPN"/>
+    <uses-permission android:name="android.permission.PEERS_MAC_ADDRESS"/>
+    <uses-permission android:name="android.permission.READ_WIFI_CREDENTIAL"/>
+    <uses-permission android:name="android.permission.LOCATION_HARDWARE"/>
+    <uses-permission android:name="android.permission.NETWORK_FACTORY"/>
+    <uses-permission android:name="android.permission.SATELLITE_COMMUNICATION"/>
+    <uses-permission android:name="android.permission.CONTROL_DISPLAY_BRIGHTNESS"/>
+    <uses-permission android:name="android.permission.DEVICE_POWER"/>
+    <uses-permission android:name="android.permission.MOUNT_UNMOUNT_FILESYSTEMS"/>
+    <uses-permission android:name="android.permission.MASTER_CLEAR"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.VIBRATE_SYSTEM_CONSTANTS"/>
+    <uses-permission android:name="android.permission.MANAGE_SENSOR_PRIVACY"/>
+    <uses-permission android:name="android.permission.OBSERVE_SENSOR_PRIVACY"/>
+    <uses-permission android:name="android.permission.ACCESS_AMBIENT_CONTEXT_EVENT"/>
+    <uses-permission android:name="android.permission.REAL_GET_TASKS"/>
+    <uses-permission android:name="android.permission.GET_DETAILED_TASKS"/>
+    <uses-permission android:name="android.permission.REORDER_TASKS"/>
+    <uses-permission android:name="android.permission.REMOVE_TASKS"/>
+    <uses-permission android:name="android.permission.STOP_APP_SWITCHES"/>
+    <uses-permission android:name="android.permission.SET_SCREEN_COMPATIBILITY"/>
+    <uses-permission android:name="android.permission.START_ANY_ACTIVITY"/>
+    <uses-permission android:name="android.permission.START_ACTIVITIES_FROM_BACKGROUND"/>
+    <uses-permission android:name="android.permission.INTERACT_ACROSS_USERS"/>
+    <uses-permission android:name="android.permission.INTERACT_ACROSS_USERS_FULL"/>
+    <uses-permission android:name="android.permission.GET_TOP_ACTIVITY_INFO"/>
+    <uses-permission android:name="android.permission.MANAGE_ACTIVITY_TASKS"/>
+    <uses-permission android:name="android.permission.START_ACTIVITY_AS_CALLER"/>
+    <uses-permission android:name="android.permission.START_TASKS_FROM_RECENTS"/>
+    <uses-permission android:name="android.permission.GET_INTENT_SENDER_INTENT"/>
+    <uses-permission android:name="android.permission.BROADCAST_CLOSE_SYSTEM_DIALOGS"/>
+    <uses-permission android:name="android.permission.READ_FRAME_BUFFER"/>
+    <uses-permission android:name="android.permission.MANAGE_APP_TOKENS"/>
+    <uses-permission android:name="android.permission.REGISTER_WINDOW_MANAGER_LISTENERS"/>
+    <uses-permission android:name="android.permission.SET_ORIENTATION"/>
+    <uses-permission android:name="android.permission.DISABLE_KEYGUARD"/>
+    <uses-permission android:name="android.permission.MONITOR_INPUT"/>
+    <uses-permission android:name="android.permission.ALLOW_SLIPPERY_TOUCHES"/>
+    <uses-permission android:name="android.permission.INPUT_CONSUMER"/>
+    <uses-permission android:name="android.permission.READ_DREAM_STATE"/>
+    <uses-permission android:name="android.permission.WRITE_DREAM_STATE"/>
+    <uses-permission android:name="com.android.alarm.permission.SET_ALARM"/>
+    <uses-permission android:name="android.permission.WRITE_EMBEDDED_SUBSCRIPTIONS"/>
+    <uses-permission android:name="android.permission.CONTROL_KEYGUARD"/>
+    <uses-permission android:name="android.permission.MODIFY_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.GET_ACCOUNTS"/>
+    <uses-permission android:name="android.permission.MANAGE_ACCOUNTS"/>
+    <uses-permission android:name="android.permission.BIND_DEVICE_ADMIN"/>
+    <uses-permission android:name="android.permission.CHANGE_COMPONENT_ENABLED_STATE"/>
+    <uses-permission android:name="android.permission.MEDIA_CONTENT_CONTROL"/>
+    <uses-permission android:name="android.permission.ACCESS_KEYGUARD_SECURE_STORAGE"/>
+    <uses-permission android:name="android.permission.TRUST_LISTENER"/>
+    <uses-permission android:name="android.permission.USE_FINGERPRINT"/>
+    <uses-permission android:name="android.permission.RESET_FINGERPRINT_LOCKOUT"/>
+    <uses-permission android:name="android.permission.MANAGE_BIOMETRIC"/>
+    <uses-permission android:name="android.permission.MANAGE_SECURE_LOCK_DEVICE"/>
+    <uses-permission android:name="android.permission.MANAGE_SLICE_PERMISSIONS"/>
+    <uses-permission android:name="android.permission.CONTROL_KEYGUARD_SECURE_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.GET_RUNTIME_PERMISSIONS"/>
+    <uses-permission android:name="android.permission.GET_RUNTIME_PERMISSIONS"/>
+    <uses-permission android:name="android.permission.READ_SEARCH_INDEXABLES"/>
+    <uses-permission android:name="android.permission.SET_WALLPAPER"/>
+    <uses-permission android:name="android.permission.SET_WALLPAPER_DIM_AMOUNT"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.WARM_UP_CAMERA"/>
+    <uses-permission android:name="android.permission.CAMERA_OPEN_CLOSE_LISTENER"/>
+    <uses-permission android:name="android.permission.MANAGE_MEDIA_PROJECTION"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SYSTEM_EXEMPTED"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.CAPTURE_AUDIO_OUTPUT"/>
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM"/>
+    <uses-permission android:name="android.permission.RECORD_SENSITIVE_CONTENT"/>
+    <uses-permission android:name="android.permission.ACCESS_VOICE_INTERACTION_SERVICE"/>
+    <uses-permission android:name="android.permission.CHANGE_DEVICE_IDLE_TEMP_WHITELIST"/>
+    <uses-permission android:name="android.permission.BROADCAST_OPTION_INTERACTIVE"/>
+    <uses-permission android:name="android.permission.TABLET_MODE"/>
+    <permission
+        android:name="com.android.systemui.permission.SELF"
+        android:protectionLevel="signature"/>
+    <uses-permission android:name="com.android.systemui.permission.SELF"/>
+    <permission
+        android:name="com.android.systemui.permission.PLUGIN"
+        android:protectionLevel="signature"/>
+    <permission
+        android:name="com.android.systemui.permission.FLAGS"
+        android:protectionLevel="signature"/>
+    <permission
+        android:name="android.permission.CUSTOMIZE_SYSTEM_UI"
+        android:protectionLevel="system|signature"/>
+    <uses-permission android:name="android.permission.BIND_QUICK_SETTINGS_TILE"/>
+    <permission
+        android:name="com.oplus.systemui.permission.QUICK_LAUNCH_SETTINGS"
+        android:protectionLevel="normal"/>
+    <uses-permission android:name="android.permission.BIND_QUICK_ACCESS_WALLET_SERVICE"/>
+    <uses-permission android:name="android.permission.BIND_CONTROLS"/>
+    <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS"/>
+    <uses-permission android:name="android.permission.MODIFY_DAY_NIGHT_MODE"/>
+    <uses-permission android:name="android.permission.UPDATE_APP_OPS_STATS"/>
+    <uses-permission android:name="android.permission.BATTERY_STATS"/>
+    <uses-permission android:name="android.permission.MANAGE_PROFILE_AND_DEVICE_OWNERS"/>
+    <uses-permission android:name="android.permission.QUERY_ADMIN_POLICY"/>
+    <uses-permission android:name="android.permission.RECEIVE_MEDIA_RESOURCE_USAGE"/>
+    <uses-permission android:name="android.permission.MANAGE_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.RECEIVE_SENSITIVE_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.OBSERVE_ROLE_HOLDERS"/>
+    <uses-permission android:name="android.permission.ACCESS_VR_MANAGER"/>
+    <uses-permission android:name="android.permission.SUBSTITUTE_NOTIFICATION_APP_NAME"/>
+    <uses-permission android:name="android.permission.RESET_SHORTCUT_MANAGER_THROTTLING"/>
+    <uses-permission android:name="android.permission.ACCESS_SHORTCUTS"/>
+    <uses-permission android:name="android.permission.START_WIDGET_PICKER_ACTIVITY"/>
+    <uses-permission android:name="android.permission.MODIFY_THEME_OVERLAY"/>
+    <uses-permission android:name="android.permission.SET_THEME_OVERLAY_CONTROLLER_READY"/>
+    <uses-permission android:name="android.permission.MODIFY_ACCESSIBILITY_DATA"/>
+    <uses-permission android:name="android.permission.MANAGE_ACCESSIBILITY"/>
+    <uses-permission android:name="android.permission.ACT_AS_PACKAGE_FOR_ACCESSIBILITY"/>
+    <permission
+        android:name="com.android.systemui.permission.LAUNCH_ACCESSIBILITY_SHORTCUT_CHOOSER_DIALOG"
+        android:protectionLevel="system|signature"/>
+    <uses-permission android:name="com.android.systemui.permission.LAUNCH_ACCESSIBILITY_SHORTCUT_CHOOSER_DIALOG"/>
+    <uses-permission android:name="android.permission.CHANGE_ACCESSIBILITY_VOLUME"/>
+    <uses-permission android:name="android.permission.MODIFY_DEFAULT_AUDIO_EFFECTS"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS_PRIVILEGED"/>
+    <uses-permission android:name="android.permission.BIND_RESOLVER_RANKER_SERVICE"/>
+    <uses-permission android:name="android.permission.ACCESS_INSTANT_APPS"/>
+    <uses-permission android:name="android.permission.CONTROL_REMOTE_APP_TRANSITION_ANIMATIONS"/>
+    <uses-permission android:name="android.permission.CHANGE_OVERLAY_PACKAGES"/>
+    <uses-permission android:name="android.permission.WATCH_APPOPS"/>
+    <uses-permission android:name="android.permission.OBSERVE_GRANT_REVOKE_PERMISSIONS"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_ROUTING"/>
+    <uses-permission android:name="android.permission.QUERY_AUDIO_STATE"/>
+    <uses-permission android:name="android.car.permission.CONTROL_CAR_CLIMATE"/>
+    <uses-permission android:name="android.car.permission.CAR_CONTROL_AUDIO_VOLUME"/>
+    <uses-permission android:name="android.permission.READ_PROJECTION_STATE"/>
+    <uses-permission android:name="android.permission.MANAGE_DEBUGGING"/>
+    <uses-permission android:name="android.permission.HIDE_NON_SYSTEM_OVERLAY_WINDOWS"/>
+    <uses-permission android:name="android.permission.CONTROL_DISPLAY_COLOR_TRANSFORMS"/>
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"/>
+    <uses-permission android:name="android.permission.QUERY_ADVANCED_PROTECTION_MODE"/>
+    <uses-permission android:name="android.permission.SET_ACTIVITY_WATCHER"/>
+    <uses-permission android:name="android.permission.ACCESS_SURFACE_FLINGER"/>
+    <uses-permission android:name="android.permission.MODIFY_SETTINGS_OVERRIDEABLE_BY_RESTORE"/>
+    <uses-permission android:name="android.permission.ADD_TRUSTED_DISPLAY"/>
+    <uses-permission android:name="android.permission.MANAGE_SMARTSPACE"/>
+    <uses-permission android:name="android.permission.READ_PEOPLE_DATA"/>
+    <uses-permission android:name="android.permission.BIND_APPWIDGET"/>
+    <uses-permission android:name="android.permission.READ_CLIPBOARD_IN_BACKGROUND"/>
+    <uses-permission android:name="android.permission.SET_CLIP_SOURCE"/>
+    <uses-permission android:name="android.permission.CHANGE_CONFIGURATION"/>
+    <uses-permission android:name="android.permission.SUPPRESS_CLIPBOARD_ACCESS_NOTIFICATION"/>
+    <uses-permission android:name="android.permission.SET_SYSTEM_AUDIO_CAPTION"/>
+    <uses-permission android:name="android.permission.LOG_COMPAT_CHANGE"/>
+    <uses-permission android:name="android.permission.READ_COMPAT_CHANGE_CONFIG"/>
+    <uses-permission android:name="android.permission.READ_SAFETY_CENTER_STATUS"/>
+    <uses-permission android:name="android.permission.SET_UNRESTRICTED_KEEP_CLEAR_AREAS"/>
+    <uses-permission android:name="android.permission.MONITOR_KEYBOARD_BACKLIGHT"/>
+    <uses-permission android:name="android.permission.MONITOR_STICKY_MODIFIER_STATE"/>
+    <uses-permission android:name="android.permission.MANAGE_KEY_GESTURES"/>
+    <uses-permission android:name="android.permission.READ_SYSTEM_GRAMMATICAL_GENDER"/>
+    <uses-permission android:name="android.permission.MANAGE_DISPLAYS"/>
+    <uses-permission android:name="android.permission.OVERRIDE_SYSTEM_KEY_BEHAVIOR_IN_FOCUSED_WINDOW"/>
+    <uses-permission android:name="android.permission.MANAGE_DEFAULT_APPLICATIONS"/>
+    <uses-permission android:name="android.permission.SET_UNRESTRICTED_GESTURE_EXCLUSION"/>
+    <uses-permission android:name="android.permission.BIND_MOTION_CUES_SERVICE"/>
+    <permission
+        android:name="com.oplus.systemui.permission.LIVE_ALERT_SERVICE"
+        android:protectionLevel="normal"/>
+    <uses-permission android:name="com.oplus.systemui.permission.LIVE_ALERT_SERVICE"/>
+    <uses-permission android:name="android.permission.REQUEST_LOCATION_BUTTON_PERMISSIONS"/>
+    <uses-permission android:name="android.permission.EXECUTE_APP_FUNCTIONS_SYSTEM"/>
+    <uses-permission android:name="android.permission.PERSONAL_CONTEXT_RECEIVE_INSIGHTS"/>
+    <protected-broadcast android:name="com.android.settingslib.action.REGISTER_SLICE_RECEIVER"/>
+    <protected-broadcast android:name="com.android.settingslib.action.UNREGISTER_SLICE_RECEIVER"/>
+    <protected-broadcast android:name="com.android.settings.flashlight.action.FLASHLIGHT_CHANGED"/>
+    <protected-broadcast android:name="com.android.systemui.action.LAUNCH_SYSTEM_MEDIA_OUTPUT_DIALOG"/>
+    <protected-broadcast android:name="com.android.systemui.STARTED"/>
+    <protected-broadcast android:name="com.android.settingslib.action.REGISTER_SLICE_RECEIVER"/>
+    <protected-broadcast android:name="com.android.settingslib.action.UNREGISTER_SLICE_RECEIVER"/>
+    <protected-broadcast android:name="com.android.settings.flashlight.action.FLASHLIGHT_CHANGED"/>
+    <protected-broadcast android:name="com.android.systemui.action.LAUNCH_SYSTEM_MEDIA_OUTPUT_DIALOG"/>
+    <protected-broadcast android:name="com.android.systemui.STARTED"/>
+    <uses-permission android:name="android.permission.UPDATE_DEVICE_STATS"/>
+    <uses-permission android:name="com.oplus.aod.permission.COMPONENT_SAFE"/>
+    <uses-permission android:name="android.permission.MANAGE_SERIAL_PORTS"/>
+    <uses-permission android:name="android.permission.START_FOREGROUND_SERVICES_FROM_BACKGROUND"/>
+    <uses-permission android:name="android.permission.CONTROL_UI_TRACING"/>
+    <permission android:name="com.oplus.flashback.permission.FLASH_VIEWS_SERVICE"/>
+    <uses-permission android:name="andorid.permission.INTERNAL_SYSTEM_WINDOW"/>
+    <uses-permission android:name="com.oppo.permission.safe.IOT"/>
+    <uses-permission android:name="com.oplus.permission.safe.IOT"/>
+    <uses-permission android:name="oplus.permission.settings.LAUNCH_FOR_EXPORT"/>
+    <uses-permission android:name="com.oplus.flashback.permission.FLASH_VIEWS_SERVICE"/>
+    <permission
+        android:name="com.oplus.seedlingservice.permission.BASE_SERVICE"
+        android:protectionLevel="signatureOrSystem"/>
+    <uses-permission android:name="android.permission.RECEIVE_USER_PRESENT"/>
+    <uses-permission android:name="android.permission.INTERACT_ACROSS_PROFILES"/>
+    <uses-permission android:name="com.oplus.pantaconnect.permission.CONNECTIVITY"/>
+    <uses-permission android:name="com.android.systemui.permission.PLUGIN"/>
+    <uses-permission android:name="android.permission.SUBSCRIBE_TO_KEYGUARD_LOCKED_STATE"/>
+    <uses-permission android:name="android.permission.CAPTURE_BLACKOUT_CONTENT"/>
+    <uses-permission android:name="android.permission.ROTATE_SURFACE_FLINGER"/>
+    <uses-permission android:name="android.permission.WAKEUP_SURFACE_FLINGER"/>
+    <uses-permission android:name="android.permission.UPDATE_DOMAIN_VERIFICATION_USER_SELECTION"/>
+    <uses-permission android:name="android.permission.MANAGE_APP_HIBERNATION"/>
+    <uses-permission android:name="com.oplus.permission.safe.SAFE_MANAGER"/>
+    <uses-permission android:name="com.oplus.permission.safe.FANTASYWINDOW"/>
+    <permission
+        android:name="com.oplus.permission.BACK_INVOKE_PROVIDER"
+        android:protectionLevel="signature"/>
+    <uses-permission android:name="com.oplus.metis.factdata.permission.DATABASE"/>
+    <permission
+        android:name="com.android.systemui.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        android:protectionLevel="signature"/>
+    <uses-permission android:name="com.android.systemui.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <application
+        android:theme="@style/Theme.SystemUI"
+        android:label="@string/app_label"
+        android:icon="@drawable/systemui_icon"
+        android:name="com.android.systemui.application.impl.SystemUIApplicationImpl"
+        android:allowClearUserData="false"
+        android:persistent="true"
+        android:process="com.android.systemui"
+        android:backupAgent="com.android.systemui.backup.BackupHelper"
+        android:killAfterRestore="false"
+        android:hardwareAccelerated="true"
+        android:largeHeap="true"
+        android:supportsRtl="true"
+        android:extractNativeLibs="false"
+        android:defaultToDeviceProtectedStorage="true"
+        android:directBootAware="true"
+        android:appComponentFactory="com.oplus.systemui.OplusSystemUIAppComponentFactory"
+        android:usesNonSdkApi="true"
+        android:enableOnBackInvokedCallback="true">
+        <uses-library
+            android:name="org.apache.http.legacy"
+            android:required="false"/>
+        <uses-library
+            android:name="androidx.window.extensions"
+            android:required="false"/>
+        <uses-library
+            android:name="androidx.window.sidecar"
+            android:required="false"/>
+        <meta-data
+            android:name="sidebar_gesture_support"
+            android:value="true"/>
+        <meta-data
+            android:name="gesture_newdoubletap_support"
+            android:value="true"/>
+        <meta-data
+            android:name="oplus_systemui_volume_api_version"
+            android:value="1"/>
+        <meta-data
+            android:name="support_custom_vowifi_tileservice"
+            android:value="true"/>
+        <meta-data
+            android:name="color_material_enable"
+            android:value="true"/>
+        <meta-data
+            android:name="OsdkSecurityCode"
+            android:value="ATBEAiAej47JAzyJsVrTZay2XFN2n21LtiUeiHEJEIS6CpA3PQIgIUMC8M8w20BcJQXL+PByLMWl7gYJkmuYOwe2TniMGPtptgZNT3BsdXNMb2NrUGF0dGVyblV0aWxzLmdldExvY2tQYXNzd29yZE1pbkxlbmd0aC4AAAA="/>
+        <meta-data
+            android:name="supports_festival_wallpaper"
+            android:value="true"/>
+        <meta-data
+            android:name="quick_reply_support"
+            android:value="true"/>
+        <meta-data
+            android:name="theme_version_metadata"
+            android:value="1400.001.000"/>
+        <meta-data
+            android:name="com.oplus.seedling.support_entrance_control"
+            android:value="Notification,LockScreen,AOD"/>
+        <meta-data
+            android:name="commercialization_notice_support"
+            android:value="true"/>
+        <meta-data
+            android:name="supportNotificationDelaySwitch"
+            android:value="1"/>
+        <meta-data
+            android:name="keyguard_signature_support"
+            android:value="true"/>
+        <meta-data
+            android:name="danmakuEnable"
+            android:value="1"/>
+        <meta-data
+            android:name="supportBarrageExp"
+            android:value="1"/>
+        <meta-data
+            android:name="sos_low_battery_enable"
+            android:value="true"/>
+        <meta-data
+            android:name="pictorial_interface_call"
+            android:value="true"/>
+        <meta-data
+            android:name="pictorial_dynamic_wallpaper"
+            android:value="true"/>
+        <meta-data
+            android:name="oplus.keyguard.oplus_keyguard_style"
+            android:resource="@xml/keyguard_style_feature_config"/>
+        <meta-data
+            android:name="systemui_launcher_compat_version"
+            android:value="6"/>
+        <meta-data
+            android:name="systemui_sidebar_compat_version"
+            android:value="1"/>
+        <meta-data
+            android:name="support_charge_sound"
+            android:value="true"/>
+        <service
+            android:name="com.oplus.systemui.usb.UsbService"
+            android:exported="false"/>
+        <meta-data
+            android:name="isSupportUpdateInitData"
+            android:value="true"/>
+        <meta-data
+            android:name="pictorial_swipe_right_support"
+            android:value="true"/>
+        <meta-data
+            android:name="pictorial_swipe_version"
+            android:value="6"/>
+        <meta-data
+            android:name="pictorial_festival_wallpaper_version"
+            android:value="4"/>
+        <meta-data
+            android:name="pictorial_bottom_text_support"
+            android:value="true"/>
+        <meta-data
+            android:name="com.oplus.pictorial.is_support_space_tagline"
+            android:value="true"/>
+        <meta-data
+            android:name="com.oplus.pictorial.is_support_hongshu_light_base"
+            android:value="true"/>
+        <meta-data
+            android:name="oplus_feature_gesture_region_reduce"
+            android:value="1"/>
+        <meta-data
+            android:name="support_theme_oneshot"
+            android:value="true"/>
+        <meta-data
+            android:name="isSupportCustomizeLockDeadMessage"
+            android:value="true"/>
+        <meta-data
+            android:name="oplus.personalise.provider.get_personality_data"
+            android:value="1"/>
+        <receiver
+            android:name="com.oplus.systemui.usb.UsbstartReceiver"
+            android:exported="false">
+            <intent-filter android:priority="100">
+                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED"/>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.hardware.usb.action.USB_STATE"/>
+                <action android:name="android.hardware.usb.action.OPLUS_USB_USER_SWITCH"/>
+            </intent-filter>
+        </receiver>
+        <provider
+            android:name="com.oplus.systemui.biometrics.finger.udfps.fpquicklaunch.setting.FpQLSettingVisibilityProvider"
+            android:permission="com.oplus.permission.safe.SETTINGS"
+            android:exported="true"
+            android:authorities="com.oplusos.systemui.keyguard.fpquicklaunch.setting.visibility_attr_provider"/>
+        <activity
+            android:theme="@style/AppNoTitleTheme"
+            android:name="com.oplus.systemui.biometrics.finger.udfps.fpquicklaunch.setting.activity.FpQLSelectAppActivity"
+            android:enabled="true"
+            android:exported="false"
+            android:taskAffinity="com.android.settings"
+            android:excludeFromRecents="true"
+            android:screenOrientation="portrait"
+            android:uiOptions="splitActionBarWhenNarrow"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/AppNoTitleTheme.PreferenceFragment"
+            android:name="com.oplus.systemui.biometrics.finger.udfps.fpquicklaunch.setting.activity.FpQLSettingsActivity"
+            android:permission="com.oplus.systemui.permission.QUICK_LAUNCH_SETTINGS"
+            android:enabled="true"
+            android:exported="true"
+            android:taskAffinity="com.android.settings"
+            android:excludeFromRecents="true"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false">
+            <intent-filter>
+                <action android:name="com.android.settings.MANUFACTURER_APPLICATION_SETTING"/>
+                <action android:name="com.oplus.intent.action.FINGERPRINT_QUICK_LAUNCH_SETTINGS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.order"
+                android:value="@integer/config_QL_settings_order"/>
+            <meta-data
+                android:name="com.android.settings.order.v2"
+                android:value="@integer/config_QL_settings_order_v2"/>
+            <meta-data
+                android:name="com.oplus.settings.preference_category_key"
+                android:value="@string/config_QL_settings_category_key"/>
+            <meta-data
+                android:name="com.android.settings.category"
+                android:value="@string/config_QL_settings_category"/>
+            <meta-data
+                android:name="com.android.settings.summary"
+                android:resource="@string/fingerprint_ql_summary"/>
+            <meta-data
+                android:name="com.android.settings.title"
+                android:resource="@string/fingerprint_ql_title"/>
+            <meta-data
+                android:name="com.android.settings.icon"
+                android:resource="@drawable/settings_fp_quick_launch_ic"/>
+            <meta-data
+                android:name="com.oplus.settings.visibility_uri"
+                android:value="content://com.oplusos.systemui.keyguard.fpquicklaunch.setting.visibility_attr_provider"/>
+        </activity>
+        <activity
+            android:theme="@style/AppNoTitleTheme.PreferenceFragment"
+            android:name="com.oplus.systemui.preventmode.KeyguardPreventModeSettingActivity"
+            android:permission="com.oplus.permission.safe.SETTINGS"
+            android:enabled="true"
+            android:exported="true"
+            android:taskAffinity="com.android.settings"
+            android:excludeFromRecents="true"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"
+            android:enableOnBackInvokedCallback="false">
+            <intent-filter>
+                <action android:name="com.oplus.intent.action.PREVENT_MODE_SETTINGS"/>
+                <action android:name="com.android.settings.MANUFACTURER_APPLICATION_SETTING"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.title"
+                android:resource="@string/kgd_prevent_mode_title"/>
+            <meta-data
+                android:name="com.android.settings.order"
+                android:value="@integer/config_prevent_mode_settings_order"/>
+            <meta-data
+                android:name="com.oplus.settings.keyword"
+                android:resource="@string/kgd_prevent_mode_title_english"/>
+            <meta-data
+                android:name="com.oplus.settings.preference_category_key"
+                android:value="@string/config_prevent_mode_settings_category_key"/>
+            <meta-data
+                android:name="com.android.settings.category"
+                android:value="@string/config_QL_settings_category"/>
+            <meta-data
+                android:name="com.android.settings.summary"
+                android:resource="@string/kgd_prevent_mode_summary"/>
+            <meta-data
+                android:name="com.android.settings.keyhint"
+                android:value="key_prevent_mode_strengthen_service"/>
+            <meta-data
+                android:name="com.oplus.settings.visibility_uri"
+                android:value="content://com.oplus.systemui.preventmode.visibility_attr_provider"/>
+            <meta-data
+                android:name="com.android.settings.switch_uri"
+                android:value="content://com.oplus.systemui.preventmode.switch_provider"/>
+            <meta-data
+                android:name="com.android.settings.summary_jump_hint"
+                android:resource="@string/kgd_prevent_mode_summary_jump_hint"/>
+            <meta-data
+                android:name="com.oplus.settings.support_settings_inner_search"
+                android:value="true"/>
+        </activity>
+        <activity
+            android:theme="@style/Theme.Transparent.Dialog"
+            android:name="com.oplus.systemui.usb.InsertSimCardDialog"
+            android:exported="false"
+            android:process=":ui"
+            android:excludeFromRecents="true"
+            android:launchMode="singleInstance"
+            android:finishOnCloseSystemDialogs="true">
+            <intent-filter>
+                <action android:name="oplus.intent.action.INSERT_SIMCARD_DIALOG"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/Theme.AppNoTitleTheme"
+            android:name="com.oplus.systemui.clipboardoverlay.OplusEditTextActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"/>
+        <activity
+            android:theme="@style/AppNoTitleTheme.PreferenceFragment"
+            android:name="com.oplus.keyguard.settings.AffordanceActivity"
+            android:permission="com.oplus.permission.safe.SETTINGS"
+            android:enabled="true"
+            android:exported="true"
+            android:taskAffinity="com.android.settings"
+            android:excludeFromRecents="true"
+            android:screenOrientation="behind"
+            android:resizeableActivity="false">
+            <intent-filter>
+                <action android:name="com.oplus.systemui.action.AffordanceActivity"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/Theme.SystemUI.Dialog.SignatureSetting"
+            android:name="com.oplus.keyguard.settings.SignatureActivity"
+            android:permission="com.oplus.permission.safe.SETTINGS"
+            android:enabled="true"
+            android:exported="true"
+            android:taskAffinity="com.android.settings"
+            android:launchMode="singleTop"
+            android:screenOrientation="behind"
+            android:configChanges="smallestScreenSize|screenSize|uiMode|screenLayout|orientation|keyboardHidden|mnc|mcc"
+            android:resizeableActivity="false"
+            android:enableOnBackInvokedCallback="false">
+            <intent-filter>
+                <action android:name="com.oplus.systemui.action.SignatureActivity"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/Theme.SystemUI.Dialog.KeyBoardShortCut"
+            android:name="com.oplus.systemui.keyboardshortcuts.OplusKeyBoardGuideTransparentActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:configChanges="smallestScreenSize|screenSize|uiMode|screenLayout|orientation|keyboardHidden|keyboard|mnc|mcc"
+            android:resizeableActivity="false"/>
+        <service
+            android:name="com.oplus.systemui.common.backuprestore.service.SystemUiBRPluginService"
+            android:permission="oplus.permission.OPLUS_COMPONENT_SAFE"
+            android:exported="true">
+            <meta-data
+                android:name="uniqueID"
+                android:value="810"/>
+            <meta-data
+                android:name="version"
+                android:value="1"/>
+            <meta-data
+                android:name="backup_name_resId"
+                android:value="@string/app_label"/>
+            <meta-data
+                android:name="backup_icon_resId"
+                android:value="@drawable/app_icon"/>
+            <meta-data
+                android:name="isVendorSupport"
+                android:value="true"/>
+            <meta-data
+                android:name="groupID"
+                android:value="384"/>
+            <intent-filter>
+                <action android:name="com.oplus.br.service"/>
+                <category android:name="android.intent.category.default"/>
+            </intent-filter>
+        </service>
+        <service
+            android:name="com.oplus.systemui.common.recovery.SystemUiRecoverySettingsService"
+            android:permission="oplus.permission.OPLUS_COMPONENT_SAFE"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.oplusos.recoverysettings.RecoverySettingsService"/>
+            </intent-filter>
+        </service>
+        <service
+            android:name="com.oplusos.systemui.keyguard.attention.AONAttentionService"
+            android:permission="android.permission.BIND_ATTENTION_SERVICE"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.service.attention.AttentionService"/>
+            </intent-filter>
+        </service>
+        <service
+            android:name="com.oplus.systemui.statusbar.service.NoDisturbService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.oplusos.qs.nodisturbservice"/>
+                <category android:name="android.intent.category.default"/>
+            </intent-filter>
+        </service>
+        <meta-data
+            android:name="com.android.systemui.support.taskbar"
+            android:value="true"/>
+        <meta-data
+            android:name="com.android.systemui.support.clear_bottom_gesture_area"
+            android:value="true"/>
+        <meta-data
+            android:name="swipe_up_gesture_support"
+            android:value="true"/>
+        <provider
+            android:name="com.oplus.systemui.common.settings.search.SettingsSearchIndexablesProvider"
+            android:permission="android.permission.READ_SEARCH_INDEXABLES"
+            android:exported="true"
+            android:multiprocess="false"
+            android:authorities="com.oplus.systemui.common.settings.search.SettingsSearchIndexablesProvider"
+            android:grantUriPermissions="true">
+            <intent-filter>
+                <action android:name="android.content.action.SEARCH_INDEXABLES_PROVIDER"/>
+            </intent-filter>
+            <meta-data
+                android:name="oplus.setting.search_index_mode"
+                android:value="1"/>
+        </provider>
+        <meta-data
+            android:name="AccessoryServicesLocation"
+            android:value="/res/xml/accessoryservices.xml"/>
+        <receiver
+            android:name="com.oplus.systemui.notification.icdf.IcdfRegisterAgentReceiver"
+            android:permission="com.oplus.permission.safe.PRIVATE"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.heytap.accessory.action.REGISTER_AGENT"/>
+            </intent-filter>
+        </receiver>
+        <service
+            android:name="com.heytap.accessory.BaseJobService"
+            android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <activity
+            android:theme="@style/background_transparence_style"
+            android:name="com.oplus.systemui.notification.dnd.DndAlertActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTop"
+            android:configChanges="smallestScreenSize|screenSize|uiMode|screenLayout|orientation|keyboardHidden|mnc|mcc"
+            android:resizeableActivity="false">
+            <intent-filter>
+                <action android:name="android.settings.DND_SECURITY"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <provider
+            android:name="com.oplus.systemui.statusbar.seeding.SeedlingCardProvider"
+            android:permission="com.oplus.permission.safe.ASSISTANT"
+            android:enabled="true"
+            android:exported="true"
+            android:authorities="com.oplus.card.server.systemui.provider"
+            android:singleUser="true"/>
+        <provider
+            android:name="com.oplus.systemui.media.seedling.livealert.MediaLiveAlertProvider"
+            android:enabled="true"
+            android:exported="false"
+            android:authorities="com.oplus.systemui.media.seedling.livealert.MediaLiveAlertProvider"/>
+        <provider
+            android:name="com.oplus.systemui.keyguard.wallpaper.pictorial.OplusKeyguardRequestProvider"
+            android:permission="com.oplus.permission.safe.SECURITY"
+            android:exported="true"
+            android:multiprocess="false"
+            android:authorities="com.oplus.systemui.keyguard.request"/>
+        <provider
+            android:name="com.oplus.keyguard.settings.KeyguardSettingProvider"
+            android:permission="com.oplus.permission.safe.SECURITY"
+            android:exported="true"
+            android:multiprocess="false"
+            android:authorities="com.oplus.keyguard.settings.KeyguardSettingProvider"/>
+        <activity
+            android:name="com.oplus.systemui.keyguard.smartlock.SmartLockTrustAgentActivity"
+            android:enabled="true"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:enableOnBackInvokedCallback="false"/>
+        <activity
+            android:theme="@style/Theme.SystemUI.MediaProjectionAlertDialog"
+            android:name="com.oplus.systemui.media.BackStageMediaProjectionActivity"
+            android:permission="com.oplus.systemui.media.permission.BACK_STAGE_MEDIA_PROJECTION"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTop"
+            android:configChanges="smallestScreenSize|screenSize|screenLayout|orientation|keyboardHidden"
+            android:finishOnCloseSystemDialogs="true"
+            android:visibleToInstantApps="false"
+            android:enableOnBackInvokedCallback="false">
+            <intent-filter>
+                <action android:name="android.settings.BACK_STAGE_MEDIA_DIALOG"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/background_transparence_style"
+            android:name="com.oplus.systemui.statusbar.notification.aftersalemode.AfterSaleModeActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:launchMode="singleInstance"
+            android:screenOrientation="nosensor"
+            android:configChanges="smallestScreenSize|screenSize|uiMode|screenLayout|orientation|keyboardHidden|mnc|mcc"
+            android:resizeableActivity="false">
+            <intent-filter>
+                <action android:name="android.aftersalemode.notice"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <uses-library
+            android:name="vendor-oplus-hardware-cryptoeng-V1.0"
+            android:required="false"/>
+        <uses-library
+            android:name="vendor.oplus.hardware.charger-V1"
+            android:required="false"/>
+        <service
+            android:name="com.oplus.ovoiceskillservice.SkillActionsService"
+            android:exported="false"/>
+        <service
+            android:name="com.oplus.systemui.keyguard.smartlock.SmartLockTrustAgentService"
+            android:permission="android.permission.BIND_TRUST_AGENT"
+            android:enabled="true"
+            android:exported="true"
+            android:directBootAware="true">
+            <intent-filter>
+                <action android:name="android.service.trust.TrustAgentService"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data
+                android:name="android.service.trust.trustagent"
+                android:resource="@xml/smart_lock_trust_agent"/>
+        </service>
+        <service
+            android:name="com.oplus.keyguard.KeyguardStyleService"
+            android:permission="com.oplus.permission.safe.KEYGUARD"
+            android:enabled="true"
+            android:exported="true"/>
+        <service
+            android:name="com.oplus.systemui.keyguard.clockstyle.KeyguardStyleClockService"
+            android:permission="com.oplus.permission.safe.KEYGUARD"
+            android:enabled="true"
+            android:exported="true"/>
+        <service
+            android:name="com.oplusos.wallpaperserver.DyWallpaperService"
+            android:permission="com.oplus.permission.safe.KEYGUARD"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.oplusos.wallpaper.DyWallpaperService"/>
+            </intent-filter>
+        </service>
+        <service
+            android:name="com.oplus.systemui.inputmethod.InputMethodMenuService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.oplusos.intent.action.INPUT_METHOD_MENU"/>
+            </intent-filter>
+        </service>
+        <service
+            android:name="com.oplus.systemui.inputmethod.ImeCrashHelperService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.oplusos.intent.action.INPUT_METHOD_CRASH"/>
+            </intent-filter>
+        </service>
+        <service
+            android:name="com.oplus.systemui.brightness.OplusBrightnessService"
+            android:permission="com.oppo.permission.safe.KEY_EVENT"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.android.intent.action.SHOW_BRIGHTNESS_DIALOG"/>
+            </intent-filter>
+        </service>
+        <service
+            android:name="com.oplus.systemui.statusbar.notification.keymagicservice.KeyFlashlightService"
+            android:permission="com.oplus.permission.KEY_MAGIC_SERVICE"
+            android:enabled="true"
+            android:exported="true"
+            android:singleUser="true"/>
+        <service
+            android:name="com.oplus.systemui.statusbar.notification.keymagicservice.KeyDndService"
+            android:permission="com.oplus.permission.KEY_MAGIC_SERVICE"
+            android:enabled="true"
+            android:exported="true"/>
+        <service
+            android:name="com.oplus.systemui.statusbar.seeding.livealert.LiveAlertService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.oplusos.livealert.action.LIVE_ALERT"/>
+            </intent-filter>
+        </service>
+        <service
+            android:name="com.oplus.systemui.seedling.livealert.LiveAlertPendingIntentService"
+            android:enabled="true"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.oplus.systemui.seedling.livealert.LiveAlertPendingIntentService"/>
+            </intent-filter>
+        </service>
+        <provider
+            android:name="com.oplus.systemui.statusbar.phone.OplusSystemInfoProvider"
+            android:permission="com.oplus.permission.safe.SETTINGS"
+            android:exported="true"
+            android:authorities="com.oplus.systemui.OplusSystemInfoProvider"
+            android:singleUser="true"/>
+        <provider
+            android:name="com.oplus.systemui.statusbar.phone.OplusOnePartProvider"
+            android:permission="com.oplus.permission.safe.SETTINGS"
+            android:exported="true"
+            android:authorities="com.oplus.systemui.OplusUsbDialogInfoProvider;com.oplus.systemui.OplusVolumeProvider"
+            android:singleUser="true"/>
+        <provider
+            android:name="com.oplus.systemui.keyguard.data.personalise.PersonalityDataProvider"
+            android:permission="com.oplus.permission.safe.KEYGUARD"
+            android:enabled="true"
+            android:exported="true"
+            android:multiprocess="false"
+            android:authorities="com.oplus.systemui.keyguard.data.personalise.PersonaliseDataProvider"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="oplus.personalise.provider"
+                android:value="support_depth_scenery_matrix"/>
+        </provider>
+        <provider
+            android:name="com.oplus.systemui.biometrics.finger.udfps.fpquicklaunch.SpeechAssistAccessProvider"
+            android:permission="com.oplus.permission.safe.ASSISTANT"
+            android:exported="true"
+            android:authorities="com.oplus.systemui.speechassistaccess">
+            <intent-filter>
+                <action android:name="com.oplus.seedling.action.SEEDLING_SERVICE"/>
+            </intent-filter>
+            <meta-data
+                android:name="oplus.seedling.provider"
+                android:value="fp_quick_launch_config.json"/>
+        </provider>
+        <provider
+            android:name="com.oplus.systemui.preventmode.KeyguardPreventModeSwitchProvider"
+            android:permission="com.oplus.permission.safe.SETTINGS"
+            android:exported="true"
+            android:multiprocess="false"
+            android:authorities="com.oplus.systemui.preventmode.switch_provider"
+            android:grantUriPermissions="true"/>
+        <provider
+            android:name="com.oplus.systemui.preventmode.KeyguardPreventModeVisibilityProvider"
+            android:permission="com.oplus.permission.safe.SETTINGS"
+            android:exported="true"
+            android:multiprocess="false"
+            android:authorities="com.oplus.systemui.preventmode.visibility_attr_provider"
+            android:grantUriPermissions="true"/>
+        <provider
+            android:name="com.oplusos.systemui.keyguard.fpquicklaunch.setting.quickfunction.QuickFunctionProvider"
+            android:exported="true"
+            android:authorities="setting.quickfunction.QuickFunctionProvider"/>
+        <provider
+            android:name="com.oplus.keyguard.security.OplusKeyguardSecurityProvider"
+            android:exported="true"
+            android:authorities="com.oplus.keyguard.security.OplusKeyguardSecurityProvider"/>
+        <service
+            android:label="separate_qs"
+            android:name="com.oplus.systemui.plugins.qs.OplusSeparateQSPluginImpl"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.android.systemui.action.SEPARATE_QS_PLUGIN"/>
+            </intent-filter>
+        </service>
+        <meta-data
+            android:name="com.google.android.backup.api_key"
+            android:value="AEdPqrEAAAAIWTZsUG100coeb3xbEoTWKd3ZL3R79JshRDZfYQ"/>
+        <meta-data
+            android:name="com.oplus.seedling.support_capsule_visibility"
+            android:value="true"/>
+        <meta-data
+            android:name="com.oplus.uiengine.update_notification_icon_data"
+            android:value="true"/>
+        <meta-data
+            android:name="support_systemui_light_material_stroke"
+            android:value="true"/>
+        <meta-data
+            android:name="support_systemui_unnecessary_4g_feature"
+            android:value="true"/>
+        <service
+            android:name="com.android.systemui.SystemUIService"
+            android:permission="oplus.permission.OPLUS_COMPONENT_SAFE"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.oplus.action.SystemUIService"/>
+            </intent-filter>
+        </service>
+        <service
+            android:name="com.android.systemui.wallet.controller.WalletContextualLocationsService"
+            android:exported="true"/>
+        <service
+            android:name="com.android.systemui.dump.SystemUIAuxiliaryDumpService"
+            android:permission="com.android.systemui.permission.SELF"
+            android:exported="false"/>
+        <service
+            android:name="com.android.systemui.SystemUISecondaryUserService"
+            android:permission="com.android.systemui.permission.SELF"
+            android:exported="false"/>
+        <service
+            android:name="com.android.systemui.screenshot.TakeScreenshotService"
+            android:permission="com.android.systemui.permission.SELF"
+            android:exported="false"
+            android:process=":screenshot"/>
+        <receiver
+            android:name="com.android.systemui.screenshot.ScreenshotServiceErrorReceiver"
+            android:exported="false"
+            android:process=":screenshot">
+            <intent-filter>
+                <action android:name="com.android.systemui.screenshot.SHOW_ERROR"/>
+            </intent-filter>
+        </receiver>
+        <activity
+            android:theme="@style/LongScreenshotActivity"
+            android:label="@string/screenshot_scroll_label"
+            android:name="com.android.systemui.screenshot.scroll.LongScreenshotActivity"
+            android:exported="false"
+            android:process=":screenshot"
+            android:finishOnTaskLaunch="true"/>
+        <service
+            android:name="com.android.systemui.screenshot.proxy.ScreenshotProxyService"
+            android:permission="com.android.systemui.permission.SELF"
+            android:exported="false"/>
+        <service
+            android:name="com.android.systemui.screenshot.ScreenshotCrossProfileService"
+            android:permission="com.android.systemui.permission.SELF"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/AppClipsTrampolineActivity"
+            android:label="@string/screenshot_preview_description"
+            android:name="com.android.systemui.screenshot.appclips.AppClipsTrampolineActivity"
+            android:permission="android.permission.LAUNCH_CAPTURE_CONTENT_ACTIVITY_FOR_NOTE"
+            android:exported="true">
+            <intent-filter android:priority="1">
+                <action android:name="android.intent.action.LAUNCH_CAPTURE_CONTENT_ACTIVITY_FOR_NOTE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/AppClipsActivity"
+            android:label="@string/screenshot_preview_description"
+            android:name="com.android.systemui.screenshot.appclips.AppClipsActivity"
+            android:permission="com.android.systemui.permission.SELF"
+            android:exported="false"
+            android:process=":appclips.screenshot"
+            android:excludeFromRecents="true"
+            android:noHistory="true"/>
+        <activity
+            android:theme="@style/Theme.AppCompat.NoActionBar"
+            android:name="com.android.systemui.touchpad.tutorial.ui.view.TouchpadTutorialActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:showForAllUsers="true">
+            <intent-filter>
+                <action android:name="com.android.systemui.action.TOUCHPAD_TUTORIAL"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/Theme.AppCompat.NoActionBar"
+            android:name="com.android.systemui.inputdevice.tutorial.ui.view.KeyboardTouchpadTutorialActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:showForAllUsers="true">
+            <intent-filter>
+                <action android:name="com.android.systemui.action.TOUCHPAD_KEYBOARD_TUTORIAL"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <service
+            android:name="com.android.systemui.screenshot.appclips.AppClipsScreenshotHelperService"
+            android:permission="com.android.systemui.permission.SELF"
+            android:exported="false"
+            android:singleUser="true"/>
+        <service
+            android:name="com.android.systemui.screenshot.appclips.AppClipsService"
+            android:permission="android.permission.LAUNCH_CAPTURE_CONTENT_ACTIVITY_FOR_NOTE"
+            android:exported="true"
+            android:singleUser="true"/>
+        <activity
+            android:theme="@style/ScreenCapture.PostRecord"
+            android:name="com.android.systemui.screencapture.record.smallscreen.ui.SmallScreenPostRecordingActivity"
+            android:exported="false"
+            android:taskAffinity="com.android.systemui.screencapture"
+            android:windowSoftInputMode="adjustResize"
+            android:showForAllUsers="true"/>
+        <activity
+            android:theme="@style/Theme.Transparent"
+            android:name="com.android.systemui.screencapture.record.largescreen.ui.DirectoryPickerActivity"
+            android:exported="false"
+            android:showForAllUsers="true"/>
+        <receiver
+            android:name="com.android.systemui.screenrecord.service.ActivityStartingReceiver"
+            android:exported="false"/>
+        <service
+            android:name="com.android.systemui.screenrecord.service.ScreenRecordingService"
+            android:exported="false"
+            android:foregroundServiceType="systemExempted|microphone"/>
+        <service
+            android:name="com.android.systemui.screenrecord.RecordingService"
+            android:foregroundServiceType="systemExempted"/>
+        <service
+            android:name="com.android.systemui.recordissue.IssueRecordingService"
+            android:foregroundServiceType="systemExempted"/>
+        <service
+            android:name="com.android.systemui.recordissue.IssueRecordingServiceLegacy"
+            android:foregroundServiceType="systemExempted"/>
+        <receiver
+            android:name="com.android.systemui.SysuiRestartReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.android.systemui.action.RESTART"/>
+                <data android:scheme="package"/>
+            </intent-filter>
+        </receiver>
+        <service
+            android:name="com.android.systemui.wallpapers.ImageWallpaper"
+            android:permission="android.permission.BIND_WALLPAPER"
+            android:exported="true"
+            android:singleUser="true"/>
+        <service
+            android:name="com.android.systemui.wallpapers.GradientColorWallpaper"
+            android:permission="android.permission.BIND_WALLPAPER"
+            android:exported="true"
+            android:singleUser="true">
+            <meta-data
+                android:name="android.service.wallpaper"
+                android:resource="@xml/gradient_color_wallpaper"/>
+        </service>
+        <activity
+            android:theme="@style/TunerSettings"
+            android:label="@string/system_ui_tuner"
+            android:icon="@drawable/tuner"
+            android:name="com.android.systemui.tuner.TunerActivity"
+            android:enabled="false"
+            android:exported="true"
+            android:process=":tuner">
+            <intent-filter>
+                <action android:name="com.android.settings.action.EXTRA_SETTINGS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.category"
+                android:value="com.android.settings.category.ia.system"/>
+            <meta-data
+                android:name="com.android.settings.summary"
+                android:resource="@string/summary_empty"/>
+        </activity>
+        <activity-alias
+            android:theme="@style/TunerSettings"
+            android:label="@string/demo_mode"
+            android:icon="@drawable/tuner"
+            android:name="com.android.systemui.DemoMode"
+            android:exported="true"
+            android:process=":tuner"
+            android:targetActivity="com.android.systemui.tuner.TunerActivity">
+            <intent-filter>
+                <action android:name="com.android.settings.action.DEMO_MODE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity-alias>
+        <receiver
+            android:name="com.android.systemui.screenshot.SmartActionsReceiver"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/Theme.SystemUI.Dialog.Alert"
+            android:name="com.android.systemui.usb.UsbConfirmActivity"
+            android:permission="android.permission.MANAGE_USB"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:finishOnCloseSystemDialogs="true"/>
+        <activity
+            android:theme="@style/Theme.SystemUI.Dialog.Alert"
+            android:name="com.android.systemui.usb.UsbPermissionActivity"
+            android:permission="android.permission.MANAGE_USB"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:finishOnCloseSystemDialogs="true"/>
+        <activity
+            android:theme="@style/Theme.SystemUI.Dialog.Alert"
+            android:name="com.android.systemui.usb.UsbResolverActivity"
+            android:permission="android.permission.MANAGE_USB"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:finishOnCloseSystemDialogs="true"/>
+        <activity
+            android:theme="@style/Theme.SystemUI.Dialog.Alert"
+            android:name="com.android.systemui.usb.UsbAuthorizationActivity"
+            android:permission="android.permission.MANAGE_USB"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:finishOnCloseSystemDialogs="true"/>
+        <activity
+            android:theme="@style/Theme.SystemUI.SensorUseStartedActivity"
+            android:name="com.android.systemui.sensorprivacy.SensorUseStartedActivity"
+            android:permission="android.permission.MANAGE_SENSOR_PRIVACY"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:finishOnCloseSystemDialogs="true"
+            android:showForAllUsers="true"/>
+        <activity
+            android:theme="@style/Theme.SystemUI.Dialog.Alert"
+            android:name="com.android.systemui.usb.UsbAccessoryUriActivity"
+            android:permission="android.permission.MANAGE_USB"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:finishOnCloseSystemDialogs="true"/>
+        <activity
+            android:theme="@style/Theme.SystemUI.Dialog.Alert"
+            android:name="com.android.systemui.usb.UsbContaminantActivity"
+            android:permission="android.permission.MANAGE_USB"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:finishOnCloseSystemDialogs="true"/>
+        <activity
+            android:theme="@style/Theme.SystemUI.Dialog.Alert"
+            android:name="com.android.systemui.usb.UsbDebuggingActivity"
+            android:permission="android.permission.MANAGE_DEBUGGING"
+            android:excludeFromRecents="true"
+            android:finishOnCloseSystemDialogs="true"/>
+        <activity
+            android:theme="@style/Theme.SystemUI.Dialog.Alert"
+            android:name="com.android.systemui.usb.UsbDebuggingSecondaryUserActivity"
+            android:excludeFromRecents="true"
+            android:finishOnCloseSystemDialogs="true"/>
+        <activity
+            android:theme="@style/Theme.SystemUI.Dialog.Alert"
+            android:name="com.android.systemui.wifi.WifiDebuggingActivity"
+            android:permission="android.permission.MANAGE_DEBUGGING"
+            android:excludeFromRecents="true"
+            android:finishOnCloseSystemDialogs="true"/>
+        <activity-alias
+            android:name="com.android.systemui.WifiDebuggingActivityAlias"
+            android:permission="android.permission.DUMP"
+            android:exported="true"
+            android:targetActivity="com.android.systemui.wifi.WifiDebuggingActivity"/>
+        <activity
+            android:theme="@style/Theme.SystemUI.Dialog.Alert"
+            android:name="com.android.systemui.wifi.WifiDebuggingSecondaryUserActivity"
+            android:excludeFromRecents="true"
+            android:finishOnCloseSystemDialogs="true"/>
+        <activity
+            android:theme="@android:style/Theme.DeviceDefault.Light.Panel"
+            android:name="com.android.systemui.net.NetworkOverLimitActivity"
+            android:permission="android.permission.MANAGE_NETWORK_POLICY"
+            android:exported="true"
+            android:taskAffinity="com.android.systemui.net"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTop"
+            android:configChanges="smallestScreenSize|screenSize|screenLayout|orientation"
+            android:finishOnCloseSystemDialogs="true"/>
+        <activity
+            android:theme="@style/Theme.SystemUI.MediaProjectionAlertDialog"
+            android:name="com.android.systemui.mediaprojection.permission.MediaProjectionPermissionActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTop"
+            android:finishOnCloseSystemDialogs="true"
+            android:showForAllUsers="true"
+            android:visibleToInstantApps="true"/>
+        <activity
+            android:theme="@style/Theme.SystemUI.MediaProjectionAlertDialog"
+            android:label="@string/screen_share_a11y_announcement"
+            android:name="com.android.systemui.screencapture.ui.ShareScreenActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTop"
+            android:configChanges="smallestScreenSize|screenSize|screenLayout|orientation"
+            android:finishOnCloseSystemDialogs="true"
+            android:showForAllUsers="true"
+            android:visibleToInstantApps="true"/>
+        <activity
+            android:theme="@style/Theme.SystemUI.MediaProjectionAppSelector"
+            android:name="com.android.systemui.mediaprojection.appselector.MediaProjectionAppSelectorActivity"
+            android:permission="android.permission.MANAGE_MEDIA_PROJECTION"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:configChanges="smallestScreenSize|screenSize|screenLayout|orientation|keyboardHidden|keyboard"
+            android:finishOnCloseSystemDialogs="true"
+            android:documentLaunchMode="never"
+            android:relinquishTaskIdentity="true"
+            android:showForAllUsers="true"
+            android:visibleToInstantApps="true"/>
+        <activity
+            android:theme="@style/Theme.SystemUI.Dialog.Alert"
+            android:name="com.android.systemui.SlicePermissionActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:finishOnCloseSystemDialogs="true"/>
+        <activity
+            android:theme="@style/Theme.SystemUI.Dialog.Alert"
+            android:label=" "
+            android:name="com.android.systemui.telephony.ui.activity.SwitchToManagedProfileForCallActivity"
+            android:permission="android.permission.MODIFY_PHONE_STATE"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:finishOnCloseSystemDialogs="true">
+            <intent-filter>
+                <action android:name="android.telecom.action.SHOW_SWITCH_TO_WORK_PROFILE_FOR_CALL_DIALOG"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="tel"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen"
+            android:label="@string/dessert_case"
+            android:name="com.android.systemui.DessertCase"
+            android:exported="true"
+            android:process=":sweetsweetdesserts"
+            android:excludeFromRecents="true"
+            android:launchMode="singleInstance"
+            android:screenOrientation="locked">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/Theme.PeopleTileConfigActivity"
+            android:label="@string/people_tile_title"
+            android:name="com.android.systemui.people.PeopleSpaceActivity"
+            android:enabled="@bool/config_people_space_widget_enabled"
+            android:exported="true"
+            android:windowDisablePreview="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen"
+            android:name="com.android.systemui.people.widget.LaunchConversationActivity"
+            android:windowDisablePreview="true"/>
+        <activity
+            android:theme="@android:style/Theme.NoDisplay"
+            android:name="com.android.systemui.appfunctions.trampoline.AppFunctionExecutorProxy"
+            android:permission="android.permission.EXECUTE_APP_FUNCTIONS_SYSTEM"
+            android:exported="true"
+            android:excludeFromRecents="true"/>
+        <activity
+            android:theme="@style/Theme.SystemUI.Dialog.Alert"
+            android:name="com.android.systemui.personalcontext.attribution.AttributionActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"/>
+        <receiver
+            android:label="@string/people_tile_title"
+            android:name="com.android.systemui.people.widget.PeopleSpaceWidgetProvider"
+            android:enabled="@bool/config_people_space_widget_enabled"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/people_space_widget_info"/>
+        </receiver>
+        <receiver
+            android:name="com.android.systemui.people.widget.PeopleSpaceWidgetPinnedReceiver"
+            android:enabled="true"/>
+        <provider
+            android:name="com.android.systemui.people.PeopleProvider"
+            android:permission="android.permission.GET_PEOPLE_TILE_PREVIEW"
+            android:exported="true"
+            android:authorities="com.android.systemui.people.PeopleProvider"/>
+        <service
+            android:name="com.android.systemui.people.PeopleBackupFollowUpJob"
+            android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service
+            android:label="@string/dessert_case"
+            android:name="com.android.systemui.DessertCaseDream"
+            android:permission="android.permission.BIND_DREAM_SERVICE"
+            android:enabled="false"
+            android:exported="true"
+            android:process=":sweetsweetdesserts">
+            <intent-filter>
+                <action android:name="android.service.dreams.DreamService"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </service>
+        <service
+            android:name="com.android.systemui.keyguard.KeyguardService"
+            android:permission="android.permission.CONTROL_KEYGUARD"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="oplus.intent.action.keyguard"/>
+            </intent-filter>
+            <meta-data
+                android:name="android.service.apklock"
+                android:resource="@xml/lock"/>
+        </service>
+        <service
+            android:name="com.android.systemui.dreams.DreamOverlayService"
+            android:enabled="false"
+            android:exported="true"
+            android:singleUser="true"/>
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen"
+            android:label="@string/accessibility_desc_work_lock"
+            android:name="com.android.systemui.keyguard.WorkLockActivity"
+            android:permission="android.permission.MANAGE_USERS"
+            android:exported="false"
+            android:stateNotNeeded="true"
+            android:excludeFromRecents="true"
+            android:resumeWhilePausing="true">
+            <intent-filter>
+                <action android:name="android.app.action.CONFIRM_DEVICE_CREDENTIAL_WITH_USER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/Theme.CreateUser"
+            android:name="com.android.systemui.user.CreateUserActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:launchMode="singleInstance"
+            android:finishOnCloseSystemDialogs="true"/>
+        <activity
+            android:theme="@android:style/Theme.Wallpaper.NoTitleBar"
+            android:label="@string/start_dreams"
+            android:icon="@mipmap/ic_launcher_dreams"
+            android:name="com.android.systemui.Somnambulator"
+            android:exported="true"
+            android:excludeFromRecents="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.DESK_DOCK"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/BrightnessDialog"
+            android:label="@string/quick_settings_brightness_dialog_title"
+            android:name="com.android.systemui.settings.brightness.BrightnessDialog"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:launchMode="singleInstance"
+            android:finishOnCloseSystemDialogs="true"
+            android:showForAllUsers="true">
+            <intent-filter>
+                <action android:name="com.android.intent.action.SHOW_BRIGHTNESS_DIALOG"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@android:style/Theme.Holo.Light.Dialog.Alert"
+            android:name="com.android.systemui.ForegroundServicesDialog"
+            android:exported="true"
+            android:process=":fgservices"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTop">
+            <intent-filter android:priority="1">
+                <action android:name="android.settings.FOREGROUND_SERVICES_SETTINGS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/EditTextActivity"
+            android:label="@string/clipboard_editor"
+            android:name="com.android.systemui.clipboardoverlay.EditTextActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"/>
+        <activity
+            android:theme="@style/Theme.ControlsManagement"
+            android:label="@string/controls_providers_title"
+            android:name="com.android.systemui.controls.management.ControlsProviderSelectorActivity"
+            android:exported="true"
+            android:finishOnTaskLaunch="true"
+            android:excludeFromRecents="true"
+            android:launchMode="singleInstance"
+            android:configChanges="smallestScreenSize|screenSize|screenLayout|orientation|keyboardHidden|keyboard"
+            android:showForAllUsers="true"
+            android:visibleToInstantApps="true"/>
+        <activity
+            android:theme="@style/Theme.ControlsManagement"
+            android:label="@string/controls_menu_edit"
+            android:name="com.android.systemui.controls.management.ControlsEditingActivity"
+            android:finishOnTaskLaunch="true"
+            android:excludeFromRecents="true"
+            android:configChanges="smallestScreenSize|screenSize|screenLayout|keyboardHidden|keyboard"
+            android:noHistory="true"
+            android:showForAllUsers="true"
+            android:visibleToInstantApps="true"/>
+        <activity
+            android:theme="@style/Theme.ControlsManagement"
+            android:label="@string/controls_favorite_default_title"
+            android:name="com.android.systemui.controls.management.ControlsFavoritingActivity"
+            android:finishOnTaskLaunch="true"
+            android:excludeFromRecents="true"
+            android:launchMode="singleInstance"
+            android:configChanges="smallestScreenSize|screenSize|screenLayout|keyboardHidden|keyboard"
+            android:showForAllUsers="true"
+            android:visibleToInstantApps="true"/>
+        <activity
+            android:theme="@style/Theme.ControlsActivity"
+            android:label="@string/quick_controls_title"
+            android:name="com.android.systemui.controls.ui.ControlsActivity"
+            android:finishOnTaskLaunch="true"
+            android:excludeFromRecents="true"
+            android:launchMode="singleInstance"
+            android:configChanges="smallestScreenSize|screenSize|screenLayout|orientation|keyboardHidden|keyboard"
+            android:showForAllUsers="true"
+            android:visibleToInstantApps="true"
+            android:showWhenLocked="true"/>
+        <activity
+            android:theme="@style/Wallet.Theme"
+            android:label="@string/wallet_title"
+            android:name="com.android.systemui.wallet.ui.WalletActivity"
+            android:excludeFromRecents="true"
+            android:launchMode="singleInstance"
+            android:configChanges="smallestScreenSize|screenSize|screenLayout|orientation|keyboardHidden|keyboard"
+            android:showForAllUsers="true"
+            android:visibleToInstantApps="true"
+            android:showWhenLocked="true"/>
+        <receiver
+            android:name="com.android.systemui.controls.management.ControlsRequestReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.service.controls.action.ADD_CONTROL"/>
+            </intent-filter>
+        </receiver>
+        <service
+            android:name="com.android.systemui.controls.controller.AuxiliaryPersistenceWrapper.DeletionJobService"
+            android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <activity
+            android:theme="@android:style/Theme.NoDisplay"
+            android:label="@string/note_task_button_label"
+            android:icon="@drawable/ic_note_task_shortcut_widget"
+            android:name="com.android.systemui.notetask.shortcut.CreateNoteTaskShortcutActivity"
+            android:enabled="false"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:resizeableActivity="false"
+            android:enableOnBackInvokedCallback="false">
+            <intent-filter>
+                <action android:name="android.intent.action.CREATE_SHORTCUT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <service android:name="com.android.systemui.notetask.NoteTaskControllerUpdateService"/>
+        <service
+            android:name="com.android.systemui.notetask.NoteTaskBubblesController.NoteTaskBubblesService"
+            android:permission="com.android.systemui.permission.SELF"
+            android:exported="false"
+            android:singleUser="true"/>
+        <activity
+            android:theme="@android:style/Theme.NoDisplay"
+            android:name="com.android.systemui.notetask.shortcut.LaunchNoteTaskActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:enableOnBackInvokedCallback="false">
+            <intent-filter>
+                <action android:name="com.android.systemui.action.LAUNCH_NOTE_TASK"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@android:style/Theme.NoDisplay"
+            android:name="com.android.systemui.notetask.LaunchNotesRoleSettingsTrampolineActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:enableOnBackInvokedCallback="false">
+            <intent-filter>
+                <action android:name="com.android.systemui.action.MANAGE_NOTES_ROLE_FROM_QUICK_AFFORDANCE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/Theme.ControlsRequestDialog"
+            android:name="com.android.systemui.controls.management.ControlsRequestDialog"
+            android:clearTaskOnLaunch="true"
+            android:excludeFromRecents="true"
+            android:launchMode="singleInstance"
+            android:configChanges="smallestScreenSize|screenSize|screenLayout|orientation|keyboardHidden|keyboard"
+            android:finishOnCloseSystemDialogs="true"
+            android:showForAllUsers="true"
+            android:visibleToInstantApps="true"/>
+        <activity
+            android:theme="@style/Theme.EditWidgetsActivity"
+            android:name="com.android.systemui.communal.widgets.EditWidgetsActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTop"
+            android:autoRemoveFromRecents="true"
+            android:showForAllUsers="true"
+            android:turnScreenOn="true"
+            android:enableOnBackInvokedCallback="false"/>
+        <activity
+            android:theme="@style/Theme.Transparent"
+            android:label=""
+            android:name="com.android.systemui.dreams.ui.activity.DreamSetupActivity"
+            android:exported="false"
+            android:finishOnTaskLaunch="true"
+            android:excludeFromRecents="true"
+            android:showForAllUsers="true"
+            android:showWhenLocked="true"/>
+        <activity
+            android:theme="@style/Theme.Transparent"
+            android:label="@string/notification_rules_activity_title"
+            android:name="com.android.systemui.notifications.intelligence.rules.ui.composable.NotificationRulesActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:launchMode="singleInstance"
+            android:showForAllUsers="true"
+            android:showWhenLocked="false"/>
+        <service
+            android:name="com.android.systemui.communal.widgets.GlanceableHubWidgetManagerService"
+            android:exported="false"/>
+        <service
+            android:name="com.android.systemui.doze.DozeService"
+            android:permission="android.permission.BIND_DREAM_SERVICE"
+            android:exported="true"
+            android:singleUser="true"/>
+        <receiver
+            android:name="com.android.systemui.tuner.TunerService.ClearReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.android.systemui.action.CLEAR_TUNER"/>
+            </intent-filter>
+        </receiver>
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:exported="false"
+            android:authorities="com.android.systemui.fileprovider"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/fileprovider"/>
+        </provider>
+        <provider
+            android:name="com.android.systemui.keyguard.KeyguardSliceProvider"
+            android:exported="true"
+            android:authorities="com.android.systemui.keyguard"
+            android:grantUriPermissions="true"/>
+        <receiver
+            android:name="com.android.systemui.media.dialog.MediaOutputDialogReceiver"
+            android:exported="true">
+            <intent-filter android:priority="1">
+                <action android:name="com.android.systemui.action.LAUNCH_MEDIA_OUTPUT_DIALOG"/>
+                <action android:name="com.android.systemui.action.LAUNCH_SYSTEM_MEDIA_OUTPUT_DIALOG"/>
+                <action android:name="com.android.systemui.action.DISMISS_MEDIA_OUTPUT_DIALOG"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="com.android.systemui.volume.VolumePanelDialogReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.settings.panel.action.VOLUME"/>
+                <action android:name="com.android.systemui.action.LAUNCH_VOLUME_PANEL_DIALOG"/>
+                <action android:name="com.android.systemui.action.DISMISS_VOLUME_PANEL_DIALOG"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="com.android.systemui.user.UserDialogReceiver"
+            android:permission="android.permission.CREATE_USERS"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.android.systemui.action.LAUNCH_USER_SWITCHER_DIALOG"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="com.android.systemui.accessibility.hearingaid.HearingDevicesDialogReceiver"
+            android:exported="false">
+            <intent-filter android:priority="1">
+                <action android:name="com.android.systemui.action.LAUNCH_HEARING_DEVICES_DIALOG"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="com.android.systemui.accessibility.extradim.ExtraDimDialogReceiver"
+            android:exported="false"
+            android:singleUser="true">
+            <intent-filter android:priority="1">
+                <action android:name="com.android.systemui.action.LAUNCH_REMOVE_EXTRA_DIM_DIALOG"/>
+            </intent-filter>
+        </receiver>
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.android.systemui.logcat.LogAccessDialogActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"/>
+        <provider
+            android:name="com.android.systemui.keyguard.CustomizationProvider"
+            android:permission="android.permission.CUSTOMIZE_SYSTEM_UI"
+            android:exported="true"
+            android:authorities="com.android.systemui.customization"/>
+        <provider
+            android:name="androidx.startup.InitializationProvider"
+            android:exported="false"
+            android:authorities="com.android.systemui.androidx-startup"/>
+        <property
+            android:name="android.net.PROPERTY_SELF_CERTIFIED_CAPABILITIES"
+            android:value="@xml/self_certified_network_capabilities_both"/>
+        <service
+            android:label="@string/home_controls_dream_label"
+            android:icon="@drawable/controls_icon"
+            android:name="com.android.systemui.dreams.homecontrols.HomeControlsDreamService"
+            android:permission="android.permission.BIND_DREAM_SERVICE"
+            android:enabled="false"
+            android:exported="false"
+            android:description="@string/home_controls_dream_description">
+            <intent-filter>
+                <action android:name="android.service.dreams.DreamService"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data
+                android:name="android.service.dream"
+                android:resource="@xml/home_controls_dream_metadata"/>
+        </service>
+        <service
+            android:name="com.android.systemui.dreams.homecontrols.system.HomeControlsRemoteService"
+            android:exported="false"
+            android:singleUser="true"/>
+        <meta-data
+            android:name="FlashlightFluild"
+            android:value="true"/>
+        <meta-data
+            android:name="com.oplus.gamemode.support_portrait_barrage"
+            android:value="true"/>
+        <meta-data
+            android:name="isSupportMcsCustomAppName"
+            android:value="true"/>
+        <meta-data
+            android:name="isSupportMcsCustomGroupTitle"
+            android:value="true"/>
+        <service
+            android:name="com.android.systemui.lowlightclock.LowLightClockDreamService"
+            android:permission="android.permission.BIND_DREAM_SERVICE"
+            android:enabled="false"
+            android:exported="false"
+            android:directBootAware="true">
+            <intent-filter>
+                <action android:name="android.service.dreams.DreamService"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data
+                android:name="android.service.dream"
+                android:resource="@xml/low_light_clock_dream_metadata"/>
+        </service>
+        <service
+            android:name="com.android.systemui.selectiontoolbar.app.service.SysUiSelectionToolbarRenderService"
+            android:permission="android.permission.BIND_SELECTION_TOOLBAR_RENDER_SERVICE"
+            android:exported="true"/>
+        <service
+            android:name="com.android.systemui.personalcontext.SysuiVisualizerService"
+            android:permission="android.permission.BIND_INSIGHT_SURFACE_VISUALIZER_SERVICE"
+            android:enabled="false"
+            android:exported="true"
+            android:singleUser="true">
+            <intent-filter>
+                <action android:name="android.service.personalcontext.embedded.InsightSurfaceVisualizerService"/>
+            </intent-filter>
+        </service>
+        <service
+            android:name="com.android.systemui.personalcontext.AutofillRendererService"
+            android:permission="android.permission.BIND_CONTEXT_COMPONENT_SERVICE"
+            android:exported="true"
+            android:singleUser="true">
+            <intent-filter>
+                <action android:name="android.service.personalcontext.renderer.InsightRendererService"/>
+            </intent-filter>
+        </service>
+        <service
+            android:name="com.android.systemui.locationbutton.LocationButtonRenderService"
+            android:permission="android.permission.USE_LOCATION_BUTTON"
+            android:exported="true"
+            android:singleUser="true"/>
+        <receiver
+            android:name="androidx.remotecallback.ProviderRelayReceiver"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/Theme.SystemUI.Dialog.Alert"
+            android:name="com.android.serial.accessdialog.AccessDialogActivity"
+            android:permission="android.permission.MANAGE_SERIAL_PORTS"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:finishOnCloseSystemDialogs="true"/>
+        <activity
+            android:theme="@style/Theme.Transparent"
+            android:name="com.android.settingslib.users.CreateUserActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:launchMode="singleInstance"
+            android:finishOnCloseSystemDialogs="true"/>
+        <service
+            android:name="androidx.room.MultiInstanceInvalidationService"
+            android:exported="false"
+            android:directBootAware="true"/>
+        <activity
+            android:theme="@style/SudThemeGlifV2.DayNight"
+            android:name="com.android.settingslib.avatarpicker.AvatarPickerActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.android.avatarpicker.FULL_SCREEN_ACTIVITY"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="androidx.slice.compat.SlicePermissionActivity"
+            android:excludeFromRecents="true"/>
+        <provider
+            android:name="com.oplus.flashback.settings.search.SettingsSearchIndexablesProvider"
+            android:permission="android.permission.READ_SEARCH_INDEXABLES"
+            android:exported="true"
+            android:multiprocess="false"
+            android:authorities=".settings.search.SettingsSearchIndexablesProvider"
+            android:grantUriPermissions="true">
+            <intent-filter>
+                <action android:name="android.content.action.SEARCH_INDEXABLES_PROVIDER"/>
+            </intent-filter>
+        </provider>
+        <provider
+            android:name="com.oplus.flashback.provider.FlashbackCardWidgetProvider"
+            android:permission="com.oplus.permission.safe.ASSISTANT"
+            android:enabled="true"
+            android:exported="true"
+            android:authorities=".provider.FlashbackCardWidgetProvider">
+            <intent-filter>
+                <action android:name="com.oplus.seedling.action.SEEDLING_CARD"/>
+            </intent-filter>
+            <meta-data
+                android:name="oplus.seedling.provider"
+                android:value="upks/Flashback_AOD.upk;upks/Flashback_Zomato.upk;upks/Flashback_Swiggy.upk"/>
+        </provider>
+        <activity
+            android:theme="@style/PanelGuide"
+            android:name="com.oplus.flashback.view.ui.activity.GuidePanelActivity"
+            android:exported="false"
+            android:taskAffinity="com.android.settings"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTask"
+            android:configChanges="smallestScreenSize|screenSize|screenLayout|orientation"
+            android:resizeableActivity="false"
+            android:enableOnBackInvokedCallback="false"/>
+        <activity
+            android:theme="@style/FlashbackAppNoTitleTheme.PreferenceFragment"
+            android:label="@string/flashback_view_name"
+            android:name="com.oplus.flashback.settings.MainSettingsActivity"
+            android:permission="com.oplus.permission.safe.SETTINGS"
+            android:exported="true"
+            android:taskAffinity="com.android.settings"
+            android:excludeFromRecents="true"
+            android:screenOrientation="behind"
+            android:configChanges="smallestScreenSize|screenSize"
+            android:uiOptions="splitActionBarWhenNarrow"
+            android:resizeableActivity="false"
+            android:enableOnBackInvokedCallback="false">
+            <intent-filter>
+                <action android:name="oplus.intent.action.FLASHBACK_SETTINGS_ACTIVITY"/>
+                <action android:name="oppo.intent.action.FLASHBACK_SETTINGS_ACTIVITY"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/FlashbackAppNoTitleTheme.PreferenceFragment"
+            android:label="@string/flashback_support_app_title"
+            android:name="com.oplus.flashback.settings.AllowedPackagesSettingsActivity"
+            android:permission="com.oplus.permission.safe.SETTINGS"
+            android:exported="true"
+            android:taskAffinity="com.android.settings"
+            android:excludeFromRecents="true"
+            android:screenOrientation="behind"
+            android:configChanges="smallestScreenSize|screenSize"
+            android:resizeableActivity="false"
+            android:enableOnBackInvokedCallback="false">
+            <intent-filter>
+                <action android:name="oppo.intent.action.FLASH_BACK_SUPPORT_APPS_SETTINGS"/>
+                <action android:name="oplus.intent.action.FLASH_BACK_SUPPORT_APPS_SETTINGS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/FlashbackAppNoTitleTheme.PreferenceFragment"
+            android:name="com.oplus.flashback.settings.GuideSettingsActivity"
+            android:exported="false"
+            android:taskAffinity="com.android.settings"
+            android:excludeFromRecents="true"
+            android:screenOrientation="behind"
+            android:configChanges="smallestScreenSize|screenSize"
+            android:uiOptions="splitActionBarWhenNarrow"
+            android:resizeableActivity="false"
+            android:enableOnBackInvokedCallback="false"/>
+        <service
+            android:name="com.oplus.flashback.service.FlashViewsService"
+            android:permission="com.oplus.flashback.permission.FLASH_VIEWS_SERVICE"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="oplus.intent.action.FLASH_VIEWS_SERVICE"/>
+            </intent-filter>
+        </service>
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.oplus.flashback.seedling.RouteNavigationActivity"
+            android:permission="com.oplus.permission.safe.ASSISTANT"
+            android:exported="true"
+            android:taskAffinity="com.android.settings"
+            android:excludeFromRecents="true"
+            android:enableOnBackInvokedCallback="false">
+            <intent-filter>
+                <action android:name="oplus.intent.action.FLASH_BACK_ROUTE_NAVIGATIONS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <meta-data
+            android:name="dependencies:implementation:com.oplus.appprovider:settings"
+            android:value="2.1.6"/>
+        <meta-data
+            android:name="com.oplus.ocs.card.AUTH_CODE"
+            android:value="ADBFAiBHaHN6v5zUvIsFBlq9CD2Re9K23gYXkfaPsx7h2u527wIhAIT9KIcWqg0v/PBVaIoIAWWPrkHna6W5MmWwAWJjU6cabMly4w=="/>
+        <service
+            android:name="com.oplus.systemui.seedlingservice.baseservice.BaseService"
+            android:permission="com.oplus.seedlingservice.permission.BASE_SERVICE"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.oplus.seedlingservice.action.SEEDLING_SERVICE"/>
+            </intent-filter>
+        </service>
+        <provider
+            android:name="com.oplus.systemui.seedlingservice.baseservice.SeedlingProvider"
+            android:permission="com.oplus.permission.safe.ASSISTANT"
+            android:enabled="true"
+            android:exported="true"
+            android:authorities="com.oplus.systemui.seedlingservice.baseservice.SeedlingProvider">
+            <intent-filter>
+                <action android:name="com.oplus.seedling.action.SEEDLING_CARD"/>
+            </intent-filter>
+            <meta-data
+                android:name="oplus.seedling.provider"
+                android:value="RingModeTip.upk;Flashlight.upk;DND.upk;MediaControl.upk"/>
+        </provider>
+        <provider
+            android:name="com.oplus.systemui.seedlingservice.flashlight.FlashlightLiveAlertProvider"
+            android:enabled="true"
+            android:exported="false"
+            android:authorities="com.oplus.systemui.seedlingservice.flashlight.FlashlightLiveAlertProvider"/>
+        <meta-data
+            android:name="com.oplus.support:api-adapter"
+            android:value="13.3.3"/>
+        <provider
+            android:name="com.oplus.tingle.ipc.internal.TingleProvider"
+            android:exported="false"
+            android:multiprocess="true"
+            android:authorities="com.android.systemui.tingle"
+            android:directBootAware="true"/>
+        <meta-data
+            android:name="com.oplus.tingle:tingle"
+            android:value="3.1.0"/>
+        <provider
+            android:name="com.oplus.epona.internal.EponaProvider"
+            android:permission="com.oplus.permission.safe.SECURITY"
+            android:exported="true"
+            android:multiprocess="true"
+            android:authorities="com.android.systemui.oplus.epona"
+            android:directBootAware="true"/>
+        <meta-data
+            android:name="com.oplus.epona:epona"
+            android:value="2.6.2"/>
+        <meta-data
+            android:name="com.oplus.utils:loggerUtils"
+            android:value="1.0.1"/>
+        <meta-data
+            android:name="dependencies:implementation:com.oplus.utils:reflect"
+            android:value="2.1.1"/>
+        <provider
+            android:name="com.oplus.synergynotificationsdk.NotificationIntentProvider"
+            android:permission="com.oplus.permission.safe.CONNECTIVITY"
+            android:exported="true"
+            android:authorities="com.oplus.notificationintentprovider"/>
+        <meta-data
+            android:name="ONetSubscriberLocation"
+            android:value="/res/xml/onet_dbs_subscriber.xml"/>
+        <receiver
+            android:name="com.oplus.synergynotificationsdk.dbs.SynergyNotificationDbsReceiver"
+            android:permission="com.oplus.permission.safe.CONNECTIVITY"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.oplus.onet.DBS_STATIC_SUBSCRIBER"/>
+            </intent-filter>
+        </receiver>
+        <provider
+            android:name="com.oplus.pantaconnect.sdk.SdkInitProvider"
+            android:exported="false"
+            android:authorities="com.android.systemui.inner.init"/>
+        <receiver
+            android:name="com.heytap.accessory.platform.ServiceConnectionIndicationReceiver"
+            android:permission="com.heytap.accessory.permission.NOTIFICATION"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.heytap.accessory.action.SERVICE_CONNECTION_REQUESTED"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="com.heytap.accessory.platform.RegisterUponInstallReceiver"
+            android:permission="com.heytap.accessory.permission.NOTIFICATION"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.heytap.accessory.action.REGISTER_AGENT"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="com.heytap.accessory.stream.StreamConnReceiver"
+            android:permission="com.heytap.accessory.permission.NOTIFICATION"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.heytap.accessory.streamconnection"/>
+            </intent-filter>
+        </receiver>
+        <service
+            android:label="devicePluginService"
+            android:name="com.oplus.deviceplugin.sdk.SysUiPluginService"
+            android:permission="com.oppo.permission.safe.IOT"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.android.systemui.action.PLUGIN_QS_PANEL"/>
+            </intent-filter>
+        </service>
+        <meta-data
+            android:name="support_fn_nas"
+            android:value="true"/>
+        <receiver
+            android:name="com.heytap.mcs.extend.hangviews.action.HangViewsActionReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.heytap.mcs.extend.action.HANG_KEEP"/>
+                <action android:name="com.heytap.mcs.extend.action.HANG_SILENT"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="com.oplus.flexibletask.tips.TipsController.NotificationClickReceiver"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/DesktopWallpaperTheme"
+            android:name="com.android.wm.shell.desktopmode.DesktopWallpaperActivity"
+            android:taskAffinity="com.android.wm.shell.desktop_wallpaper"
+            android:excludeFromRecents="true"
+            android:launchMode="singleInstancePerTask"
+            android:showForAllUsers="true"/>
+        <activity
+            android:theme="@style/PackageUpdateActivityTheme"
+            android:name="com.android.wm.shell.packageupdate.PackageUpdateActivity"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTop"/>
+        <activity
+            android:theme="@style/TransparentTheme"
+            android:name="com.oplus.splitscreen.GestureSplitScreenNotSupportActivity"
+            android:permission="com.oplus.permission.safe.WINDOW"
+            android:exported="true"
+            android:taskAffinity="com.split.screen.notice"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"
+            android:configChanges="smallestScreenSize|screenSize|screenLayout|keyboardHidden|keyboard"
+            android:windowSoftInputMode="stateHidden"
+            android:finishOnCloseSystemDialogs="true">
+            <intent-filter>
+                <action android:name="oplus.intent.action.not.support.three.finger.split.screen"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <provider
+            android:name="com.android.wm.shell.back.BackAnimationControllerExt.BackInvokedProvider"
+            android:permission="com.oplus.permission.BACK_INVOKE_PROVIDER"
+            android:exported="true"
+            android:authorities="com.oplus.shell.BackInvokedProvider"/>
+        <provider
+            android:name="com.oplus.pantanal.seedling.file.provider.FileShareProvider"
+            android:readPermission="com.oplus.permission.safe.ASSISTANT"
+            android:enabled="true"
+            android:exported="false"
+            android:authorities="com.android.systemui.FileShareProvider"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/provider_file_paths"/>
+        </provider>
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="androidx.car.app.CarAppPermissionActivity"
+            android:exported="false"/>
+        <receiver
+            android:name="androidx.car.app.notification.CarAppNotificationBroadcastReceiver"
+            android:exported="false"/>
+    </application>
+</manifest>

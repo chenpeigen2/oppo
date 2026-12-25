@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:drawable="@drawable/vd_data_saver">
+    <target
+        android:name="circle_group"
+        android:animation="@drawable/_qs_data_saver_icon_off__0_res_0x7f0805bc"/>
+    <target
+        android:name="plus_group_exit"
+        android:animation="@drawable/_qs_data_saver_icon_off__1_res_0x7f0805bd"/>
+    <target
+        android:name="plus_path_exit"
+        android:animation="@drawable/_qs_data_saver_icon_off__2_res_0x7f0805be"/>
+    <target
+        android:name="plus_path_entry"
+        android:animation="@drawable/_qs_data_saver_icon_off__3_res_0x7f0805bf"/>
+</animated-vector>

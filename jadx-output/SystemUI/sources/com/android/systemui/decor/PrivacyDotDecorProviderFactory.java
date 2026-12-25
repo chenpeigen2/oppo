@@ -1,0 +1,27 @@
+package com.android.systemui.decor;
+
+import android.content.res.Resources;
+import com.android.systemui.R;
+import com.android.systemui.ScreenDecorations;
+import java.util.List;
+import kotlin.collections.CollectionsKt__CollectionsKt;
+
+/* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+/* loaded from: classes2.dex */
+public class PrivacyDotDecorProviderFactory implements DecorProviderFactory {
+    private final Resources res;
+
+    public PrivacyDotDecorProviderFactory(Resources resources) {
+        this.res = resources;
+    }
+
+    @Override // com.android.systemui.decor.DecorProviderFactory
+    public boolean getHasProviders() {
+        return !ScreenDecorations.isOplusPrivacyDotSupported() && this.res.getBoolean(R.bool.config_enablePrivacyDot);
+    }
+
+    @Override // com.android.systemui.decor.DecorProviderFactory
+    public List<DecorProvider> getProviders() {
+        return getHasProviders() ? CollectionsKt__CollectionsKt.listOf((Object[]) new PrivacyDotCornerDecorProviderImpl[]{new PrivacyDotCornerDecorProviderImpl(R.id.privacy_dot_top_left_container, 1, 0, R.layout.privacy_dot_top_left), new PrivacyDotCornerDecorProviderImpl(R.id.privacy_dot_top_right_container, 1, 2, R.layout.privacy_dot_top_right), new PrivacyDotCornerDecorProviderImpl(R.id.privacy_dot_bottom_left_container, 3, 0, R.layout.privacy_dot_bottom_left), new PrivacyDotCornerDecorProviderImpl(R.id.privacy_dot_bottom_right_container, 3, 2, R.layout.privacy_dot_bottom_right)}) : CollectionsKt__CollectionsKt.emptyList();
+    }
+}

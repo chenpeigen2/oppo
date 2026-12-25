@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:drawable="@drawable/vd_screenrecord">
+    <target
+        android:name="center"
+        android:animation="@drawable/_qs_screen_record_icon_on__0_res_0x7f0805e8"/>
+    <target
+        android:name="center_group"
+        android:animation="@drawable/_qs_screen_record_icon_on__1_res_0x7f0805e9"/>
+    <target
+        android:name="outer_group"
+        android:animation="@drawable/_qs_screen_record_icon_on__2_res_0x7f0805ea"/>
+</animated-vector>

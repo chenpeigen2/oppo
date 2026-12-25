@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:ordering="together">
+    <objectAnimator
+        android:interpolator="@drawable/__ic_media_pause_button_container__2__0_res_0x7f0801f9"
+        android:duration="167"
+        android:startOffset="0"
+        android:valueFrom="1.059"
+        android:valueTo="1.1776"
+        android:valueType="floatType"
+        android:propertyName="scaleX"/>
+    <objectAnimator
+        android:interpolator="@drawable/__ic_media_pause_button_container__2__1_res_0x7f0801fa"
+        android:duration="167"
+        android:startOffset="0"
+        android:valueFrom="1.0972"
+        android:valueTo="1.22"
+        android:valueType="floatType"
+        android:propertyName="scaleY"/>
+    <objectAnimator
+        android:interpolator="@drawable/__ic_media_pause_button_container__2__2_res_0x7f0801fb"
+        android:duration="333"
+        android:startOffset="167"
+        android:valueFrom="1.1776"
+        android:valueTo="1.059"
+        android:valueType="floatType"
+        android:propertyName="scaleX"/>
+    <objectAnimator
+        android:interpolator="@drawable/__ic_media_pause_button_container__2__3_res_0x7f0801fc"
+        android:duration="333"
+        android:startOffset="167"
+        android:valueFrom="1.22"
+        android:valueTo="1.0972"
+        android:valueType="floatType"
+        android:propertyName="scaleY"/>
+</set>

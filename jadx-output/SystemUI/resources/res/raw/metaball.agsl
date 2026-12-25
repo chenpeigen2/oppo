@@ -1,0 +1,44 @@
+
+// 时间变量（用于旋转动画）
+//@Range(u_time,0,1000,0.1)=1
+uniform float u_time;
+
+//@Label(彩色底图) - 通过 setInputShader 传入 BitmapShader
+uniform shader u_texture;
+// 纹理像素尺寸，须与 Bitmap 解码后 width/height 一致，否则取色会偏/被 CLAMP 拉边
+uniform vec2 u_textureSize;
+// @Range(u_radius,1)=1000
+uniform float u_radius;
+// @Vec2(u_centerPx,1)=[540,960]
+uniform vec2 u_centerPx;
+// 整体透明度
+//@Range(a_alpha,0,1,0.01)=0.5
+uniform float a_alpha;
+// 旋转速度（弧度/秒）
+//@Range(u_rotationSpeed,0,10,0.1)=0.1
+uniform float u_rotationSpeed;
+
+
+vec4 main(vec2 fragCoord) {
+    vec2 screenPx = fragCoord;
+    vec2 centerPx = u_centerPx;
+    // 必须用二维偏移，不能用标量 len：len/sizePx 会让 rel.x==rel.y，丢掉角度，整圈像素 UV 相同 -> 看起来一整块单色
+    vec2 offset = screenPx - centerPx;
+    float len = length(offset);
+    if(len > u_radius){
+        return vec4(0.0);
+    }else{
+        vec2 sizePx = vec2(u_radius * 2.0);
+        vec2 rel = offset / sizePx; // 圆内约 [-0.5,0.5]，保留方向才能铺开整张纹理
+        float rotationAngle = mod(u_time * u_rotationSpeed, 6.28318);
+        float c = cos(rotationAngle);
+        float s = sin(rotationAngle);
+        mat2 R = mat2(c, -s, s, c);
+        rel = R * rel;
+        vec2 rectUV = rel + 0.5;
+        vec4 colorA = u_texture.eval(rectUV * u_textureSize);
+//        colorA.rgb *= colorA.a;
+        colorA *= a_alpha;      // 整体透明度
+        return colorA;
+    }
+}

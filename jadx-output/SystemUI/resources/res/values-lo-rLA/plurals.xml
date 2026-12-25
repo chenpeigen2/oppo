@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="other">ໜ້າທີ %1$d ຈາກ %2$d</item>
+    </plurals>
+    <plurals name="flashback_support_app_unit">
+        <item quantity="other">%d ແອັບ</item>
+    </plurals>
+    <plurals name="keyguard_countdown_password_times">
+        <item quantity="other">ລອງໃໝ່ອີກຄັ້ງໃນ %d ວິນາທີ</item>
+    </plurals>
+    <plurals name="keyguard_face_failed_attempts_countdown">
+        <item quantity="other">ບໍ່ສາມາດໃຊ້ປົດລັອກດ້ວຍໃບໜ້າໄດ້ໃນຕອນນີ້. ລອງໃໝ່ອີກຄັ້ງໃນ %d ວິນາທີ.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_failed_attempts_countdown">
+        <item quantity="other">ບໍ່ສາມາດໃຊ້ປົດລັອກດ້ວຍລາຍນິ້ວມື ຫຼື ໃບໜ້າໄດ້ໃນຕອນນີ້. ລອງໃໝ່ອີກຄັ້ງໃນ %d ວິນາທີ.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_palm_failed_attempts_countdown">
+        <item quantity="other">ປິດ​ໃຊ້​ງານ​ປົດ​ລັອກ​ດ້ວຍລາຍນິ້ວມື, ໃບໜ້າ ແລະ ​ລາຍ​ຝາ​ມື​ແລ້ວ. ລອງໃໝ່ອີກຄັ້ງໃນ %d ວິນາທີ.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_failed_attempts_countdown">
+        <item quantity="other">ບໍ່ສາມາດໃຊ້ປົດ​ລັອກ​ດ້ວຍ​ລາຍ​ນິ້ວ​ມືໄດ້ໃນຕອນນີ້. ລອງໃໝ່ອີກຄັ້ງໃນ %d ວິນາທີ.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_palm_failed_attempts_countdown">
+        <item quantity="other">ປິດ​ໃຊ້​ງານ​ປົດ​ລັອກ​ດ້ວຍລາຍນິ້ວມື ແລະ ​ລາຍ​ຝາ​ມື​ແລ້ວ. ລອງໃໝ່ອີກຄັ້ງໃນ %d ວິນາທີ.</item>
+    </plurals>
+    <plurals name="keyguard_olock_too_many_failed_attempts_countdown">
+        <item quantity="other">ລອງໃໝ່ອີກຄັ້ງໃນ %d ວິນາທີ</item>
+    </plurals>
+    <plurals name="keyguard_password_failed_attempts_countdown">
+        <item quantity="other">ລັອກໂທລະສັບແລ້ວ. ລອງໃໝ່ອີກຄັ້ງໃນ %d ວິນາທີ.</item>
+    </plurals>
+    <plurals name="new_notification_count">
+        <item quantity="other">%d ການແຈ້ງເຕືອນ</item>
+    </plurals>
+    <plurals name="notification_child_count">
+        <item quantity="other">%d ການແຈ້ງເຕືອນ</item>
+    </plurals>
+    <plurals name="notification_count_content">
+        <item quantity="other">​ທ່ານ​ມີ %1$d ການ​ແຈ້ງ​ເຕືອນ​ໃໝ່​ຈາກ​ລະ​ບົບ​ສຳ​ເນົາ. ສັບ​ປ່ຽນ​ເປັນ​ສຳ​ເນົາ​ເພື່ອ​ເບິ່ງ​ພວກມັນ.</item>
+    </plurals>
+    <plurals name="notification_count_content_from_main">
+        <item quantity="other">​ທ່ານ​ມີ %1$d ການ​ແຈ້ງ​ເຕືອນ​ໃໝ່​ຈາກ​ລະ​ບົບ​ຫຼັກ. ສັບ​ປ່ຽນ​ເປັນ​ລະ​ບົບຫຼັກເພື່ອ​ເບິ່ງ​​ພວກມັນ.</item>
+    </plurals>
+    <plurals name="notification_hidden_content">
+        <item quantity="other">%d ການແຈ້ງເຕືອນ</item>
+    </plurals>
+    <plurals name="oplus_qs_more_button_fgs_adaptation">
+        <item quantity="other">%d ການ​ບໍ​ລິ​ການ​ທີ່​ໃຊ້​ງານ​ຢູ່</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_notify_des">
+        <item quantity="other">ອຸປະກອນຈະເຂົ້າສູ່ຮູບແບບປະຢັດພະລັງງານຂັ້ນສູງໃນ %d ວິນາທີ. ສາມາດໃຊ້ໄດ້ຫຼາຍແອັບເທົ່ານັ້ນ ແລະ ທ່ານບໍ່ສາມາດອອກຈາກໂໝດນີ້ໄດ້ດ້ວຍຕົນເອງ. ມັນຈະອອກໂດຍອັດຕະໂນມັດ ຫຼັງຈາກອຸປະກອນສາກໄດ້ 2%%.</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_unlock_des">
+        <item quantity="other">ອຸປະກອນຈະເຂົ້າສູ່ຮູບແບບປະຢັດພະລັງງານຂັ້ນສູງໃນ %d ວິນາທີ. ສາມາດໃຊ້ໄດ້ຫຼາຍແອັບເທົ່ານັ້ນ ແລະ ທ່ານບໍ່ສາມາດອອກຈາກໂໝດນີ້ໄດ້ດ້ວຍຕົນເອງ. ມັນຈະອອກໂດຍອັດຕະໂນມັດ ຫຼັງຈາກອຸປະກອນສາກໄດ້ 2%%.</item>
+    </plurals>
+    <plurals name="qs_detail_hotspot_ap_device">
+        <item quantity="other">ເຊື່ອມຕໍ່ %s ອຸປະກອນແລ້ວ</item>
+    </plurals>
+    <plurals name="qs_hotspot_secondary_label_platform_devices">
+        <item quantity="other">ອຸ​ປະ​ກອນ %d ເຄື່ອງ</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="other">%d ການແຈ້ງເຕືອນໃໝ່</item>
+    </plurals>
+</resources>

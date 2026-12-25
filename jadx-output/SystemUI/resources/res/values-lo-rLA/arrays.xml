@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="battery_options">
+        <item>ສະແດງເປັນເປີເຊັນສະເໝີ</item>
+        <item>ສະແດງເປີເຊັນຂອງພະລັງງານແບັດເຕີຣີໃນຂະນະທີ່ສາກ (ຄ່າເດີມ)</item>
+        <item>ບໍ່ສະແດງໄອຄອນນີ້</item>
+    </array>
+    <array name="clock_options">
+        <item>ສະແດງຊົ່ວໂມງ, ນາທີ ແລະວິນາທີ</item>
+        <item>ສະແດງຊົ່ວໂມງ ແລະນາທີ (ຄ່າເດີມ)</item>
+        <item>ບໍ່ສະແດງໄອຄອນນີ້</item>
+    </array>
+    <array name="nav_bar_layouts">
+        <item>ປົກກະຕິ</item>
+        <item>ກະທັດຮັດ</item>
+        <item>ຮັກສາໃຫ້ຢູ່ຊ້າຍມື</item>
+        <item>ຮັກສາໃຫ້ຢູ່ຂວາມື</item>
+    </array>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_gravity="center_horizontal"
+    android:layout_width="@dimen/kgd_fp_ql_image_layout_size"
+    android:layout_height="@dimen/kgd_fp_ql_image_layout_size"
+    android:layout_marginTop="32dp"
+    android:contentDescription="@string/fingerprint_ql_preview_description"
+    android:layout_marginStart="16.5dp">
+    <ImageView
+        android:layout_gravity="center"
+        android:id="@+id/image_item"
+        android:layout_width="@dimen/kgd_fp_ql_image_size"
+        android:layout_height="@dimen/kgd_fp_ql_image_size"
+        android:scaleType="fitXY"/>
+    <ImageView
+        android:layout_gravity="end|bottom"
+        android:id="@+id/image_app"
+        android:visibility="gone"
+        android:layout_width="@dimen/kgd_fp_ql_shortcut_second_app_size"
+        android:layout_height="@dimen/kgd_fp_ql_shortcut_second_app_size"
+        android:scaleType="fitXY"/>
+</FrameLayout>

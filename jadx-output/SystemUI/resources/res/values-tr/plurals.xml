@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="one">%d gün önce</item>
+        <item quantity="other">%d gün önce</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="one">%d dk. önce</item>
+        <item quantity="other">%d dk. önce</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="one">%d yıl önce</item>
+        <item quantity="other">%d yıl önce</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Sayfa %1$d / %2$d</item>
+        <item quantity="other">Sayfa %1$d / %2$d</item>
+    </plurals>
+    <plurals name="flashback_support_app_unit">
+        <item quantity="one">%d uygulama</item>
+        <item quantity="other">%d uygulama</item>
+    </plurals>
+    <plurals name="keyguard_countdown_password_times">
+        <item quantity="one">%d saniye sonra tekrar deneyin</item>
+        <item quantity="other">%d saniye sonra tekrar deneyin</item>
+    </plurals>
+    <plurals name="keyguard_face_failed_attempts_countdown">
+        <item quantity="one">Yüzle kilit açma şu anda kullanılamıyor. %d saniye sonra tekrar deneyin.</item>
+        <item quantity="other">Yüzle kilit açma şu anda kullanılamıyor. %d saniye sonra tekrar deneyin.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_failed_attempts_countdown">
+        <item quantity="one">Parmak iziyle veya yüzle kilit açma şu anda kullanılamıyor. %d saniye sonra tekrar deneyin.</item>
+        <item quantity="other">Parmak iziyle veya yüzle kilit açma şu anda kullanılamıyor. %d saniye sonra tekrar deneyin.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_failed_attempts_countdown">
+        <item quantity="one">Parmak iziyle kilit açma şu anda kullanılamıyor. %d saniye sonra tekrar deneyin.</item>
+        <item quantity="other">Parmak iziyle kilit açma şu anda kullanılamıyor. %d saniye sonra tekrar deneyin.</item>
+    </plurals>
+    <plurals name="keyguard_olock_too_many_failed_attempts_countdown">
+        <item quantity="one">%d saniye sonra tekrar deneyin</item>
+        <item quantity="other">%d saniye sonra tekrar deneyin</item>
+    </plurals>
+    <plurals name="keyguard_password_failed_attempts_countdown">
+        <item quantity="one">Telefon kilitli. %d saniye sonra tekrar deneyin.</item>
+        <item quantity="other">Telefon kilitli. %d saniye sonra tekrar deneyin.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d yeni bildirim</item>
+        <item quantity="other">%d yeni bildirim</item>
+    </plurals>
+    <plurals name="new_notification_count">
+        <item quantity="one">%d bildirim</item>
+        <item quantity="other">%d bildirim</item>
+    </plurals>
+    <plurals name="notification_child_count">
+        <item quantity="one">%d bildirim</item>
+        <item quantity="other">%d bildirim</item>
+    </plurals>
+    <plurals name="notification_count_content">
+        <item quantity="one">Sistem kopyasından gelen %1$d yeni bildiriminiz var. Görüntülemek için sistem kopyasına geçiş yapın.</item>
+        <item quantity="other">Sistem kopyasından gelen %1$d yeni bildiriminiz var. Görüntülemek için sistem kopyasına geçiş yapın.</item>
+    </plurals>
+    <plurals name="notification_count_content_from_main">
+        <item quantity="one">Ana sistemden gelen %1$d yeni bildiriminiz var. Görüntülemek için ana sisteme geçiş yapın.</item>
+        <item quantity="other">Ana sistemden gelen %1$d yeni bildiriminiz var. Görüntülemek için ana sisteme geçiş yapın.</item>
+    </plurals>
+    <plurals name="notification_hidden_content">
+        <item quantity="one">%d bildirim</item>
+        <item quantity="other">%d bildirim</item>
+    </plurals>
+    <plurals name="oplus_qs_more_button_fgs_adaptation">
+        <item quantity="one">%d etkin hizmet</item>
+        <item quantity="other">%d etkin hizmet</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_notify_des">
+        <item quantity="one">Cihazınız %d saniye içinde Süper güç tasarrufu moduna girecektir. Yalnızca birkaç uygulamayı kullanılabilir ve moddan manuel olarak çıkış yapamazsınız. Cihaz %%2&apos;ye kadar şarj edildikten sonra otomatik olarak çıkış yapacaktır.</item>
+        <item quantity="other">Cihazınız %d saniye içinde Süper güç tasarrufu moduna girecektir. Yalnızca birkaç uygulamayı kullanılabilir ve moddan manuel olarak çıkış yapamazsınız. Cihaz %%2&apos;ye kadar şarj edildikten sonra otomatik olarak çıkış yapacaktır.</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_unlock_des">
+        <item quantity="one">Cihazınız %d saniye içinde Süper güç tasarrufu moduna girecektir. Yalnızca birkaç uygulamayı kullanılabilir ve moddan manuel olarak çıkış yapamazsınız. Cihaz %%2&apos;ye kadar şarj edildikten sonra otomatik olarak çıkış yapacaktır.</item>
+        <item quantity="other">Cihazınız %d saniye içinde Süper güç tasarrufu moduna girecektir. Yalnızca birkaç uygulamayı kullanılabilir ve moddan manuel olarak çıkış yapamazsınız. Cihaz %%2&apos;ye kadar şarj edildikten sonra otomatik olarak çıkış yapacaktır.</item>
+    </plurals>
+    <plurals name="qs_detail_hotspot_ap_device">
+        <item quantity="one">%s cihaz bağlandı</item>
+        <item quantity="other">%s cihaz bağlandı</item>
+    </plurals>
+    <plurals name="qs_hotspot_secondary_label_platform_devices">
+        <item quantity="one">%d cihaz</item>
+        <item quantity="other">%d cihaz</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d yeni bildirim</item>
+        <item quantity="other">%d yeni bildirim</item>
+    </plurals>
+</resources>

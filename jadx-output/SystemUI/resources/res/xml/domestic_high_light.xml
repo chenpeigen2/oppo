@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+    <actions>
+        <item name="coloros.intent.action.VIEW_OCR"/>
+        <item name="coloros.intent.action.CODE_SCANNER"/>
+        <item name="coloros.intent.action.OBJECT_SCANNER"/>
+        <item name="coloros.intent.action.DOCUMENT_SCANNER"/>
+        <item name="coloros.intent.action.SHOPPING_SCANNER"/>
+        <item name="coloros.intent.action.PAPER_RESTORE_SCANNER"/>
+        <item name="coloros.intent.action.FORMULA_SCANNER"/>
+        <item name="coloros.intent.action.EXCEL_SCANNER"/>
+        <item name="coloros.intent.action.SCANNER_MAIN_PAGE"/>
+        <item name="coloros.intent.action.IMAGE_SCANNER"/>
+        <item name="oplus.intent.action.UNIFIED_TRANSLATE"/>
+        <item name="coloros.intent.action.SUPER_TEXT"/>
+        <item name="coloros.intent.action.DOCUMENT_CONVERT"/>
+        <item name="coloros.intent.action.PIC_PDF_CONVERT"/>
+        <item name="coloros.intent.action.HQ_DOC_SCANNER"/>
+        <item name="market.intent.action.MAIN_OPEN"/>
+        <item name="com.oplus.ocrscanner.PAY_APP_ACTION"/>
+        <item name="com.oplus.ocrscanner.SETTING_APP_SEARCH"/>
+        <item name="com.oplus.ocrscanner.PAY_APP_SETTING"/>
+        <item name="com.coloros.ocrscanner.ACTION_OPEN_SCAN_COPY_PREVIEW"/>
+    </actions>
+    <meta
+        AppCode="20148"
+        aiunit_download_enable="true"
+        aiunit_download_group="ai_scan,doc_scan"
+        color_material_enable="true"
+        com.oplus.aiunit.auth_style="0"
+        com.oplus.ocs.aiunit.authentication_style="interOcs"
+        document_support_version="1"
+        isSupport_HQ_DocScan="true"
+        is_export="false"
+        is_high_light="true"
+        is_integrated_version="true"
+        is_light="false"
+        is_support_unified_translate="true"
+        oplus_search_config="@ref/0x7f140003"
+        protocol_version_codes="209"
+        super_code_scan="true"
+        supportCustomSubjectRect="true"
+        supportRecognizeImage="true"
+        supportScanBarcode="true"
+        supportSpeechAssist="true"
+        supportSupperText="true"
+        supportTranslateDataSync="true"
+        support_custom_main_page="true"
+        support_deeplink="true"
+        support_document_convert="true"
+        support_mall_search="true"
+        support_mall_search_os15="true"
+        support_multi_barcode="true"
+        support_privacy_deeplink="true"
+        support_recognize_picture="true"
+        support_scan_course="true"
+        support_sidebar_search="true"
+        support_super_text="true"
+        support_xiaobu_picture="true"
+        upd_base_account="2.5.0"
+        versionCommit="aed4b18"
+        versionDate="260409"/>
+</config>

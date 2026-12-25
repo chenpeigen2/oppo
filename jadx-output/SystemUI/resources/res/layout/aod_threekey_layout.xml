@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center"
+    android:layout_gravity="center"
+    android:id="@+id/threekey_root_view"
+    android:background="@android:color/black"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <ImageView
+            android:id="@+id/threekey_icon"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:tint="@android:color/white"/>
+        <TextView
+            android:textSize="@dimen/font_size_7"
+            android:textColor="@android:color/white"
+            android:id="@+id/threekey_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=""/>
+    </LinearLayout>
+</RelativeLayout>

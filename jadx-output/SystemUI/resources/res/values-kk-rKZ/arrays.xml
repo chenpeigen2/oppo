@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="battery_options">
+        <item>Әрдайым пайызбен көрсетілсін</item>
+        <item>Батарея қуатының пайызы қуаттау кезінде көрсетілсін (әдепкі)</item>
+        <item>Осы белгіше көрсетілмесін</item>
+    </array>
+    <array name="clock_options">
+        <item>Сағат, минут және секунд көрсетілсін</item>
+        <item>Сағат және минут көрсетілсін (әдепкі)</item>
+        <item>Осы белгіше көрсетілмесін</item>
+    </array>
+    <array name="nav_bar_layouts">
+        <item>Қалыпты</item>
+        <item>Шағын</item>
+        <item>Сол жақты ұстау</item>
+        <item>Оң жақты ұстау</item>
+    </array>
+</resources>

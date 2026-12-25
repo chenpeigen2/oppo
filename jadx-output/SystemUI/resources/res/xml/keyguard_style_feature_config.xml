@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<OplusKeyguardStyle xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <Feature
+        app:name="oplus_keyguard_style_foreground_drawable"
+        app:package_dependent=""/>
+    <Feature
+        app:name="oplus_keyguard_style_dual_clock"
+        app:package_dependent=""/>
+    <Feature
+        app:name="oplus_keyguard_style_keyguard_pictorial"
+        app:package_dependent=""/>
+    <Feature
+        app:name="oplus_keyguard_style_charging_info"
+        app:package_dependent=""/>
+    <Feature
+        app:name="oplus_keyguard_style_big_clock"
+        app:package_dependent=""/>
+    <Feature
+        app:name="oplus_keyguard_style_hdr_effect"
+        app:package_dependent=""/>
+</OplusKeyguardStyle>

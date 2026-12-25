@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <com.coui.appcompat.checkbox.COUICheckBox
+        android:textSize="@dimen/usb_permission_checkbox_text_size"
+        android:textColor="?attr/couiColorLabelSecondary"
+        android:gravity="center"
+        android:id="@+id/opus_usb_permission_dialog_checkbox"
+        android:clickable="true"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/usb_permission_checkbox_margintop"
+        android:layout_marginBottom="@dimen/usb_permission_checkbox_marginstart"
+        android:layout_marginStart="@dimen/usb_permission_checkbox_marginstart"
+        android:layout_marginEnd="@dimen/usb_permission_checkbox_marginstart"/>
+</LinearLayout>

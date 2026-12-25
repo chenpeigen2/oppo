@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.oplus.systemui.notification.lockscreen.capsule.CapsuleBackgroundView
+        android:id="@+id/capsule_item_bg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+    <FrameLayout
+        android:id="@+id/fl_capsule_blur"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/capsule_item_frame_height">
+        <FrameLayout
+            android:layout_gravity="center_horizontal"
+            android:id="@+id/capsule_item_context_container"
+            android:layout_width="@dimen/capsule_single_item_width"
+            android:layout_height="@dimen/capsule_item_height"/>
+    </FrameLayout>
+    <com.oplus.systemui.notification.lockscreen.capsule.stroke.StrokeView
+        android:id="@+id/capsuleStrokeView"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+    <com.oplus.systemui.notification.lockscreen.capsule.CapsuleScrimView
+        android:id="@+id/capsule_scrim"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+</merge>

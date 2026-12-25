@@ -1,0 +1,35 @@
+package androidx.compose.material3.internal;
+
+import androidx.compose.foundation.shape.CornerSizeKt;
+import androidx.compose.material3.ShapeWithHorizontalCenterOptically;
+import androidx.compose.runtime.MutableState;
+import androidx.compose.ui.graphics.Outline;
+import androidx.compose.ui.unit.Density;
+import androidx.compose.ui.unit.LayoutDirection;
+import kotlin.ranges.ClosedFloatingPointRange;
+import kotlin.ranges.RangesKt__RangesKt;
+import kotlin.ranges.RangesKt___RangesKt;
+
+/* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+/* loaded from: classes5.dex */
+public final class AnimatedShapeKt$rememberAnimatedShape$1$1 implements ShapeWithHorizontalCenterOptically {
+    public /* synthetic */ AnimatedShapeState $state;
+    public MutableState clampedRange$delegate;
+
+    @Override // androidx.compose.material3.ShapeWithHorizontalCenterOptically, androidx.compose.ui.graphics.Shape
+    /* renamed from: createOutline-Pq9zytI */
+    public final Outline mo170createOutlinePq9zytI(long j, LayoutDirection layoutDirection, Density density) {
+        AnimatedShapeState animatedShapeState = this.$state;
+        animatedShapeState.m1926setSizeuvyYCjk(j);
+        setClampedRange(RangesKt__RangesKt.rangeTo(0.0f, Float.intBitsToFloat((int) (4294967295L & j)) / 2.0f));
+        return animatedShapeState.getShape().copy(CornerSizeKt.CornerSize(((Number) RangesKt___RangesKt.coerceIn(Float.valueOf(animatedShapeState.m1928topStartTmRCtEA(animatedShapeState.size, animatedShapeState.density)), getClampedRange())).floatValue()), CornerSizeKt.CornerSize(((Number) RangesKt___RangesKt.coerceIn(Float.valueOf(animatedShapeState.m1927topEndTmRCtEA(animatedShapeState.size, animatedShapeState.density)), getClampedRange())).floatValue()), CornerSizeKt.CornerSize(((Number) RangesKt___RangesKt.coerceIn(Float.valueOf(animatedShapeState.m1923bottomEndTmRCtEA(animatedShapeState.size, animatedShapeState.density)), getClampedRange())).floatValue()), CornerSizeKt.CornerSize(((Number) RangesKt___RangesKt.coerceIn(Float.valueOf(animatedShapeState.m1924bottomStartTmRCtEA(animatedShapeState.size, animatedShapeState.density)), getClampedRange())).floatValue())).mo170createOutlinePq9zytI(j, layoutDirection, density);
+    }
+
+    public final ClosedFloatingPointRange getClampedRange() {
+        return (ClosedFloatingPointRange) this.clampedRange$delegate.getValue();
+    }
+
+    public final void setClampedRange(ClosedFloatingPointRange closedFloatingPointRange) {
+        this.clampedRange$delegate.setValue(closedFloatingPointRange);
+    }
+}

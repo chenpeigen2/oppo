@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/btn_root"
+    android:clickable="true"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <TextView
+        android:textSize="@dimen/dialog_item_text_size"
+        android:textColor="@color/coui_color_label_primary"
+        android:gravity="start"
+        android:id="@+id/title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minHeight="@dimen/settings_panel_radio_button_text_min_height"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:layout_centerVertical="true"
+        android:fontFamily="OPPO Sans 4.0"
+        android:textDirection="locale"
+        android:layout_marginStart="@dimen/settings_panel_hint_string_margin_horizontal"
+        android:layout_toStartOf="@+id/selected"
+        android:layout_alignParentStart="true"
+        android:paddingVertical="@dimen/settings_panel_item_radio_padding_vertical"
+        android:textFontWeight="500"/>
+    <RadioButton
+        android:id="@+id/selected"
+        android:background="@color/transparent"
+        android:focusable="false"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="@dimen/settings_panel_item_radio_margin_start"
+        android:layout_marginEnd="@dimen/settings_panel_item_radio_margin_end"
+        android:layout_alignParentEnd="true"
+        android:forceDarkAllowed="false"/>
+    <View
+        android:background="@color/coui_color_divider"
+        android:layout_width="wrap_content"
+        android:layout_height="0.2dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="@dimen/settings_panel_hint_string_margin_horizontal"
+        android:layout_marginEnd="@dimen/settings_panel_item_radio_margin_end"/>
+</RelativeLayout>

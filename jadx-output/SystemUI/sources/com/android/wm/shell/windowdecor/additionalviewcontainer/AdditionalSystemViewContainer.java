@@ -1,0 +1,84 @@
+package com.android.wm.shell.windowdecor.additionalviewcontainer;
+
+import android.content.Context;
+import android.view.LayoutInflater;
+import android.view.SurfaceControl;
+import android.view.View;
+import android.view.ViewGroup;
+import android.view.WindowManager;
+import com.android.wm.shell.windowdecor.WindowManagerWrapper;
+import kotlin.jvm.internal.DefaultConstructorMarker;
+
+/* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+/* loaded from: classes7.dex */
+public final class AdditionalSystemViewContainer extends AdditionalViewContainer {
+    private final WindowManager.LayoutParams lp;
+    private final View view;
+    private final WindowManagerWrapper windowManagerWrapper;
+
+    /* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+    /* loaded from: classes4.dex */
+    public final class Factory {
+        public final AdditionalSystemViewContainer create(WindowManagerWrapper windowManagerWrapper, int i, int i2, int i3, int i4, int i5, int i6, View view) {
+            return new AdditionalSystemViewContainer(windowManagerWrapper, i, i2, i3, i4, i5, i6, 0, false, view, 384, (DefaultConstructorMarker) null);
+        }
+    }
+
+    public AdditionalSystemViewContainer(WindowManagerWrapper windowManagerWrapper, int i, int i2, int i3, int i4, int i5, int i6, int i7, boolean z, View view) {
+        this.windowManagerWrapper = windowManagerWrapper;
+        this.view = view;
+        WindowManager.LayoutParams layoutParams = new WindowManager.LayoutParams(i4, i5, i2, i3, 2024, i6, -2);
+        layoutParams.setTitle("Additional view container of Task=" + i);
+        layoutParams.gravity = 51;
+        layoutParams.setTrustedOverlay();
+        layoutParams.forciblyShownTypes = i7;
+        if (z) {
+            layoutParams.setFitInsetsTypes(0);
+            layoutParams.layoutInDisplayCutoutMode = 3;
+        }
+        this.lp = layoutParams;
+        windowManagerWrapper.addView(getView(), layoutParams);
+    }
+
+    public final WindowManager.LayoutParams getLp() {
+        return this.lp;
+    }
+
+    @Override // com.android.wm.shell.windowdecor.additionalviewcontainer.AdditionalViewContainer
+    public View getView() {
+        return this.view;
+    }
+
+    @Override // com.android.wm.shell.windowdecor.additionalviewcontainer.AdditionalViewContainer
+    public void releaseView() {
+        this.windowManagerWrapper.removeViewImmediate(getView());
+    }
+
+    @Override // com.android.wm.shell.windowdecor.additionalviewcontainer.AdditionalViewContainer
+    public void setPosition(SurfaceControl.Transaction transaction, float f, float f2) {
+        WindowManager.LayoutParams layoutParams = (WindowManager.LayoutParams) getView().getLayoutParams();
+        layoutParams.x = (int) f;
+        layoutParams.y = (int) f2;
+        this.windowManagerWrapper.updateViewLayout(getView(), layoutParams);
+    }
+
+    public /* synthetic */ AdditionalSystemViewContainer(WindowManagerWrapper windowManagerWrapper, int i, int i2, int i3, int i4, int i5, int i6, int i7, boolean z, View view, int i8, DefaultConstructorMarker defaultConstructorMarker) {
+        this(windowManagerWrapper, i, i2, i3, i4, i5, i6, (i8 & 128) != 0 ? 0 : i7, (i8 & 256) != 0 ? false : z, view);
+    }
+
+    public /* synthetic */ AdditionalSystemViewContainer(Context context, WindowManagerWrapper windowManagerWrapper, int i, int i2, int i3, int i4, int i5, int i6, int i7, boolean z, int i8, DefaultConstructorMarker defaultConstructorMarker) {
+        this(context, windowManagerWrapper, i, i2, i3, i4, i5, i6, i7, (i8 & 512) != 0 ? false : z);
+    }
+
+    public AdditionalSystemViewContainer(Context context, WindowManagerWrapper windowManagerWrapper, int i, int i2, int i3, int i4, int i5, int i6, int i7, boolean z) {
+        this(windowManagerWrapper, i, i2, i3, i4, i5, i6, 0, z, LayoutInflater.from(context).inflate(i7, (ViewGroup) null), 128, (DefaultConstructorMarker) null);
+    }
+
+    public /* synthetic */ AdditionalSystemViewContainer(Context context, WindowManagerWrapper windowManagerWrapper, int i, int i2, int i3, int i4, int i5, int i6, boolean z, int i7, DefaultConstructorMarker defaultConstructorMarker) {
+        this(context, windowManagerWrapper, i, i2, i3, i4, i5, i6, (i7 & 256) != 0 ? false : z);
+    }
+
+    public AdditionalSystemViewContainer(Context context, WindowManagerWrapper windowManagerWrapper, int i, int i2, int i3, int i4, int i5, int i6, boolean z) {
+        this(windowManagerWrapper, i, i2, i3, i4, i5, i6, 0, z, new View(context), 128, (DefaultConstructorMarker) null);
+    }
+}

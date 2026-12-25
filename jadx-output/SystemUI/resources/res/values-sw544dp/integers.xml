@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="aod_surface_background_frame_left_offset">1</integer>
+    <integer name="aod_surface_background_frame_right_offset">4</integer>
+    <integer name="aod_surface_bitmap_scale_width">23</integer>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="battery_options">
+        <item>הצג תמיד באחוזים</item>
+        <item>הצג אחוזים של עוצמת הסוללה במהלך הטעינה (ברירת מחדל)</item>
+        <item>אל תציג סמל זה</item>
+    </array>
+    <array name="clock_options">
+        <item>הצג שעות, דקות ושניות</item>
+        <item>הצג שעות ודקות (ברירת מחדל)</item>
+        <item>אל תציג סמל זה</item>
+    </array>
+    <array name="nav_bar_layouts">
+        <item>רגיל</item>
+        <item>קומפקטי</item>
+        <item>הישאר בשמאל</item>
+        <item>הישאר בימין</item>
+    </array>
+</resources>

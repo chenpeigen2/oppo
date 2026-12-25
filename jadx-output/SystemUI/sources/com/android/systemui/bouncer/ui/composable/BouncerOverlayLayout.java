@@ -1,0 +1,43 @@
+package com.android.systemui.bouncer.ui.composable;
+
+import kotlin.enums.EnumEntries;
+import kotlin.enums.EnumEntriesKt;
+
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+/* loaded from: classes6.dex */
+public final class BouncerOverlayLayout {
+    public static final /* synthetic */ EnumEntries $ENTRIES;
+    public static final /* synthetic */ BouncerOverlayLayout[] $VALUES;
+    public static final BouncerOverlayLayout BELOW_USER_SWITCHER;
+    public static final BouncerOverlayLayout BESIDE_USER_SWITCHER;
+    public static final BouncerOverlayLayout SPLIT_BOUNCER;
+    public static final BouncerOverlayLayout STANDARD_BOUNCER;
+
+    static {
+        BouncerOverlayLayout bouncerOverlayLayout = new BouncerOverlayLayout("STANDARD_BOUNCER", 0);
+        STANDARD_BOUNCER = bouncerOverlayLayout;
+        BouncerOverlayLayout bouncerOverlayLayout2 = new BouncerOverlayLayout("BELOW_USER_SWITCHER", 1);
+        BELOW_USER_SWITCHER = bouncerOverlayLayout2;
+        BouncerOverlayLayout bouncerOverlayLayout3 = new BouncerOverlayLayout("BESIDE_USER_SWITCHER", 2);
+        BESIDE_USER_SWITCHER = bouncerOverlayLayout3;
+        BouncerOverlayLayout bouncerOverlayLayout4 = new BouncerOverlayLayout("SPLIT_BOUNCER", 3);
+        SPLIT_BOUNCER = bouncerOverlayLayout4;
+        BouncerOverlayLayout[] bouncerOverlayLayoutArr = {bouncerOverlayLayout, bouncerOverlayLayout2, bouncerOverlayLayout3, bouncerOverlayLayout4};
+        $VALUES = bouncerOverlayLayoutArr;
+        $ENTRIES = EnumEntriesKt.enumEntries(bouncerOverlayLayoutArr);
+    }
+
+    public static EnumEntries getEntries() {
+        return $ENTRIES;
+    }
+
+    public static BouncerOverlayLayout valueOf(String str) {
+        return (BouncerOverlayLayout) Enum.valueOf(BouncerOverlayLayout.class, str);
+    }
+
+    public static BouncerOverlayLayout[] values() {
+        return (BouncerOverlayLayout[]) $VALUES.clone();
+    }
+}

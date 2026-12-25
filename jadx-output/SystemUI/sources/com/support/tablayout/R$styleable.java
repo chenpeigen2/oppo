@@ -1,0 +1,10 @@
+package com.support.tablayout;
+
+import android.R;
+
+/* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+/* loaded from: classes8.dex */
+public abstract class R$styleable {
+    public static final int[] COUITabItem = {R.attr.icon, R.attr.layout, R.attr.text};
+    public static final int[] COUITabLayout = {com.android.systemui.R.attr.couiTabAutoResize, com.android.systemui.R.attr.couiTabBackground, com.android.systemui.R.attr.couiTabBottomDividerColor, com.android.systemui.R.attr.couiTabBottomDividerEnabled, com.android.systemui.R.attr.couiTabButtonMarginEnd, com.android.systemui.R.attr.couiTabContentStart, com.android.systemui.R.attr.couiTabEnableVibrator, com.android.systemui.R.attr.couiTabFontFamily, com.android.systemui.R.attr.couiTabGravity, com.android.systemui.R.attr.couiTabIndicatorBackgroundColor, com.android.systemui.R.attr.couiTabIndicatorBackgroundHeight, com.android.systemui.R.attr.couiTabIndicatorBackgroundPaddingLeft, com.android.systemui.R.attr.couiTabIndicatorBackgroundPaddingRight, com.android.systemui.R.attr.couiTabIndicatorColor, com.android.systemui.R.attr.couiTabIndicatorDisableColor, com.android.systemui.R.attr.couiTabIndicatorHeight, com.android.systemui.R.attr.couiTabIndicatorWidthRatio, com.android.systemui.R.attr.couiTabMaxWidth, com.android.systemui.R.attr.couiTabMinDivider, com.android.systemui.R.attr.couiTabMinMargin, com.android.systemui.R.attr.couiTabMinWidth, com.android.systemui.R.attr.couiTabMode, com.android.systemui.R.attr.couiTabPadding, com.android.systemui.R.attr.couiTabPaddingBottom, com.android.systemui.R.attr.couiTabPaddingEnd, com.android.systemui.R.attr.couiTabPaddingStart, com.android.systemui.R.attr.couiTabPaddingTop, com.android.systemui.R.attr.couiTabResizeTextColor, com.android.systemui.R.attr.couiTabSelectedFontFamily, com.android.systemui.R.attr.couiTabSelectedTextColor, com.android.systemui.R.attr.couiTabTextAppearance, com.android.systemui.R.attr.couiTabTextColor, com.android.systemui.R.attr.couiTabTextSize};
+}

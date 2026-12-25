@@ -1,0 +1,160 @@
+package androidx.preference;
+
+import android.R;
+import android.app.Activity;
+import android.app.AlertDialog;
+import android.app.Dialog;
+import android.app.DialogFragment;
+import android.content.ComponentCallbacks2;
+import android.content.DialogInterface;
+import android.graphics.Bitmap;
+import android.graphics.Canvas;
+import android.graphics.drawable.BitmapDrawable;
+import android.graphics.drawable.Drawable;
+import android.os.Bundle;
+import android.text.TextUtils;
+import android.view.LayoutInflater;
+import android.view.View;
+import android.view.ViewGroup;
+import android.view.WindowInsets;
+import android.widget.TextView;
+import androidx.preference.DialogPreference;
+import com.oplus.synergynotificationsdk.contants.Constants;
+import okio.Path$$ExternalSyntheticBUOutline0;
+
+/* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+/* loaded from: classes5.dex */
+public abstract class PreferenceDialogFragment extends DialogFragment implements DialogInterface.OnClickListener {
+    public BitmapDrawable mDialogIcon;
+    public int mDialogLayoutRes;
+    public CharSequence mDialogMessage;
+    public CharSequence mDialogTitle;
+    public CharSequence mNegativeButtonText;
+    public CharSequence mPositiveButtonText;
+    public DialogPreference mPreference;
+    public int mWhichButtonClicked;
+
+    @Deprecated
+    public DialogPreference getPreference() {
+        if (this.mPreference == null) {
+            this.mPreference = (DialogPreference) ((DialogPreference.TargetFragment) getTargetFragment()).findPreference(getArguments().getString(Constants.KEY));
+        }
+        return this.mPreference;
+    }
+
+    public boolean needInputMethod() {
+        return false;
+    }
+
+    public void onBindDialogView(View view) {
+        int i;
+        View viewFindViewById = view.findViewById(R.id.message);
+        if (viewFindViewById != null) {
+            CharSequence charSequence = this.mDialogMessage;
+            if (TextUtils.isEmpty(charSequence)) {
+                i = 8;
+            } else {
+                if (viewFindViewById instanceof TextView) {
+                    ((TextView) viewFindViewById).setText(charSequence);
+                }
+                i = 0;
+            }
+            if (viewFindViewById.getVisibility() != i) {
+                viewFindViewById.setVisibility(i);
+            }
+        }
+    }
+
+    @Override // android.content.DialogInterface.OnClickListener
+    public void onClick(DialogInterface dialogInterface, int i) {
+        this.mWhichButtonClicked = i;
+    }
+
+    @Override // android.app.DialogFragment, android.app.Fragment
+    public void onCreate(Bundle bundle) {
+        super.onCreate(bundle);
+        ComponentCallbacks2 targetFragment = getTargetFragment();
+        if (!(targetFragment instanceof DialogPreference.TargetFragment)) {
+            Path$$ExternalSyntheticBUOutline0.m$1("Target fragment must implement TargetFragment interface");
+            return;
+        }
+        DialogPreference.TargetFragment targetFragment2 = (DialogPreference.TargetFragment) targetFragment;
+        String string = getArguments().getString(Constants.KEY);
+        if (bundle != null) {
+            this.mDialogTitle = bundle.getCharSequence("PreferenceDialogFragment.title");
+            this.mPositiveButtonText = bundle.getCharSequence("PreferenceDialogFragment.positiveText");
+            this.mNegativeButtonText = bundle.getCharSequence("PreferenceDialogFragment.negativeText");
+            this.mDialogMessage = bundle.getCharSequence("PreferenceDialogFragment.message");
+            this.mDialogLayoutRes = bundle.getInt("PreferenceDialogFragment.layout", 0);
+            Bitmap bitmap = (Bitmap) bundle.getParcelable("PreferenceDialogFragment.icon");
+            if (bitmap != null) {
+                this.mDialogIcon = new BitmapDrawable(getResources(), bitmap);
+                return;
+            }
+            return;
+        }
+        DialogPreference dialogPreference = (DialogPreference) targetFragment2.findPreference(string);
+        this.mPreference = dialogPreference;
+        this.mDialogTitle = dialogPreference.getDialogTitle();
+        this.mPositiveButtonText = this.mPreference.getPositiveButtonText();
+        this.mNegativeButtonText = this.mPreference.getNegativeButtonText();
+        this.mDialogMessage = this.mPreference.getDialogMessage();
+        this.mDialogLayoutRes = this.mPreference.getDialogLayoutResource();
+        Drawable dialogIcon = this.mPreference.getDialogIcon();
+        if (dialogIcon == null || (dialogIcon instanceof BitmapDrawable)) {
+            this.mDialogIcon = (BitmapDrawable) dialogIcon;
+            return;
+        }
+        Bitmap bitmapCreateBitmap = Bitmap.createBitmap(dialogIcon.getIntrinsicWidth(), dialogIcon.getIntrinsicHeight(), Bitmap.Config.ARGB_8888);
+        Canvas canvas = new Canvas(bitmapCreateBitmap);
+        dialogIcon.setBounds(0, 0, canvas.getWidth(), canvas.getHeight());
+        dialogIcon.draw(canvas);
+        this.mDialogIcon = new BitmapDrawable(getResources(), bitmapCreateBitmap);
+    }
+
+    @Override // android.app.DialogFragment
+    public Dialog onCreateDialog(Bundle bundle) {
+        Activity activity = getActivity();
+        this.mWhichButtonClicked = -2;
+        AlertDialog.Builder negativeButton = new AlertDialog.Builder(activity).setTitle(this.mDialogTitle).setIcon(this.mDialogIcon).setPositiveButton(this.mPositiveButtonText, this).setNegativeButton(this.mNegativeButtonText, this);
+        int i = this.mDialogLayoutRes;
+        View viewInflate = i != 0 ? LayoutInflater.from(activity).inflate(i, (ViewGroup) null) : null;
+        if (viewInflate != null) {
+            onBindDialogView(viewInflate);
+            negativeButton.setView(viewInflate);
+        } else {
+            negativeButton.setMessage(this.mDialogMessage);
+        }
+        onPrepareDialogBuilder(negativeButton);
+        AlertDialog alertDialogCreate = negativeButton.create();
+        if (needInputMethod()) {
+            alertDialogCreate.getWindow().getDecorView().getWindowInsetsController().show(WindowInsets.Type.ime());
+        }
+        return alertDialogCreate;
+    }
+
+    public abstract void onDialogClosed(boolean z);
+
+    @Override // android.app.DialogFragment, android.content.DialogInterface.OnDismissListener
+    public final void onDismiss(DialogInterface dialogInterface) {
+        super.onDismiss(dialogInterface);
+        onDialogClosed(this.mWhichButtonClicked == -1);
+    }
+
+    public void onPrepareDialogBuilder(AlertDialog.Builder builder) {
+    }
+
+    @Override // android.app.DialogFragment, android.app.Fragment
+    public void onSaveInstanceState(Bundle bundle) {
+        super.onSaveInstanceState(bundle);
+        bundle.putCharSequence("PreferenceDialogFragment.title", this.mDialogTitle);
+        bundle.putCharSequence("PreferenceDialogFragment.positiveText", this.mPositiveButtonText);
+        bundle.putCharSequence("PreferenceDialogFragment.negativeText", this.mNegativeButtonText);
+        bundle.putCharSequence("PreferenceDialogFragment.message", this.mDialogMessage);
+        bundle.putInt("PreferenceDialogFragment.layout", this.mDialogLayoutRes);
+        BitmapDrawable bitmapDrawable = this.mDialogIcon;
+        if (bitmapDrawable != null) {
+            bundle.putParcelable("PreferenceDialogFragment.icon", bitmapDrawable.getBitmap());
+        }
+    }
+}

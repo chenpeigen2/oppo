@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.systemui.qs.OplusQSBottomImpl xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:id="@+id/qs_bottom"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <com.oplus.systemui.qs.base.widget.OplusQSPageIndicator
+        android:layout_gravity="center_horizontal"
+        android:id="@+id/bottom_page_indicator"
+        android:visibility="invisible"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/qs_bottom_indicator_height"
+        android:layout_marginBottom="@dimen/qs_bottom_indicator_margin_bottom"
+        android:importantForAccessibility="yes"
+        app:dotColor="@color/status_bar_qs_page_indicator_unselected_color"
+        app:dotSize="6dp"
+        app:dotSpacing="3dp"
+        app:dotStrokeWidth="@dimen/coui_page_indicator_dot_stroke_width"
+        app:traceDotColor="@color/status_bar_qs_page_indicator_color"/>
+    <include
+        android:id="@+id/qs_brightness"
+        layout="@layout/oplus_quick_settings_brightness_dialog"/>
+    <TextView
+        android:textAppearance="?attr/couiTextAppearanceSmallButton"
+        android:textSize="@dimen/qs_footer_carrier_size"
+        android:textColor="@color/status_bar_qs_footer_text_color"
+        android:gravity="center"
+        android:layout_gravity="center_horizontal"
+        android:id="@+id/qs_footer_security"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="16dp"
+        android:layout_marginTop="8dp"
+        android:includeFontPadding="false"
+        android:drawablePadding="@dimen/qs_footer_iconDrawable_padding"
+        android:layout_marginStart="@dimen/qs_footer_security_margin_start_end"
+        android:layout_marginEnd="@dimen/qs_footer_security_margin_start_end"/>
+</com.oplus.systemui.qs.OplusQSBottomImpl>

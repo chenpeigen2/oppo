@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="one">%d दिन पहले</item>
+        <item quantity="other">%d दिन पहले</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="one">%d मिनट पहले</item>
+        <item quantity="other">%d मिनट पहले</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="one">%d साल पहले</item>
+        <item quantity="other">%d साल पहले</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">%2$d का %1$d पेज</item>
+        <item quantity="other">%2$d का %1$d पेज</item>
+    </plurals>
+    <plurals name="flashback_support_app_unit">
+        <item quantity="one">%d ऐप</item>
+        <item quantity="other">%d ऐप</item>
+    </plurals>
+    <plurals name="keyguard_countdown_password_times">
+        <item quantity="one">%d सेकंड में फिर से आज़माएँ</item>
+        <item quantity="other">%d सेकंड में फिर से आज़माएँ</item>
+    </plurals>
+    <plurals name="keyguard_face_failed_attempts_countdown">
+        <item quantity="one">फेस अनलॉक को अभी इस्तेमाल नहीं किया जा सकता। %d सेकंड में पुनः प्रयास करें।</item>
+        <item quantity="other">फेस अनलॉक को अभी इस्तेमाल नहीं किया जा सकता। %d सेकंड में पुनः प्रयास करें।</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_failed_attempts_countdown">
+        <item quantity="one">फिंगरप्रिंट या फेस अनलॉक अभी इस्तेमाल नहीं किया जा सकता। %d सेकंड में पुनः प्रयास करें।</item>
+        <item quantity="other">फिंगरप्रिंट या फेस अनलॉक अभी इस्तेमाल नहीं किया जा सकता। %d सेकंड में पुनः प्रयास करें।</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_palm_failed_attempts_countdown">
+        <item quantity="one">फिंगरप्रिंट, फेस और पामप्रिंट अनलॉक अक्षम किया गया। %d सेकंड में फिर से कोशिश करें।</item>
+        <item quantity="other">फिंगरप्रिंट, फेस और पामप्रिंट अनलॉक अक्षम किया गया। %d सेकंड में फिर कोशिश करें।</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_failed_attempts_countdown">
+        <item quantity="one">फिंगरप्रिंट अनलॉक को अभी इस्तेमाल नहीं किया जा सकता। %d सेकंड में पुनः प्रयास करें।</item>
+        <item quantity="other">फिंगरप्रिंट अनलॉक को अभी इस्तेमाल नहीं किया जा सकता। %d सेकंड में पुनः प्रयास करें।</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_palm_failed_attempts_countdown">
+        <item quantity="one">फिंगरप्रिंट और पामप्रिंट अनलॉक अक्षम किया गया। %d सेकंड में फिर से कोशिश करें।</item>
+        <item quantity="other">फिंगरप्रिंट और पामप्रिंट अनलॉक अक्षम किया गया। %d सेकंड में फिर कोशिश करें।</item>
+    </plurals>
+    <plurals name="keyguard_olock_too_many_failed_attempts_countdown">
+        <item quantity="one">%d सेकंड में फिर से कोशिश करें</item>
+        <item quantity="other">%d सेकंड में फिर कोशिश करें</item>
+    </plurals>
+    <plurals name="keyguard_password_failed_attempts_countdown">
+        <item quantity="one">फोन लॉक हो गया। %d सेकंड में पुनः प्रयास करें।</item>
+        <item quantity="other">फोन लॉक हो गया। %d सेकंड में पुनः प्रयास करें।</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d नई सूचनाएं</item>
+        <item quantity="other">%d नई सूचनाएं</item>
+    </plurals>
+    <plurals name="new_notification_count">
+        <item quantity="one">%d सूचना</item>
+        <item quantity="other">%d सूचनाएँ</item>
+    </plurals>
+    <plurals name="notification_child_count">
+        <item quantity="one">%d सूचना</item>
+        <item quantity="other">%d सूचनाएँ</item>
+    </plurals>
+    <plurals name="notification_count_content">
+        <item quantity="one">आपके लिए सिस्टम क्लोन की ओर से %1$d नई सूचना है। इसे देखने के लिए, क्लोन पर स्विच करें।</item>
+        <item quantity="other">आपके लिए सिस्टम क्लोन की ओर से %1$d नई सूचनाएँ हैं। उन्हें देखने के लिए, क्लोन पर स्विच करें।</item>
+    </plurals>
+    <plurals name="notification_count_content_from_main">
+        <item quantity="one">आपके लिए मुख्य सिस्टम की ओर से %1$d नई सूचना है। इसे देखने के लिए मुख्य सिस्टम पर स्विच करें।</item>
+        <item quantity="other">आपके लिए मुख्य सिस्टम की ओर से %1$d नई सूचनाएँ हैं। उन्हें देखने के लिए मुख्य सिस्टम पर स्विच करें।</item>
+    </plurals>
+    <plurals name="notification_hidden_content">
+        <item quantity="one">%d सूचना</item>
+        <item quantity="other">%d सूचनाएँ</item>
+    </plurals>
+    <plurals name="oplus_qs_more_button_fgs_adaptation">
+        <item quantity="one">%d सक्रिय सेवा</item>
+        <item quantity="other">%d सक्रिय सेवाएँ</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_notify_des">
+        <item quantity="one">आपकी डिवाइस %d सेकंड में सुपर पावर बचत मोड में प्रवेश कर जाएगी। केवल कुछ ऐप का ही उपयोग किया जा सकता है और आप मैन्युअल रूप से मोड से बाहर नहीं निकल सकते। डिवाइस के 2%% चार्ज हो जाने पर यह अपने आप बाहर निकल जाएगा।</item>
+        <item quantity="other">आपकी डिवाइस %d सेकंड में सुपर पावर बचत मोड में प्रवेश कर जाएगी। केवल कुछ ऐप का ही उपयोग किया जा सकता है और आप मैन्युअल रूप से मोड से बाहर नहीं निकल सकते। डिवाइस के 2%% चार्ज हो जाने पर यह अपने आप बाहर निकल जाएगा।</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_unlock_des">
+        <item quantity="one">आपकी डिवाइस %d सेकंड में सुपर पावर बचत मोड में प्रवेश कर जाएगी। केवल कुछ ऐप का ही उपयोग किया जा सकता है और आप मैन्युअल रूप से मोड से बाहर नहीं निकल सकते। डिवाइस के 2%% चार्ज हो जाने पर यह अपने आप बाहर निकल जाएगा।</item>
+        <item quantity="other">आपकी डिवाइस %d सेकंड में सुपर पावर बचत मोड में प्रवेश कर जाएगी। केवल कुछ ऐप का ही उपयोग किया जा सकता है और आप मैन्युअल रूप से मोड से बाहर नहीं निकल सकते। डिवाइस के 2%% चार्ज हो जाने पर यह अपने आप बाहर निकल जाएगा।</item>
+    </plurals>
+    <plurals name="qs_detail_hotspot_ap_device">
+        <item quantity="one">%s डिवाइस कनेक्ट हुआ</item>
+        <item quantity="other">%s डिवाइस कनेक्ट हुए</item>
+    </plurals>
+    <plurals name="qs_hotspot_secondary_label_platform_devices">
+        <item quantity="one">%d डिवाइस</item>
+        <item quantity="other">%d डिवाइस</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d नई सूचना</item>
+        <item quantity="other">%d नई सूचनाएँ</item>
+    </plurals>
+</resources>

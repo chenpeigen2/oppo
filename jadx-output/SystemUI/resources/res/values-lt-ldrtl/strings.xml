@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dual_shade_educational_tooltip_notifs">Perbraukite nuo viršaus dešinėje, kad atidarytumėte pranešimus</string>
+    <string name="dual_shade_educational_tooltip_qs">Perbraukite iš viršaus kairėje, kad atidarytumėte sparčiuosius nustatymus</string>
+</resources>

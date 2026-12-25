@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Pàgina %1$d de %2$d</item>
+        <item quantity="other">Pàgina %1$d de %2$d</item>
+    </plurals>
+    <plurals name="flashback_support_app_unit">
+        <item quantity="one">%d aplicació</item>
+        <item quantity="other">%d aplicacions</item>
+    </plurals>
+    <plurals name="keyguard_countdown_password_times">
+        <item quantity="one">Torna-ho a provar en %d segon.</item>
+        <item quantity="other">Torna-ho a provar en %d segons.</item>
+    </plurals>
+    <plurals name="keyguard_face_failed_attempts_countdown">
+        <item quantity="one">En aquests moments no es pot utilitzar el desbloqueig facial. Torna-ho a provar en %d segon.</item>
+        <item quantity="other">En aquests moments no es pot utilitzar el desbloqueig facial. Torna-ho a provar en %d segons.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_failed_attempts_countdown">
+        <item quantity="one">En aquests moments no es pot utilitzar el desbloqueig facial o amb empremta digital. Torna-ho a provar en %d segon.</item>
+        <item quantity="other">En aquests moments no es pot utilitzar el desbloqueig facial o amb empremta digital. Torna-ho a provar en %d segons.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_failed_attempts_countdown">
+        <item quantity="one">En aquests moments no es pot utilitzar el desbloqueig amb empremta digital. Torna-ho a provar en %d segon.</item>
+        <item quantity="other">En aquests moments no es pot utilitzar el desbloqueig amb empremta digital. Torna-ho a provar en %d segons.</item>
+    </plurals>
+    <plurals name="keyguard_olock_too_many_failed_attempts_countdown">
+        <item quantity="one">Torna-ho a provar d&apos;aquí a %d segon</item>
+        <item quantity="other">Torna-ho a provar d&apos;aquí a %d segons</item>
+    </plurals>
+    <plurals name="keyguard_password_failed_attempts_countdown">
+        <item quantity="one">Telèfon bloquejat. Torna-ho a provar en %d segon.</item>
+        <item quantity="other">Telèfon bloquejat. Torna-ho a provar en %d segons.</item>
+    </plurals>
+    <plurals name="new_notification_count">
+        <item quantity="one">%d notificació</item>
+        <item quantity="other">%d notificacions</item>
+    </plurals>
+    <plurals name="notification_child_count">
+        <item quantity="one">%d notificació</item>
+        <item quantity="other">%d notificacions</item>
+    </plurals>
+    <plurals name="notification_count_content">
+        <item quantity="one">Teniu %1$d nova notificació del clon del sistema. Canvieu al clon per veure-la.</item>
+        <item quantity="other">Teniu %1$d noves notificacions del clon del sistema. Canvieu al clon per veure-les.</item>
+    </plurals>
+    <plurals name="notification_count_content_from_main">
+        <item quantity="one">Teniu %1$d nova notificació del sistema principal. Canvieu al sistema principal per veure-la.</item>
+        <item quantity="other">Teniu %1$d noves notificacions del sistema principal. Canvieu al sistema principal per veure-les.</item>
+    </plurals>
+    <plurals name="notification_hidden_content">
+        <item quantity="one">%d notificació</item>
+        <item quantity="other">%d notificacions</item>
+    </plurals>
+    <plurals name="oplus_qs_more_button_fgs_adaptation">
+        <item quantity="one">%d servei actiu</item>
+        <item quantity="other">%d serveis actius</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_notify_des">
+        <item quantity="one">El dispositiu entrarà en Mode d&apos;estalvi d&apos;energia superior d&apos;aquí a %d segon. Només es poden utilitzar diverses aplicacions i no pots sortir del mode manualment. Se sortirà automàticament quan el dispositiu es carregui al 2%%.</item>
+        <item quantity="other">El dispositiu entrarà en Mode d&apos;estalvi d&apos;energia superior d&apos;aquí a %d segons. Només es poden utilitzar diverses aplicacions i no pots sortir del mode manualment. Se sortirà automàticament quan el dispositiu es carregui al 2%%.</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_unlock_des">
+        <item quantity="one">El dispositiu entrarà en Mode d&apos;estalvi d&apos;energia superior d&apos;aquí a %d segon. Només es poden utilitzar diverses aplicacions i no pots sortir del mode manualment. Se sortirà automàticament quan el dispositiu es carregui al 2%%.</item>
+        <item quantity="other">El dispositiu entrarà en Mode d&apos;estalvi d&apos;energia superior d&apos;aquí a %d segons. Només es poden utilitzar diverses aplicacions i no pots sortir del mode manualment. Se sortirà automàticament quan el dispositiu es carregui al 2%%.</item>
+    </plurals>
+    <plurals name="qs_detail_hotspot_ap_device">
+        <item quantity="one">%s dispositiu connectat</item>
+        <item quantity="other">%s dispositius connectats</item>
+    </plurals>
+    <plurals name="qs_hotspot_secondary_label_platform_devices">
+        <item quantity="one">%d dispositiu</item>
+        <item quantity="other">%d dispositius</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d nova notificació</item>
+        <item quantity="other">%d noves notificacions</item>
+    </plurals>
+</resources>

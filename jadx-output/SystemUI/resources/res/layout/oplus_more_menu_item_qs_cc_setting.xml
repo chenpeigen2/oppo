@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:id="@+id/ll_moreMenu_qs_cc"
+    android:paddingTop="@dimen/coui_popup_list_window_item_padding_top_and_bottom"
+    android:paddingBottom="@dimen/coui_popup_list_window_item_padding_top_and_bottom"
+    android:focusableInTouchMode="true"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:minHeight="@dimen/coui_popup_list_window_item_min_height"
+    android:paddingStart="@dimen/coui_popup_list_window_item_icon_margin_left"
+    android:paddingEnd="@dimen/coui_popup_list_window_item_icon_margin_left">
+    <TextView
+        android:textAppearance="?attr/couiTextAppearanceButton"
+        android:textSize="16dp"
+        android:textColor="?attr/couiColorPrimaryNeutral"
+        android:id="@+id/popup_list_window_item_title"
+        android:clickable="false"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/oplus_qs_more_menu_settings"
+        android:layout_weight="1"
+        android:contentDescription="@string/oplus_qs_more_menu_settings"
+        android:fontFamily="OPlusSans 4.0"
+        android:textDirection="locale"
+        android:textAlignment="viewStart"
+        android:textFontWeight="400"/>
+    <ImageView
+        android:gravity="center"
+        android:id="@+id/qs_settings_little_red_dot"
+        android:background="@drawable/qs_little_red_dot"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="6dp"
+        android:layout_marginLeft="10dp"/>
+</LinearLayout>

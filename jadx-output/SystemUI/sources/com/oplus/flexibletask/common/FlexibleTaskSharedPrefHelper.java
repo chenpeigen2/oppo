@@ -1,0 +1,83 @@
+package com.oplus.flexibletask.common;
+
+import android.content.Context;
+import android.content.SharedPreferences;
+import android.text.TextUtils;
+
+/* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+/* loaded from: classes6.dex */
+public class FlexibleTaskSharedPrefHelper {
+    private static final String PREFS_NAME = "flexible_task_prefs";
+    private static final String SEND_TAG_LIST = "sentTagList";
+
+    public static void clearTagList(Context context) {
+        if (context == null) {
+            return;
+        }
+        context.getSharedPreferences(SEND_TAG_LIST, 0).edit().clear().apply();
+    }
+
+    public static boolean getBoolean(Context context, String str, int i, boolean z) {
+        if (context == null || TextUtils.isEmpty(str)) {
+            return z;
+        }
+        return context.getSharedPreferences(PREFS_NAME + i, 0).getBoolean(str, z);
+    }
+
+    public static int getInt(Context context, String str, int i) {
+        return (context == null || TextUtils.isEmpty(str)) ? i : context.getSharedPreferences(PREFS_NAME, 0).getInt(str, i);
+    }
+
+    public static String getString(Context context, String str, String str2) {
+        return (context == null || TextUtils.isEmpty(str)) ? str2 : context.getSharedPreferences(PREFS_NAME, 0).getString(str, str2);
+    }
+
+    public static void putBoolean(Context context, String str, int i, boolean z) {
+        if (context == null || TextUtils.isEmpty(str)) {
+            return;
+        }
+        SharedPreferences.Editor editorEdit = context.getSharedPreferences(PREFS_NAME + i, 0).edit();
+        editorEdit.putBoolean(str, z);
+        editorEdit.apply();
+    }
+
+    public static void putInt(Context context, String str, int i) {
+        if (context == null || TextUtils.isEmpty(str)) {
+            return;
+        }
+        SharedPreferences.Editor editorEdit = context.getSharedPreferences(PREFS_NAME, 0).edit();
+        editorEdit.putInt(str, i);
+        editorEdit.apply();
+    }
+
+    public static void putString(Context context, String str, String str2) {
+        if (context == null || TextUtils.isEmpty(str)) {
+            return;
+        }
+        SharedPreferences.Editor editorEdit = context.getSharedPreferences(PREFS_NAME, 0).edit();
+        editorEdit.putString(str, str2);
+        editorEdit.apply();
+    }
+
+    public static void remove(Context context, String str) {
+        if (context == null || TextUtils.isEmpty(str)) {
+            return;
+        }
+        SharedPreferences.Editor editorEdit = context.getSharedPreferences(PREFS_NAME, 0).edit();
+        editorEdit.remove(str);
+        editorEdit.apply();
+    }
+
+    public static boolean getBoolean(Context context, String str, boolean z) {
+        return (context == null || TextUtils.isEmpty(str)) ? z : context.getSharedPreferences(PREFS_NAME, 0).getBoolean(str, z);
+    }
+
+    public static void putBoolean(Context context, String str, boolean z) {
+        if (context == null || TextUtils.isEmpty(str)) {
+            return;
+        }
+        SharedPreferences.Editor editorEdit = context.getSharedPreferences(PREFS_NAME, 0).edit();
+        editorEdit.putBoolean(str, z);
+        editorEdit.apply();
+    }
+}

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="one">%d dag sedan</item>
+        <item quantity="other">%d dagar sedan</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="one">%d min sedan</item>
+        <item quantity="other">%d min sedan</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="one">%d år sedan</item>
+        <item quantity="other">%d år sedan</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Sida %1$d av %2$d</item>
+        <item quantity="other">Sida %1$d av %2$d</item>
+    </plurals>
+    <plurals name="flashback_support_app_unit">
+        <item quantity="one">%d app</item>
+        <item quantity="other">%d appar</item>
+    </plurals>
+    <plurals name="keyguard_countdown_password_times">
+        <item quantity="one">Försök igen om %d sekund</item>
+        <item quantity="other">Försök igen om %d sekunder</item>
+    </plurals>
+    <plurals name="keyguard_face_failed_attempts_countdown">
+        <item quantity="one">Ansiktsupplåsning kan inte användas just nu. Försök igen om %d sekund.</item>
+        <item quantity="other">Ansiktsupplåsning kan inte användas just nu. Försök igen om %d sekunder.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_failed_attempts_countdown">
+        <item quantity="one">Upplåsning med fingeravtryck eller ansiktsupplåsning kan inte användas just nu. Försök igen om %d sekund.</item>
+        <item quantity="other">Upplåsning med fingeravtryck eller ansiktsupplåsning kan inte användas just nu. Försök igen om %d sekunder.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_failed_attempts_countdown">
+        <item quantity="one">Upplåsning med fingeravtryck kan inte användas just nu. Försök igen om %d sekund.</item>
+        <item quantity="other">Upplåsning med fingeravtryck kan inte användas just nu. Försök igen om %d sekunder.</item>
+    </plurals>
+    <plurals name="keyguard_olock_too_many_failed_attempts_countdown">
+        <item quantity="one">Försök igen om %d sekund</item>
+        <item quantity="other">Försök igen om %d sekunder</item>
+    </plurals>
+    <plurals name="keyguard_password_failed_attempts_countdown">
+        <item quantity="one">Telefonen är låst. Försök igen om %d sekund.</item>
+        <item quantity="other">Telefonen är låst. Försök igen om %d sekunder.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d ny avisering</item>
+        <item quantity="other">%d nya aviseringar</item>
+    </plurals>
+    <plurals name="new_notification_count">
+        <item quantity="one">%d avisering</item>
+        <item quantity="other">%d aviseringar</item>
+    </plurals>
+    <plurals name="notification_child_count">
+        <item quantity="one">%d avisering</item>
+        <item quantity="other">%d aviseringar</item>
+    </plurals>
+    <plurals name="notification_count_content">
+        <item quantity="one">Du har %1$d ny notis från systemklonen. Byt till klonen för att visa den.</item>
+        <item quantity="other">Du har %1$d nya notiser från systemklonen. Byt till klonen för att visa dem.</item>
+    </plurals>
+    <plurals name="notification_count_content_from_main">
+        <item quantity="one">Du har %1$d ny notis från huvudsystemet. Byt till huvudsystemet för att visa den.</item>
+        <item quantity="other">Du har %1$d nya notiser från huvudsystemet. Byt till huvudsystemet för att visa dem.</item>
+    </plurals>
+    <plurals name="notification_hidden_content">
+        <item quantity="one">%d notis</item>
+        <item quantity="other">%d notiser</item>
+    </plurals>
+    <plurals name="oplus_qs_more_button_fgs_adaptation">
+        <item quantity="one">%d aktiv tjänst</item>
+        <item quantity="other">%d aktiva tjänster</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_notify_des">
+        <item quantity="one">Enheten kommer att aktivera super-energisparläget om %d sekund. Du kan bara använda vissa appar och du kan inte avsluta läget manuellt. Det kommer att stängas av automatiskt när enheten har laddats till 2 %%.</item>
+        <item quantity="other">Enheten kommer att aktivera super-energisparläget om %d sekunder. Du kan bara använda vissa appar och du kan inte avsluta läget manuellt. Det kommer att stängas av automatiskt när enheten har laddats till 2 %%.</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_unlock_des">
+        <item quantity="one">Enheten kommer att aktivera super-energisparläget om %d sekund. Du kan bara använda vissa appar och du kan inte avsluta läget manuellt. Det kommer att stängas av automatiskt när enheten har laddats till 2 %%.</item>
+        <item quantity="other">Enheten kommer att aktivera super-energisparläget om %d sekunder. Du kan bara använda vissa appar och du kan inte avsluta läget manuellt. Det kommer att stängas av automatiskt när enheten har laddats till 2 %%.</item>
+    </plurals>
+    <plurals name="qs_detail_hotspot_ap_device">
+        <item quantity="one">%s-enhet ansluten</item>
+        <item quantity="other">%s enheter anslutna</item>
+    </plurals>
+    <plurals name="qs_hotspot_secondary_label_platform_devices">
+        <item quantity="one">%d enhet</item>
+        <item quantity="other">%d enheter</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d ny notis</item>
+        <item quantity="other">%d nya notiser</item>
+    </plurals>
+</resources>

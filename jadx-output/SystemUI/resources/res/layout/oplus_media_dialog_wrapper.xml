@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/oplus_media_dialog_wrapper"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/oplus_media_content_container"
+        android:layout_width="@dimen/oplus_qs_media_dialog_width"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="24dp"
+        android:layout_marginEnd="24dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.5">
+        <com.oplus.systemui.qs.media.OplusQsMediaCarouselSpotLightLayout
+            android:id="@+id/oplus_media_carousel_layout"
+            android:clickable="true"
+            android:layout_width="@dimen/oplus_qs_media_dialog_width"
+            android:layout_height="@dimen/oplus_qs_media_dialog_height"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+            <androidx.viewpager2.widget.ViewPager2
+                android:id="@+id/oplus_media_carousel"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintTop_toTopOf="parent"/>
+        </com.oplus.systemui.qs.media.OplusQsMediaCarouselSpotLightLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <com.oplus.systemui.qs.base.widget.OplusQSPageIndicator
+        android:id="@+id/oplus_media_page_indicator"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/qs_bottom_indicator_height"
+        android:layout_marginTop="@dimen/qs_media_bottom_indicator_margin_top"
+        android:layout_marginBottom="@dimen/qs_media_bottom_indicator_margin_bottom"
+        app:dotColor="?attr/couiColorHintNeutral"
+        app:dotSize="6dp"
+        app:dotSpacing="3dp"
+        app:dotStrokeWidth="@dimen/coui_page_indicator_dot_stroke_width"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/oplus_media_content_container"
+        app:traceDotColor="@color/status_bar_qs_page_indicator_color"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

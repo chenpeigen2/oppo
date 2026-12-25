@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Сторінка %1$d із %2$d</item>
+        <item quantity="few">Сторінка %1$d із %2$d</item>
+        <item quantity="many">Сторінка %1$d із %2$d</item>
+        <item quantity="other">Сторінка %1$d із %2$d</item>
+    </plurals>
+    <plurals name="flashback_support_app_unit">
+        <item quantity="one">%d програма</item>
+        <item quantity="few">%d програми</item>
+        <item quantity="many">%d програм</item>
+        <item quantity="other">%d програми</item>
+    </plurals>
+    <plurals name="keyguard_countdown_password_times">
+        <item quantity="one">Спробуйте ще раз через %d с</item>
+        <item quantity="few">Спробуйте ще раз через %d с</item>
+        <item quantity="many">Спробуйте ще раз через %d с</item>
+        <item quantity="other">Спробуйте ще раз через %d с</item>
+    </plurals>
+    <plurals name="keyguard_face_failed_attempts_countdown">
+        <item quantity="one">Зараз неможливо скористатися функцією розблокування за обличчям. Спробуйте ще раз через %d с.</item>
+        <item quantity="few">Зараз неможливо скористатися функцією розблокування за обличчям. Спробуйте ще раз через %d с.</item>
+        <item quantity="many">Зараз неможливо скористатися функцією розблокування за обличчям. Спробуйте ще раз через %d с.</item>
+        <item quantity="other">Зараз неможливо скористатися функцією розблокування за обличчям. Спробуйте ще раз через %d с.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_failed_attempts_countdown">
+        <item quantity="one">Зараз неможливо скористатися функцією розблокування за обличчям або відбитком пальця. Спробуйте ще раз через %d с.</item>
+        <item quantity="few">Зараз неможливо скористатися функцією розблокування за обличчям або відбитком пальця. Спробуйте ще раз через %d с.</item>
+        <item quantity="many">Зараз неможливо скористатися функцією розблокування за обличчям або відбитком пальця. Спробуйте ще раз через %d с.</item>
+        <item quantity="other">Зараз неможливо скористатися функцією розблокування за обличчям або відбитком пальця. Спробуйте ще раз через %d с.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_failed_attempts_countdown">
+        <item quantity="one">Зараз неможливо скористатися функцією розблокування за відбитком пальця. Спробуйте ще раз через %d с.</item>
+        <item quantity="few">Зараз неможливо скористатися функцією розблокування за відбитком пальця. Спробуйте ще раз через %d с.</item>
+        <item quantity="many">Зараз неможливо скористатися функцією розблокування за відбитком пальця. Спробуйте ще раз через %d с.</item>
+        <item quantity="other">Зараз неможливо скористатися функцією розблокування за відбитком пальця. Спробуйте ще раз через %d с.</item>
+    </plurals>
+    <plurals name="keyguard_olock_too_many_failed_attempts_countdown">
+        <item quantity="one">Спробуйте ще раз через %d секунду</item>
+        <item quantity="few">Спробуйте ще раз через %d с</item>
+        <item quantity="many">Спробуйте ще раз через %d с</item>
+        <item quantity="other">Спробуйте ще раз через %d с</item>
+    </plurals>
+    <plurals name="keyguard_password_failed_attempts_countdown">
+        <item quantity="one">Телефон заблоковано. Спробуйте ще раз через %d с.</item>
+        <item quantity="few">Телефон заблоковано. Спробуйте ще раз через %d с.</item>
+        <item quantity="many">Телефон заблоковано. Спробуйте ще раз через %d с.</item>
+        <item quantity="other">Телефон заблоковано. Спробуйте ще раз через %d с.</item>
+    </plurals>
+    <plurals name="new_notification_count">
+        <item quantity="one">%d сповіщення</item>
+        <item quantity="few">%d сповіщення</item>
+        <item quantity="many">%d сповіщень</item>
+        <item quantity="other">%d сповіщення</item>
+    </plurals>
+    <plurals name="notification_child_count">
+        <item quantity="one">%d сповіщення</item>
+        <item quantity="few">%d сповіщення</item>
+        <item quantity="many">%d сповіщень</item>
+        <item quantity="other">%d сповіщення</item>
+    </plurals>
+    <plurals name="notification_count_content">
+        <item quantity="one">У вас %1$d нове сповіщення від клону системи. Перейдіть у клон, щоб переглянути його.</item>
+        <item quantity="few">У вас %1$d нові сповіщення від клону системи. Перейдіть у клон, щоб переглянути їх.</item>
+        <item quantity="many">У вас %1$d нових сповіщень від клону системи. Перейдіть у клон, щоб переглянути їх.</item>
+        <item quantity="other">У вас є нові сповіщення (%1$d) від клону системи. Перейдіть у клон, щоб переглянути їх.</item>
+    </plurals>
+    <plurals name="notification_count_content_from_main">
+        <item quantity="one">У вас %1$d нове сповіщення від основної системи. Перейдіть до основної системи, щоб переглянути його.</item>
+        <item quantity="few">У вас %1$d нові сповіщення від основної системи. Перейдіть в основну систему, щоб переглянути їх.</item>
+        <item quantity="many">У вас %1$d нових сповіщень від основної системи. Перейдіть в основну систему, щоб переглянути їх.</item>
+        <item quantity="other">У вас є нові сповіщення (%1$d) від основної системи. Перейдіть в основну систему, щоб переглянути їх.</item>
+    </plurals>
+    <plurals name="notification_hidden_content">
+        <item quantity="one">%d сповіщення</item>
+        <item quantity="few">%d сповіщення</item>
+        <item quantity="many">%d сповіщень</item>
+        <item quantity="other">%d сповіщення</item>
+    </plurals>
+    <plurals name="oplus_qs_more_button_fgs_adaptation">
+        <item quantity="one">%d активна послуга</item>
+        <item quantity="few">%d активні послуги</item>
+        <item quantity="many">%d активних послуг</item>
+        <item quantity="other">%d активних послуг</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_notify_des">
+        <item quantity="one">Пристрій перейде в режим максимального енергозбереження через %d с. Ви можете використовувати лише кілька програм. Неможливо вийти з режиму вручну. Це відбудеться автоматично, коли рівень заряду досягне 2%%.</item>
+        <item quantity="few">Пристрій перейде в режим максимального енергозбереження через %d с. Ви можете використовувати лише кілька програм. Неможливо вийти з режиму вручну. Це відбудеться автоматично, коли рівень заряду досягне 2%%.</item>
+        <item quantity="many">Пристрій перейде в режим максимального енергозбереження через %d с. Ви можете використовувати лише кілька програм. Неможливо вийти з режиму вручну. Це відбудеться автоматично, коли рівень заряду досягне 2%%.</item>
+        <item quantity="other">Пристрій перейде в режим максимального енергозбереження через %d с. Ви можете використовувати лише кілька програм. Неможливо вийти з режиму вручну. Це відбудеться автоматично, коли рівень заряду досягне 2%%.</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_unlock_des">
+        <item quantity="one">Пристрій перейде в режим максимального енергозбереження через %d с. Ви можете використовувати лише кілька програм. Неможливо вийти з режиму вручну. Це відбудеться автоматично, коли рівень заряду досягне 2%%.</item>
+        <item quantity="few">Пристрій перейде в режим максимального енергозбереження через %d с. Ви можете використовувати лише кілька програм. Неможливо вийти з режиму вручну. Це відбудеться автоматично, коли рівень заряду досягне 2%%.</item>
+        <item quantity="many">Пристрій перейде в режим максимального енергозбереження через %d с. Ви можете використовувати лише кілька програм. Неможливо вийти з режиму вручну. Це відбудеться автоматично, коли рівень заряду досягне 2%%.</item>
+        <item quantity="other">Пристрій перейде в режим максимального енергозбереження через %d с. Ви можете використовувати лише кілька програм. Неможливо вийти з режиму вручну. Це відбудеться автоматично, коли рівень заряду досягне 2%%.</item>
+    </plurals>
+    <plurals name="qs_detail_hotspot_ap_device">
+        <item quantity="one">Підключено %s пристрій</item>
+        <item quantity="few">Підключено %s пристрої</item>
+        <item quantity="many">Підключено %s пристроїв</item>
+        <item quantity="other">Підключено пристроїв: %s</item>
+    </plurals>
+    <plurals name="qs_hotspot_secondary_label_platform_devices">
+        <item quantity="one">%d пристрій</item>
+        <item quantity="few">Пристроїв: %d</item>
+        <item quantity="many">Пристроїв: %d</item>
+        <item quantity="other">Пристроїв: %d</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d нове сповіщення</item>
+        <item quantity="few">%d нові сповіщення</item>
+        <item quantity="many">%d нових сповіщень</item>
+        <item quantity="other">Нових сповіщень: %d</item>
+    </plurals>
+</resources>

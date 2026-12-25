@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.systemui.subdisplay.security.widget.SubEditInputWidget xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center_horizontal"
+    android:orientation="horizontal"
+    android:id="@+id/securityEditInputWidget"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_centerHorizontal="true">
+    <FrameLayout
+        android:id="@+id/securityEditInputWidgetFrameLayout"
+        android:background="@drawable/bg_sub_edit_input_widget"
+        android:layout_width="match_parent"
+        android:layout_height="36dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="10dp">
+        <com.coui.appcompat.edittext.COUIEditText
+            android:textSize="16dp"
+            android:textColor="#ffffff"
+            android:gravity="start|center_vertical"
+            android:layout_gravity="center"
+            android:id="@+id/securityEditText"
+            android:background="#00000000"
+            android:longClickable="false"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:singleLine="true"
+            android:inputType="numberPassword"
+            android:textSelectHandle="@color/transparent"
+            android:textCursorDrawable="@drawable/sub_kgd_security_edit_text_cursor"
+            android:textAlignment="textStart"
+            android:paddingStart="13dp"
+            app:collapsedTextColor="#d0ffffff"/>
+        <ImageView
+            android:layout_gravity="end|center_vertical"
+            android:id="@+id/kgd_security_numeric_ok"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:src="@drawable/ic_bg_sub_password_confirm"
+            android:contentDescription="@string/aod_confirm"
+            android:layout_marginEnd="16dp"/>
+    </FrameLayout>
+</com.oplus.systemui.subdisplay.security.widget.SubEditInputWidget>

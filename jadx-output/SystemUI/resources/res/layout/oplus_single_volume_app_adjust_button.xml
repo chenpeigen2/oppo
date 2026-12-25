@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.keyguard.AlphaOptimizedImageButton xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_gravity="center"
+    android:id="@+id/single_app_adjust_volume_icon"
+    android:background="@drawable/systemui_icon_volume_single_app_adjust_bg"
+    android:layout_width="@dimen/volume_single_app_adjust_icon_height"
+    android:layout_height="@dimen/volume_single_app_adjust_icon_height"
+    android:src="@drawable/more_row_stream_app_single_button"
+    android:scaleType="center"
+    android:soundEffectsEnabled="false"
+    android:contentDescription="@string/volume_adjust_for_app"
+    android:elevation="@dimen/volume_elevation"
+    style="@style/VolumeButtonsTheme"/>

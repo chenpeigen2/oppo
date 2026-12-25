@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingStart="@dimen/common_margin"
+    android:paddingEnd="@dimen/common_margin">
+    <com.oplus.anim.EffectiveAnimationView
+        android:layout_gravity="center_horizontal"
+        android:id="@+id/GuidePicture"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/fp_ql_guide_animation_view_height"
+        android:layout_marginTop="36dp"
+        android:contentDescription="@null"
+        android:forceDarkAllowed="false"/>
+    <TextView
+        android:textSize="12sp"
+        android:textColor="?attr/couiColorSecondNeutral"
+        android:ellipsize="end"
+        android:gravity="start|top"
+        android:id="@+id/GuideText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/fp_ql_guide_textview_margin_top_and_bottom"
+        android:layout_marginBottom="@dimen/fp_ql_guide_textview_margin_top_and_bottom"
+        android:maxLines="7"/>
+</LinearLayout>

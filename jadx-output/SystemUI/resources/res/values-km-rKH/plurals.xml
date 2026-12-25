@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="other">ទំព័រទី %1$d នៃ %2$d</item>
+    </plurals>
+    <plurals name="flashback_support_app_unit">
+        <item quantity="other">កម្មវិធី %d</item>
+    </plurals>
+    <plurals name="keyguard_countdown_password_times">
+        <item quantity="other">សូមព្យាយាមម្ដងទៀតក្នុងរយៈពេល %d វិនាទី</item>
+    </plurals>
+    <plurals name="keyguard_face_failed_attempts_countdown">
+        <item quantity="other">មិនអាចប្រើការដោះសោតាមទម្រង់មុខបានទេឥឡូវនេះ។ សូមព្យាយាមម្ដងទៀតក្នុងរយៈពេល %d វិនាទី។</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_failed_attempts_countdown">
+        <item quantity="other">មិនអាចប្រើការដោះសោតាមទម្រង់មុខ ឬការដោះសោដោយប្រើស្នាមម្រាមដៃបានទេឥឡូវនេះ។ សូមព្យាយាមម្ដងទៀតក្នុងរយៈពេល %d វិនាទី។</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_palm_failed_attempts_countdown">
+        <item quantity="other">បានបិទដំណើរការការដោះសោដោយប្រើស្នាមបាតដៃ ស្នាមម្រាមដៃ និងតាមទម្រង់មុខ។ សូមព្យាយាមម្ដងទៀតក្នុងរយៈពេល %d វិនាទី។</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_failed_attempts_countdown">
+        <item quantity="other">មិនអាចប្រើការដោះសោដោយប្រើស្នាមម្រាមដៃបានទេឥឡូវនេះ។ សូមព្យាយាមម្ដងទៀតក្នុងរយៈពេល %d វិនាទី។</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_palm_failed_attempts_countdown">
+        <item quantity="other">បានបិទដំណើរការការដោះសោដោយប្រើស្នាមបាតដៃ និងស្នាមម្រាមដៃ។ សូមព្យាយាមម្ដងទៀតក្នុងរយៈពេល %d វិនាទី។</item>
+    </plurals>
+    <plurals name="keyguard_olock_too_many_failed_attempts_countdown">
+        <item quantity="other">សូមព្យាយាមម្ដងទៀតក្នុងរយៈពេល %d វិនាទី</item>
+    </plurals>
+    <plurals name="keyguard_password_failed_attempts_countdown">
+        <item quantity="other">បានចាក់សោទូរសព្ទ។ សូមព្យាយាមម្ដងទៀតក្នុងរយៈពេល %d វិនាទី។</item>
+    </plurals>
+    <plurals name="new_notification_count">
+        <item quantity="other">ការជូនដំណឹង %d</item>
+    </plurals>
+    <plurals name="notification_child_count">
+        <item quantity="other">ការជូនដំណឹង %d</item>
+    </plurals>
+    <plurals name="notification_count_content">
+        <item quantity="other">អ្នកមានការជូនដំណឹងថ្មី %1$d ពីការក្លូនប្រព័ន្ធ។ ប្ដូរទៅការក្លូន ដើម្បីមើលវា។</item>
+    </plurals>
+    <plurals name="notification_count_content_from_main">
+        <item quantity="other">អ្នកមានការជូនដំណឹងថ្មី %1$d ពីប្រព័ន្ធចម្បង។ ប្ដូរទៅប្រព័ន្ធចម្បង ដើម្បីមើលវា។</item>
+    </plurals>
+    <plurals name="notification_hidden_content">
+        <item quantity="other">ការជូនដំណឹង %d</item>
+    </plurals>
+    <plurals name="oplus_qs_more_button_fgs_adaptation">
+        <item quantity="other">សេវាកម្មសកម្ម %d</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_notify_des">
+        <item quantity="other">ឧបករណ៍របស់អ្នកនឹងចូលម៉ូដសន្សំសំចៃថាមពលដ៏អស្ចារ្យក្នុងរយៈពេល %d វិនាទី។ មានតែកម្មវិធីមួយចំនួនប៉ុណ្ណោះទើបអាចប្រើបាន ហើយអ្នកមិនអាចចាកចេញពីម៉ូដនេះដោយផ្ទាល់ដៃបានទេ។ វានឹងត្រូវបានចាកចេញដោយស្វ័យប្រវត្តិ បន្ទាប់ពីឧបករណ៍ត្រូវបានសាកថ្មដល់ 2%%។</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_unlock_des">
+        <item quantity="other">ឧបករណ៍របស់អ្នកនឹងចូលម៉ូដសន្សំសំចៃថាមពលដ៏អស្ចារ្យក្នុងរយៈពេល %d វិនាទី។ មានតែកម្មវិធីមួយចំនួនប៉ុណ្ណោះទើបអាចប្រើបាន ហើយអ្នកមិនអាចចាកចេញពីម៉ូដនេះដោយផ្ទាល់ដៃបានទេ។ វានឹងត្រូវបានចាកចេញដោយស្វ័យប្រវត្តិ បន្ទាប់ពីឧបករណ៍ត្រូវបានសាកថ្មដល់ 2%%។</item>
+    </plurals>
+    <plurals name="qs_detail_hotspot_ap_device">
+        <item quantity="other">បានភ្ជាប់ឧបករណ៍ %s</item>
+    </plurals>
+    <plurals name="qs_hotspot_secondary_label_platform_devices">
+        <item quantity="other">ឧបករណ៍ %d</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="other">ការជូនដំណឹងថ្មីៗ %d</item>
+    </plurals>
+</resources>

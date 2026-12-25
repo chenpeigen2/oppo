@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <size
+                android:height="36dp"
+                android:width="36dp"/>
+            <solid android:color="#fb6a35"/>
+        </shape>
+    </item>
+    <item
+        android:height="36dp"
+        android:width="36dp"
+        android:drawable="@drawable/settings_fp_quick_launch_ic_inner"
+        android:top="0dp"
+        android:start="0dp"/>
+</layer-list>

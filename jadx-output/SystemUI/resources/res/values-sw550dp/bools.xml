@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="config_fold_large">true</bool>
+    <bool name="config_privacy_place_support">true</bool>
+    <bool name="config_qs_large_screen">true</bool>
+    <bool name="config_qs_split_add">true</bool>
+    <bool name="config_use_split_notification_shade">false</bool>
+</resources>

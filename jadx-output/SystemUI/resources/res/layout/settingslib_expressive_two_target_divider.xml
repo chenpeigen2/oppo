@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/two_target_divider"
+    android:filterTouchesWhenObscured="false"
+    style="?attr/expressiveTwoTargetDividerStyle">
+    <ImageView style="?attr/expressiveTwoTargetDividerImageViewStyle"/>
+    <View style="?attr/expressiveTwoTargetDividerViewStyle"/>
+</LinearLayout>

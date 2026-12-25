@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <FrameLayout
+        android:layout_gravity="start"
+        android:id="@+id/tips_base_pixel"
+        android:layout_width="1dp"
+        android:layout_height="1dp"/>
+    <com.oplus.anim.EffectiveAnimationView
+        android:layout_gravity="start"
+        android:id="@+id/animate_drag_right"
+        android:visibility="invisible"
+        android:layout_width="40dp"
+        android:layout_height="110dp"
+        android:scaleType="centerInside"
+        app:anim_loop="true"/>
+</FrameLayout>

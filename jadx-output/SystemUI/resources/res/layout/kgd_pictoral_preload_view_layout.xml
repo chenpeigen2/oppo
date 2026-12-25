@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.systemui.keyguard.wallpaper.pictorial.PictorialPreloadView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rl_preload_view"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.oplus.systemui.keyguard.wallpaper.pictorial.PreloadPictoralImageView
+        android:id="@+id/iv_preload_pictoral_image"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+</com.oplus.systemui.keyguard.wallpaper.pictorial.PictorialPreloadView>

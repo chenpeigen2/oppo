@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.keyguard.KeyguardSecurityContainer xmlns:android="http://schemas.android.com/apk/res/android" xmlns:androidprv="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/keyguard_security_container"
+    android:paddingTop="0dp"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:importantForAccessibility="yes">
+    <com.android.keyguard.KeyguardSecurityViewFlipper
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:id="@+id/view_flipper"
+        android:paddingTop="@dimen/keyguard_security_view_top_margin"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"/>
+    <ImageView
+        android:id="@+id/bouncer_change_left"
+        android:tag="bouncer_change_left_tag"
+        android:visibility="gone"
+        android:layout_width="@dimen/folder_bouncer_button_size"
+        android:layout_height="@dimen/folder_bouncer_button_height"
+        android:src="@drawable/folder_bouncer_change_left"
+        android:scaleType="center"
+        android:contentDescription="@string/change_bouncer_location_left_button"
+        android:layoutDirection="ltr"
+        androidprv:layout_constraintBottom_toBottomOf="parent"
+        androidprv:layout_constraintStart_toStartOf="parent"
+        androidprv:layout_constraintTop_toTopOf="parent"/>
+    <ImageView
+        android:id="@+id/bouncer_change_right"
+        android:tag="bouncer_change_right_tag"
+        android:visibility="gone"
+        android:layout_width="@dimen/folder_bouncer_button_size"
+        android:layout_height="@dimen/folder_bouncer_button_height"
+        android:src="@drawable/folder_bouncer_change_right"
+        android:scaleType="center"
+        android:contentDescription="@string/change_bouncer_location_right_button"
+        android:layoutDirection="ltr"
+        androidprv:layout_constraintBottom_toBottomOf="parent"
+        androidprv:layout_constraintEnd_toEndOf="parent"
+        androidprv:layout_constraintTop_toTopOf="parent"/>
+</com.android.keyguard.KeyguardSecurityContainer>

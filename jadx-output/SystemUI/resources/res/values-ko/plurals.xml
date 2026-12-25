@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="one">%d일 전</item>
+        <item quantity="other">%d일 전</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="one">%d분 전</item>
+        <item quantity="other">%d분 전</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="one">%d년 전</item>
+        <item quantity="other">%d년 전</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="other">%1$d/%2$d페이지</item>
+    </plurals>
+    <plurals name="flashback_support_app_unit">
+        <item quantity="other">%d개의 앱</item>
+    </plurals>
+    <plurals name="keyguard_countdown_password_times">
+        <item quantity="other">%d초 후에 다시 시도하세요.</item>
+    </plurals>
+    <plurals name="keyguard_face_failed_attempts_countdown">
+        <item quantity="other">지금은 얼굴 잠금 해제를 사용할 수 없습니다. %d초 후에 다시 시도하세요.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_failed_attempts_countdown">
+        <item quantity="other">지금은 지문 또는 얼굴 잠금 해제를 사용할 수 없습니다. %d초 후에 다시 시도하세요.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_palm_failed_attempts_countdown">
+        <item quantity="other">지문, 얼굴 및 손바닥 지문 잠금 해제가 비활성화되었습니다. %d초 후에 다시 시도하세요.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_failed_attempts_countdown">
+        <item quantity="other">지금은 지문 잠금 해제를 사용할 수 없습니다. %d초 후에 다시 시도하세요.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_palm_failed_attempts_countdown">
+        <item quantity="other">지문 및 손바닥 지문 잠금 해제가 비활성화되었습니다. %d초 후에 다시 시도하세요.</item>
+    </plurals>
+    <plurals name="keyguard_olock_too_many_failed_attempts_countdown">
+        <item quantity="other">%d초 후에 다시 시도하세요.</item>
+    </plurals>
+    <plurals name="keyguard_password_failed_attempts_countdown">
+        <item quantity="other">휴대전화가 잠겼습니다. %d초 후에 다시 시도하세요.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">새 알림 %d개</item>
+        <item quantity="other">새 알림 %d개</item>
+    </plurals>
+    <plurals name="new_notification_count">
+        <item quantity="other">%d개 알림</item>
+    </plurals>
+    <plurals name="notification_child_count">
+        <item quantity="other">%d 알림</item>
+    </plurals>
+    <plurals name="notification_count_content">
+        <item quantity="other">시스템 복제본에 %1$d개의 새로운 알림이 있습니다. 알림을 보려면 시스템 복제본으로 전환하세요.</item>
+    </plurals>
+    <plurals name="notification_count_content_from_main">
+        <item quantity="other">기본 시스템에 %1$d개의 새로운 알림이 있습니다. 알림을 보려면 기본 시스템으로 전환하세요.</item>
+    </plurals>
+    <plurals name="notification_hidden_content">
+        <item quantity="other">%d개의 알림</item>
+    </plurals>
+    <plurals name="oplus_qs_more_button_fgs_adaptation">
+        <item quantity="other">%d개의 활동적인 서비스</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_notify_des">
+        <item quantity="other">기기가 %d초 후에 초절전 모드로 전환됩니다. 몇 개의 앱만 사용할 수 있으며 이 모드를 수동으로 종료할 수 없습니다. 기기가 2%%까지 충전되면 이 모드는 자동으로 종료됩니다.</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_unlock_des">
+        <item quantity="other">기기가 %d초 후에 초절전 모드로 전환됩니다. 몇 개의 앱만 사용할 수 있으며 이 모드를 수동으로 종료할 수 없습니다. 기기가 2%%까지 충전되면 이 모드는 자동으로 종료됩니다.</item>
+    </plurals>
+    <plurals name="qs_detail_hotspot_ap_device">
+        <item quantity="other">%s개 기기 연결됨</item>
+    </plurals>
+    <plurals name="qs_hotspot_secondary_label_platform_devices">
+        <item quantity="other">%d개 기기</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="other">%d개 새 알림</item>
+    </plurals>
+</resources>

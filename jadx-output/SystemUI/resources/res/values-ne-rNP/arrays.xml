@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="battery_options">
+        <item>सधैँ प्रतिशतमा देखिने बनाउनुहोस्</item>
+        <item>चार्ज हुँदा ब्याट्रीको पावर प्रतिशतमा देखिने बनाउनुहोस् (पूर्वनिर्धारित)</item>
+        <item>यो आइकन नदेखिने बनाउनुहोस्</item>
+    </array>
+    <array name="clock_options">
+        <item>घण्टा, मिनेट र सेकेण्ड देखिने बनाउनुहोस्</item>
+        <item>घण्टा र मिनेट देखिने बनाउनुहोस् (पूर्वनिर्धारित)</item>
+        <item>यो आइकन नदेखिने बनाउनुहोस्</item>
+    </array>
+    <array name="nav_bar_layouts">
+        <item>सामान्य</item>
+        <item>कम्प्याक्ट</item>
+        <item>बायाँतिर राख्नुहोस्</item>
+        <item>दायाँतिर राख्नुहोस्</item>
+    </array>
+</resources>

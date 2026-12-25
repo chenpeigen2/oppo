@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:gravity="start|center_vertical"
+        android:height="16dp"
+        android:width="19dp"
+        android:drawable="@drawable/stat_signal_signal_lte_single_4"/>
+    <item
+        android:gravity="start|center_vertical"
+        android:height="16dp"
+        android:width="19dp"
+        android:drawable="@drawable/stat_signal_connected_5g"/>
+</layer-list>

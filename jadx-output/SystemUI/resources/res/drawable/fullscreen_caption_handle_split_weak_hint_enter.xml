@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:drawable="@drawable/fullscreen_caption_handle_drawable">
+    <target
+        android:name="leftDot"
+        android:animation="@drawable/_fullscreen_caption_handle_split_weak_hint_enter__0_res_0x7f080405"/>
+    <target
+        android:name="middleDot"
+        android:animation="@drawable/_fullscreen_caption_handle_split_weak_hint_enter__1_res_0x7f080406"/>
+    <target
+        android:name="rightDot"
+        android:animation="@drawable/_fullscreen_caption_handle_split_weak_hint_enter__2_res_0x7f080407"/>
+</animated-vector>

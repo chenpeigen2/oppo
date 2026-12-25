@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.keyguard.security.view.OplusKeyguardSecureLockDeviceView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:theme="@style/Theme.COUI"
+    android:id="@+id/keyguard_secure_lock_device_biometric_auth_view"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingTop="@dimen/kgd_security_padding_top_lock_icon_area"
+        android:paddingBottom="@dimen/kgd_security_padding_bottom"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <LinearLayout
+            android:gravity="center"
+            android:orientation="vertical"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/oplus_biometric_icon_height"
+            android:minHeight="@dimen/keyguard_message_area_height">
+            <include layout="@layout/kgd_security_message_widget_layout"/>
+            <TextView
+                android:textSize="@dimen/keyguard_olock_input_tips_text_size"
+                android:textColor="@color/kgd_olock_text_tips_color"
+                android:gravity="center_horizontal"
+                android:id="@+id/secure_lock_device_tips"
+                android:visibility="visible"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/keyguard_olock_input_tips_from_top"
+                android:minHeight="@dimen/keyguard_olock_input_tips_text_height"
+                android:text="@string/keyguard_olock_title_fingerprint_verification"
+                android:fontFamily="OPlusSans 3.0"
+                android:paddingStart="@dimen/keyguard_olock_input_tips_start"
+                android:paddingEnd="@dimen/keyguard_olock_input_tips_start"
+                android:textFontWeight="400"/>
+        </LinearLayout>
+    </LinearLayout>
+</com.oplus.keyguard.security.view.OplusKeyguardSecureLockDeviceView>

@@ -1,0 +1,323 @@
+package com.oplus.anim.animation.keyframe;
+
+import android.graphics.Matrix;
+import android.graphics.PointF;
+import com.oplus.anim.EffectiveAnimationProperty;
+import com.oplus.anim.animation.keyframe.BaseKeyframeAnimation;
+import com.oplus.anim.model.layer.BaseLayer;
+import com.oplus.anim.value.EffectiveValueCallback;
+import com.oplus.anim.value.Keyframe;
+import com.oplus.anim.value.ScaleXY;
+import java.util.Collections;
+
+/* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+/* loaded from: classes.dex */
+public final class TransformKeyframeAnimation {
+    public BaseKeyframeAnimation anchorPoint;
+    public BaseKeyframeAnimation endOpacity;
+    public Matrix matrix;
+    public BaseKeyframeAnimation opacity;
+    public BaseKeyframeAnimation position;
+    public BaseKeyframeAnimation rotation;
+    public BaseKeyframeAnimation scale;
+    public FloatKeyframeAnimation skew;
+    public FloatKeyframeAnimation skewAngle;
+    public Matrix skewMatrix1;
+    public Matrix skewMatrix2;
+    public Matrix skewMatrix3;
+    public float[] skewValues;
+    public BaseKeyframeAnimation startOpacity;
+
+    public final void addAnimationsToLayer(BaseLayer baseLayer) {
+        baseLayer.addAnimation(this.opacity);
+        baseLayer.addAnimation(this.startOpacity);
+        baseLayer.addAnimation(this.endOpacity);
+        baseLayer.addAnimation(this.anchorPoint);
+        baseLayer.addAnimation(this.position);
+        baseLayer.addAnimation(this.scale);
+        baseLayer.addAnimation(this.rotation);
+        baseLayer.addAnimation(this.skew);
+        baseLayer.addAnimation(this.skewAngle);
+    }
+
+    public final void addListener(BaseKeyframeAnimation.AnimationListener animationListener) {
+        BaseKeyframeAnimation baseKeyframeAnimation = this.opacity;
+        if (baseKeyframeAnimation != null) {
+            baseKeyframeAnimation.addUpdateListener(animationListener);
+        }
+        BaseKeyframeAnimation baseKeyframeAnimation2 = this.startOpacity;
+        if (baseKeyframeAnimation2 != null) {
+            baseKeyframeAnimation2.addUpdateListener(animationListener);
+        }
+        BaseKeyframeAnimation baseKeyframeAnimation3 = this.endOpacity;
+        if (baseKeyframeAnimation3 != null) {
+            baseKeyframeAnimation3.addUpdateListener(animationListener);
+        }
+        BaseKeyframeAnimation baseKeyframeAnimation4 = this.anchorPoint;
+        if (baseKeyframeAnimation4 != null) {
+            baseKeyframeAnimation4.addUpdateListener(animationListener);
+        }
+        BaseKeyframeAnimation baseKeyframeAnimation5 = this.position;
+        if (baseKeyframeAnimation5 != null) {
+            baseKeyframeAnimation5.addUpdateListener(animationListener);
+        }
+        BaseKeyframeAnimation baseKeyframeAnimation6 = this.scale;
+        if (baseKeyframeAnimation6 != null) {
+            baseKeyframeAnimation6.addUpdateListener(animationListener);
+        }
+        BaseKeyframeAnimation baseKeyframeAnimation7 = this.rotation;
+        if (baseKeyframeAnimation7 != null) {
+            baseKeyframeAnimation7.addUpdateListener(animationListener);
+        }
+        FloatKeyframeAnimation floatKeyframeAnimation = this.skew;
+        if (floatKeyframeAnimation != null) {
+            floatKeyframeAnimation.addUpdateListener(animationListener);
+        }
+        FloatKeyframeAnimation floatKeyframeAnimation2 = this.skewAngle;
+        if (floatKeyframeAnimation2 != null) {
+            floatKeyframeAnimation2.addUpdateListener(animationListener);
+        }
+    }
+
+    public final boolean applyValueCallback(EffectiveValueCallback effectiveValueCallback, Object obj) {
+        Float fValueOf = Float.valueOf(100.0f);
+        Float fValueOf2 = Float.valueOf(0.0f);
+        if (obj == EffectiveAnimationProperty.TRANSFORM_ANCHOR_POINT) {
+            BaseKeyframeAnimation baseKeyframeAnimation = this.anchorPoint;
+            if (baseKeyframeAnimation == null) {
+                this.anchorPoint = new ValueCallbackKeyframeAnimation(effectiveValueCallback, new PointF());
+                return true;
+            }
+            baseKeyframeAnimation.setValueCallback(effectiveValueCallback);
+            return true;
+        }
+        if (obj == EffectiveAnimationProperty.TRANSFORM_POSITION) {
+            BaseKeyframeAnimation baseKeyframeAnimation2 = this.position;
+            if (baseKeyframeAnimation2 == null) {
+                this.position = new ValueCallbackKeyframeAnimation(effectiveValueCallback, new PointF());
+                return true;
+            }
+            baseKeyframeAnimation2.setValueCallback(effectiveValueCallback);
+            return true;
+        }
+        if (obj == EffectiveAnimationProperty.TRANSFORM_POSITION_X) {
+            BaseKeyframeAnimation baseKeyframeAnimation3 = this.position;
+            if (baseKeyframeAnimation3 instanceof SplitDimensionPathKeyframeAnimation) {
+                ((SplitDimensionPathKeyframeAnimation) baseKeyframeAnimation3).setXValueCallback(effectiveValueCallback);
+                return true;
+            }
+        }
+        if (obj == EffectiveAnimationProperty.TRANSFORM_POSITION_Y) {
+            BaseKeyframeAnimation baseKeyframeAnimation4 = this.position;
+            if (baseKeyframeAnimation4 instanceof SplitDimensionPathKeyframeAnimation) {
+                ((SplitDimensionPathKeyframeAnimation) baseKeyframeAnimation4).setYValueCallback(effectiveValueCallback);
+                return true;
+            }
+        }
+        if (obj == EffectiveAnimationProperty.TRANSFORM_SCALE) {
+            BaseKeyframeAnimation baseKeyframeAnimation5 = this.scale;
+            if (baseKeyframeAnimation5 == null) {
+                this.scale = new ValueCallbackKeyframeAnimation(effectiveValueCallback, new ScaleXY());
+                return true;
+            }
+            baseKeyframeAnimation5.setValueCallback(effectiveValueCallback);
+            return true;
+        }
+        if (obj == EffectiveAnimationProperty.TRANSFORM_ROTATION) {
+            BaseKeyframeAnimation baseKeyframeAnimation6 = this.rotation;
+            if (baseKeyframeAnimation6 == null) {
+                this.rotation = new ValueCallbackKeyframeAnimation(effectiveValueCallback, fValueOf2);
+                return true;
+            }
+            baseKeyframeAnimation6.setValueCallback(effectiveValueCallback);
+            return true;
+        }
+        if (obj == 3) {
+            BaseKeyframeAnimation baseKeyframeAnimation7 = this.opacity;
+            if (baseKeyframeAnimation7 == null) {
+                this.opacity = new ValueCallbackKeyframeAnimation(effectiveValueCallback, 100);
+                return true;
+            }
+            baseKeyframeAnimation7.setValueCallback(effectiveValueCallback);
+            return true;
+        }
+        if (obj == EffectiveAnimationProperty.TRANSFORM_START_OPACITY) {
+            BaseKeyframeAnimation baseKeyframeAnimation8 = this.startOpacity;
+            if (baseKeyframeAnimation8 == null) {
+                this.startOpacity = new ValueCallbackKeyframeAnimation(effectiveValueCallback, fValueOf);
+                return true;
+            }
+            baseKeyframeAnimation8.setValueCallback(effectiveValueCallback);
+            return true;
+        }
+        if (obj == EffectiveAnimationProperty.TRANSFORM_END_OPACITY) {
+            BaseKeyframeAnimation baseKeyframeAnimation9 = this.endOpacity;
+            if (baseKeyframeAnimation9 == null) {
+                this.endOpacity = new ValueCallbackKeyframeAnimation(effectiveValueCallback, fValueOf);
+                return true;
+            }
+            baseKeyframeAnimation9.setValueCallback(effectiveValueCallback);
+            return true;
+        }
+        if (obj == EffectiveAnimationProperty.TRANSFORM_SKEW) {
+            if (this.skew == null) {
+                this.skew = new FloatKeyframeAnimation(Collections.singletonList(new Keyframe(fValueOf2)));
+            }
+            this.skew.setValueCallback(effectiveValueCallback);
+            return true;
+        }
+        if (obj != EffectiveAnimationProperty.TRANSFORM_SKEW_ANGLE) {
+            return false;
+        }
+        if (this.skewAngle == null) {
+            this.skewAngle = new FloatKeyframeAnimation(Collections.singletonList(new Keyframe(fValueOf2)));
+        }
+        this.skewAngle.setValueCallback(effectiveValueCallback);
+        return true;
+    }
+
+    public final void clearSkewValues() {
+        for (int i = 0; i < 9; i++) {
+            this.skewValues[i] = 0.0f;
+        }
+    }
+
+    public BaseKeyframeAnimation getEndOpacity() {
+        return this.endOpacity;
+    }
+
+    public Matrix getMatrix() {
+        PointF pointF;
+        PointF pointF2;
+        float[] fArr = this.skewValues;
+        this.matrix.reset();
+        BaseKeyframeAnimation baseKeyframeAnimation = this.position;
+        if (baseKeyframeAnimation != null && (pointF2 = (PointF) baseKeyframeAnimation.getValue()) != null) {
+            float f = pointF2.x;
+            if (f != 0.0f || pointF2.y != 0.0f) {
+                this.matrix.preTranslate(f, pointF2.y);
+            }
+        }
+        BaseKeyframeAnimation baseKeyframeAnimation2 = this.rotation;
+        if (baseKeyframeAnimation2 != null) {
+            float fFloatValue = baseKeyframeAnimation2 instanceof ValueCallbackKeyframeAnimation ? ((Float) baseKeyframeAnimation2.getValue()).floatValue() : ((FloatKeyframeAnimation) baseKeyframeAnimation2).getFloatValue();
+            if (fFloatValue != 0.0f) {
+                this.matrix.preRotate(fFloatValue);
+            }
+        }
+        if (this.skew != null) {
+            float fCos = this.skewAngle == null ? 0.0f : (float) Math.cos(Math.toRadians((-r4.getFloatValue()) + 90.0f));
+            float fSin = this.skewAngle == null ? 1.0f : (float) Math.sin(Math.toRadians((-r6.getFloatValue()) + 90.0f));
+            float fTan = (float) Math.tan(Math.toRadians(r1.getFloatValue()));
+            clearSkewValues();
+            fArr[0] = fCos;
+            fArr[1] = fSin;
+            float f2 = -fSin;
+            fArr[3] = f2;
+            fArr[4] = fCos;
+            fArr[8] = 1.0f;
+            this.skewMatrix1.setValues(fArr);
+            clearSkewValues();
+            fArr[0] = 1.0f;
+            fArr[3] = fTan;
+            fArr[4] = 1.0f;
+            fArr[8] = 1.0f;
+            this.skewMatrix2.setValues(fArr);
+            clearSkewValues();
+            fArr[0] = fCos;
+            fArr[1] = f2;
+            fArr[3] = fSin;
+            fArr[4] = fCos;
+            fArr[8] = 1.0f;
+            this.skewMatrix3.setValues(fArr);
+            this.skewMatrix2.preConcat(this.skewMatrix1);
+            this.skewMatrix3.preConcat(this.skewMatrix2);
+            this.matrix.preConcat(this.skewMatrix3);
+        }
+        BaseKeyframeAnimation baseKeyframeAnimation3 = this.scale;
+        if (baseKeyframeAnimation3 != null) {
+            ScaleXY scaleXY = (ScaleXY) baseKeyframeAnimation3.getValue();
+            if (scaleXY.getScaleX() != 1.0f || scaleXY.getScaleY() != 1.0f) {
+                this.matrix.preScale(scaleXY.getScaleX(), scaleXY.getScaleY());
+            }
+        }
+        BaseKeyframeAnimation baseKeyframeAnimation4 = this.anchorPoint;
+        if (baseKeyframeAnimation4 != null && (pointF = (PointF) baseKeyframeAnimation4.getValue()) != null) {
+            float f3 = pointF.x;
+            if (f3 != 0.0f || pointF.y != 0.0f) {
+                this.matrix.preTranslate(-f3, -pointF.y);
+            }
+        }
+        return this.matrix;
+    }
+
+    public final Matrix getMatrixForRepeater(float f) {
+        BaseKeyframeAnimation baseKeyframeAnimation = this.position;
+        PointF pointF = baseKeyframeAnimation == null ? null : (PointF) baseKeyframeAnimation.getValue();
+        BaseKeyframeAnimation baseKeyframeAnimation2 = this.scale;
+        ScaleXY scaleXY = baseKeyframeAnimation2 == null ? null : (ScaleXY) baseKeyframeAnimation2.getValue();
+        this.matrix.reset();
+        if (pointF != null) {
+            this.matrix.preTranslate(pointF.x * f, pointF.y * f);
+        }
+        if (scaleXY != null) {
+            double d = f;
+            this.matrix.preScale((float) Math.pow(scaleXY.getScaleX(), d), (float) Math.pow(scaleXY.getScaleY(), d));
+        }
+        BaseKeyframeAnimation baseKeyframeAnimation3 = this.rotation;
+        if (baseKeyframeAnimation3 != null) {
+            float fFloatValue = ((Float) baseKeyframeAnimation3.getValue()).floatValue();
+            BaseKeyframeAnimation baseKeyframeAnimation4 = this.anchorPoint;
+            PointF pointF2 = baseKeyframeAnimation4 != null ? (PointF) baseKeyframeAnimation4.getValue() : null;
+            this.matrix.preRotate(fFloatValue * f, pointF2 == null ? 0.0f : pointF2.x, pointF2 != null ? pointF2.y : 0.0f);
+        }
+        return this.matrix;
+    }
+
+    public BaseKeyframeAnimation getOpacity() {
+        return this.opacity;
+    }
+
+    public BaseKeyframeAnimation getStartOpacity() {
+        return this.startOpacity;
+    }
+
+    public void setProgress(float f) {
+        BaseKeyframeAnimation baseKeyframeAnimation = this.opacity;
+        if (baseKeyframeAnimation != null) {
+            baseKeyframeAnimation.setProgress(f);
+        }
+        BaseKeyframeAnimation baseKeyframeAnimation2 = this.startOpacity;
+        if (baseKeyframeAnimation2 != null) {
+            baseKeyframeAnimation2.setProgress(f);
+        }
+        BaseKeyframeAnimation baseKeyframeAnimation3 = this.endOpacity;
+        if (baseKeyframeAnimation3 != null) {
+            baseKeyframeAnimation3.setProgress(f);
+        }
+        BaseKeyframeAnimation baseKeyframeAnimation4 = this.anchorPoint;
+        if (baseKeyframeAnimation4 != null) {
+            baseKeyframeAnimation4.setProgress(f);
+        }
+        BaseKeyframeAnimation baseKeyframeAnimation5 = this.position;
+        if (baseKeyframeAnimation5 != null) {
+            baseKeyframeAnimation5.setProgress(f);
+        }
+        BaseKeyframeAnimation baseKeyframeAnimation6 = this.scale;
+        if (baseKeyframeAnimation6 != null) {
+            baseKeyframeAnimation6.setProgress(f);
+        }
+        BaseKeyframeAnimation baseKeyframeAnimation7 = this.rotation;
+        if (baseKeyframeAnimation7 != null) {
+            baseKeyframeAnimation7.setProgress(f);
+        }
+        FloatKeyframeAnimation floatKeyframeAnimation = this.skew;
+        if (floatKeyframeAnimation != null) {
+            floatKeyframeAnimation.setProgress(f);
+        }
+        FloatKeyframeAnimation floatKeyframeAnimation2 = this.skewAngle;
+        if (floatKeyframeAnimation2 != null) {
+            floatKeyframeAnimation2.setProgress(f);
+        }
+    }
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="72dp"
+    android:width="280dp"
+    android:viewportWidth="280"
+    android:viewportHeight="72">
+    <path
+        android:fillColor="@color/status_bar_qs_detail_tile_bg"
+        android:pathData="M10,1L270,1A9,9 0,0 1,279 10L279,62A9,9 0,0 1,270 71L10,71A9,9 0,0 1,1 62L1,10A9,9 0,0 1,10 1z"
+        android:strokeColor="?attr/couiColorPrimary"
+        android:strokeWidth="2"/>
+</vector>

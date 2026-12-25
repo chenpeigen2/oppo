@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="one">%d napja</item>
+        <item quantity="other">%d napja</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="one">%d perccel ezelőtt</item>
+        <item quantity="other">%d perccel ezelőtt</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="one">%d éve</item>
+        <item quantity="other">%d éve</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">%1$d/%2$d. oldal</item>
+        <item quantity="other">%1$d/%2$d. oldal</item>
+    </plurals>
+    <plurals name="flashback_support_app_unit">
+        <item quantity="one">%d alkalmazás</item>
+        <item quantity="other">%d alkalmazás</item>
+    </plurals>
+    <plurals name="keyguard_countdown_password_times">
+        <item quantity="one">Próbálja meg újra %d másodperc múlva</item>
+        <item quantity="other">Próbálja újra %d másodperc múlva</item>
+    </plurals>
+    <plurals name="keyguard_face_failed_attempts_countdown">
+        <item quantity="one">Most nem használható a Zár feloldása arcfelismeréssel funkció. Próbálja meg újra %d másodperc múlva.</item>
+        <item quantity="other">Most nem használható a Zár feloldása arcfelismeréssel funkció. Próbálja meg újra %d másodperc múlva.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_failed_attempts_countdown">
+        <item quantity="one">Most nem használható a Zárolás feloldása ujjlenyomattal vagy Zár feloldása arcfelismeréssel funkció. Próbálja meg újra %d másodperc múlva.</item>
+        <item quantity="other">Most nem használható a Zárolás feloldása ujjlenyomattal vagy Zár feloldása arcfelismeréssel funkció. Próbálja meg újra %d másodperc múlva.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_failed_attempts_countdown">
+        <item quantity="one">Most nem használható a Zárolás feloldása ujjlenyomattal funkció. Próbálja meg újra %d másodperc múlva.</item>
+        <item quantity="other">Most nem használható a Zárolás feloldása ujjlenyomattal funkció. Próbálja meg újra %d másodperc múlva.</item>
+    </plurals>
+    <plurals name="keyguard_olock_too_many_failed_attempts_countdown">
+        <item quantity="one">Próbálja meg újra %d másodperc múlva</item>
+        <item quantity="other">Próbálja meg újra %d másodperc múlva</item>
+    </plurals>
+    <plurals name="keyguard_password_failed_attempts_countdown">
+        <item quantity="one">Telefon zárolva. Próbálja újra %d másodperc múlva.</item>
+        <item quantity="other">Telefon zárolva. Próbálja újra %d másodperc múlva.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d új értesítés</item>
+        <item quantity="other">%d új értesítés</item>
+    </plurals>
+    <plurals name="new_notification_count">
+        <item quantity="one">%d értesítés</item>
+        <item quantity="other">%d értesítés</item>
+    </plurals>
+    <plurals name="notification_child_count">
+        <item quantity="one">%d értesítés</item>
+        <item quantity="other">%d értesítés</item>
+    </plurals>
+    <plurals name="notification_count_content">
+        <item quantity="one">%1$d új értesítése van a rendszerklóntól. Megtekintéshez váltson a klónra.</item>
+        <item quantity="other">%1$d új értesítése van a rendszerklóntól. Megtekintésükhöz váltson a klónra.</item>
+    </plurals>
+    <plurals name="notification_count_content_from_main">
+        <item quantity="one">%1$d új értesítése van a fő rendszertől. A megtekintéshez váltson a fő rendszerre.</item>
+        <item quantity="other">%1$d új értesítése van a fő rendszertől. A megtekintésükhöz váltson a fő rendszerre.</item>
+    </plurals>
+    <plurals name="notification_hidden_content">
+        <item quantity="one">%d értesítés</item>
+        <item quantity="other">%d értesítés</item>
+    </plurals>
+    <plurals name="oplus_qs_more_button_fgs_adaptation">
+        <item quantity="one">%d aktív szolgáltatás</item>
+        <item quantity="other">%d aktív szolgáltatás</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_notify_des">
+        <item quantity="one">Eszköze %d másodpercen belül Rendkívül energiatakarékos módba lép. Csak néhány alkalmazás használható, és nem tud manuálisan kilépni a módból. A rendszer automatikusan kilép belőle, amint az eszköz töltöttsége 2%%.</item>
+        <item quantity="other">Eszköze %d másodpercen belül Rendkívül energiatakarékos módba lép. Csak néhány alkalmazás használható, és nem tud manuálisan kilépni a módból. A rendszer automatikusan kilép belőle, amint az eszköz töltöttsége 2%%.</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_unlock_des">
+        <item quantity="one">Eszköze %d másodpercen belül Rendkívül energiatakarékos módba lép. Csak néhány alkalmazás használható, és nem tud manuálisan kilépni a módból. A rendszer automatikusan kilép belőle, amint az eszköz töltöttsége 2%%.</item>
+        <item quantity="other">Eszköze %d másodpercen belül Rendkívül energiatakarékos módba lép. Csak néhány alkalmazás használható, és nem tud manuálisan kilépni a módból. A rendszer automatikusan kilép belőle, amint az eszköz töltöttsége 2%%.</item>
+    </plurals>
+    <plurals name="qs_detail_hotspot_ap_device">
+        <item quantity="one">%s eszköz csatlakoztatva</item>
+        <item quantity="other">%s eszköz csatlakoztatva</item>
+    </plurals>
+    <plurals name="qs_hotspot_secondary_label_platform_devices">
+        <item quantity="one">%d eszköz</item>
+        <item quantity="other">%d eszköz</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d új értesítés</item>
+        <item quantity="other">%d új értesítés</item>
+    </plurals>
+</resources>

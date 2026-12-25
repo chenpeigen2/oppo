@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dual_shade_educational_tooltip_notifs">Avaa ilmoitukset pyyhkäisemällä oikeasta yläkulmasta</string>
+    <string name="dual_shade_educational_tooltip_qs">Avaa pika-asetukset pyyhkäisemällä vasemmasta yläreunasta</string>
+</resources>

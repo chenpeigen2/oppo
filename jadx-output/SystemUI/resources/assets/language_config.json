@@ -1,0 +1,34 @@
+{
+  "my": {
+    "mainTextSize": 11.0,
+    "subTextSize": 10.5
+  },
+  "ko": {
+    "mainTextSize": 11.0,
+    "subTextSize": 10.5
+  },
+  "ja": {
+    "mainTextSize": 11.0,
+    "subTextSize": 10.5
+  },
+  "bo": {
+    "mainTextSize": 11.0,
+    "subTextSize": 10.5
+  },
+  "ml": {
+    "mainTextSize": 11.0,
+    "subTextSize": 10.0
+  },
+  "kn": {
+    "mainTextSize": 10.0,
+    "subTextSize": 10.0
+  },
+  "te": {
+    "mainTextSize": 10.0,
+    "subTextSize": 10.0
+  },
+  "ar": {
+    "mainTextSize": 13.0,
+    "subTextSize": 11.0
+  }
+}

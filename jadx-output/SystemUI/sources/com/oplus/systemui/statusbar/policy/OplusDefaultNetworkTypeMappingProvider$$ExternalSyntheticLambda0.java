@@ -1,0 +1,15 @@
+package com.oplus.systemui.statusbar.policy;
+
+import com.android.systemui.statusbar.pipeline.mobile.data.OplusNetworkTypeText;
+import kotlin.TuplesKt;
+import kotlin.collections.MapsKt__MapsKt;
+import kotlin.jvm.functions.Function0;
+
+/* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+/* loaded from: classes8.dex */
+public final /* synthetic */ class OplusDefaultNetworkTypeMappingProvider$$ExternalSyntheticLambda0 implements Function0 {
+    @Override // kotlin.jvm.functions.Function0
+    public final Object invoke() {
+        return MapsKt__MapsKt.mapOf(TuplesKt.to(TelephonyIcons.THREE_G.name, OplusNetworkTypeText.ThreeG.INSTANCE), TuplesKt.to(TelephonyIcons.THREE_G_PLUS.name, OplusNetworkTypeText.ThreeGPlus.INSTANCE), TuplesKt.to(TelephonyIcons.UNKNOWN.name, OplusNetworkTypeText.Unknown.INSTANCE), TuplesKt.to(TelephonyIcons.E.name, OplusNetworkTypeText.E.INSTANCE), TuplesKt.to(TelephonyIcons.ONE_X.name, OplusNetworkTypeText.OneX.INSTANCE), TuplesKt.to(TelephonyIcons.G.name, OplusNetworkTypeText.G.INSTANCE), TuplesKt.to(TelephonyIcons.TWO_G.name, OplusNetworkTypeText.TwoG.INSTANCE), TuplesKt.to(TelephonyIcons.H.name, OplusNetworkTypeText.H.INSTANCE), TuplesKt.to(TelephonyIcons.H_PLUS.name, OplusNetworkTypeText.HPlus.INSTANCE), TuplesKt.to(TelephonyIcons.FOUR_G.name, OplusNetworkTypeText.FourG.INSTANCE), TuplesKt.to(TelephonyIcons.FOUR_G_PLUS.name, OplusNetworkTypeText.FourGPlus.INSTANCE), TuplesKt.to(TelephonyIcons.FOUR_DOT_FIVE_G.name, OplusNetworkTypeText.FourDotFiveG.INSTANCE), TuplesKt.to(TelephonyIcons.FOUR_DOT_FIVE_G_PLUS.name, OplusNetworkTypeText.FourDotFiveGPlus.INSTANCE), TuplesKt.to(TelephonyIcons.LTE.name, OplusNetworkTypeText.LTE.INSTANCE), TuplesKt.to(TelephonyIcons.LTE_PLUS.name, OplusNetworkTypeText.LTEPlus.INSTANCE), TuplesKt.to(TelephonyIcons.LTE_CA_5G_E.name, OplusNetworkTypeText.LTECA5GE.INSTANCE), TuplesKt.to(TelephonyIcons.NR_5G.name, OplusNetworkTypeText.NR5G.INSTANCE), TuplesKt.to(TelephonyIcons.NR_5G_PLUS.name, OplusNetworkTypeText.NR5GPlus.INSTANCE), TuplesKt.to(TelephonyIcons.FIVE_G_UC.name, OplusNetworkTypeText.FiveGUC.INSTANCE), TuplesKt.to(TelephonyIcons.FIVE_G_PLUS.name, OplusNetworkTypeText.FiveGPlus.INSTANCE), TuplesKt.to(TelephonyIcons.FIVE_G_PLUS_PLUS.name, OplusNetworkTypeText.FiveGPlusPlus.INSTANCE), TuplesKt.to(TelephonyIcons.FIVE_G_E.name, OplusNetworkTypeText.FiveGE.INSTANCE), TuplesKt.to(TelephonyIcons.FIVE_G_A.name, OplusNetworkTypeText.FiveGA.INSTANCE), TuplesKt.to(TelephonyIcons.FIVE_DOT_FIVE_G.name, OplusNetworkTypeText.FiveDotFiveG.INSTANCE), TuplesKt.to(TelephonyIcons.FIVE_G.name, OplusNetworkTypeText.FiveG.INSTANCE), TuplesKt.to(TelephonyIcons.FIVE_G_BASIC.name, OplusNetworkTypeText.FiveGBasic.INSTANCE), TuplesKt.to(TelephonyIcons.FIVE_G_UWB.name, OplusNetworkTypeText.FiveGUWB.INSTANCE), TuplesKt.to(TelephonyIcons.FIVE_G_SA.name, OplusNetworkTypeText.FiveGSA.INSTANCE), TuplesKt.to(TelephonyIcons.TIGO_5G_CONNECTED.name, OplusNetworkTypeText.Tigo5GConnected.INSTANCE), TuplesKt.to(TelephonyIcons.TIGO_5G_NOT_RESTRICTED.name, OplusNetworkTypeText.Tigo5GNotRestricted.INSTANCE));
+    }
+}

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="132dp"
+    android:layout_height="235dp">
+    <TextView
+        android:textSize="12dp"
+        android:ellipsize="end"
+        android:gravity="center_horizontal"
+        android:layout_gravity="center_horizontal"
+        android:id="@+id/drag_to_zoom_notify_tips_textview"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="24.31dp"
+        android:layout_marginTop="24.06dp"
+        android:layout_marginRight="24.31dp"
+        android:text="@string/flexible_release_enter_split_text"
+        android:maxLines="3"/>
+</FrameLayout>

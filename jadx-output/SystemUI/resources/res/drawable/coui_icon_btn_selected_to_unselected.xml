@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:drawable="@drawable/_coui_icon_btn_selected_to_unselected__0_res_0x7f0803aa">
+    <target
+        android:name="_R_G_L_3_G_N_1_T_0"
+        android:animation="@drawable/_coui_icon_btn_selected_to_unselected__1_res_0x7f0803ab"/>
+    <target
+        android:name="_R_G_L_2_G_D_0_P_0"
+        android:animation="@drawable/_coui_icon_btn_selected_to_unselected__2_res_0x7f0803ac"/>
+    <target
+        android:name="_R_G_L_2_G_N_1_T_0"
+        android:animation="@drawable/_coui_icon_btn_selected_to_unselected__3_res_0x7f0803ad"/>
+    <target
+        android:name="_R_G_L_1_G_N_1_T_0"
+        android:animation="@drawable/_coui_icon_btn_selected_to_unselected__4_res_0x7f0803ae"/>
+    <target
+        android:name="_R_G_L_0_G_N_1_T_0"
+        android:animation="@drawable/_coui_icon_btn_selected_to_unselected__5_res_0x7f0803af"/>
+    <target
+        android:name="_R_G_L_0_G_N_1_T_1"
+        android:animation="@drawable/_coui_icon_btn_selected_to_unselected__6_res_0x7f0803b0"/>
+    <target
+        android:name="_R_G_L_0_G_D_0_P_0"
+        android:animation="@drawable/_coui_icon_btn_selected_to_unselected__7_res_0x7f0803b1"/>
+    <target
+        android:name="_R_G_L_0_G_D_0_P_1"
+        android:animation="@drawable/_coui_icon_btn_selected_to_unselected__8_res_0x7f0803b2"/>
+    <target
+        android:name="time_group"
+        android:animation="@drawable/_coui_icon_btn_selected_to_unselected__9_res_0x7f0803b3"/>
+</animated-vector>

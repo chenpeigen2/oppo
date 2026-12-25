@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="14dp"
+    android:width="14dp"
+    android:viewportWidth="14"
+    android:viewportHeight="14">
+    <path
+        android:fillColor="@color/notification_popup_menu_icon_color"
+        android:pathData="M8.929,3.787H9.756V3H4.243V3.787H5.07V7.07C4.943,7.142 4.776,7.251 4.607,7.407C4.257,7.731 3.889,8.27 3.889,9.076V9.469H6.645V12.573H7.354V9.469H10.111V9.076C10.111,8.27 9.743,7.731 9.393,7.407C9.224,7.251 9.057,7.142 8.929,7.07V3.787Z"/>
+</vector>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:ordering="together">
+    <objectAnimator
+        android:interpolator="@anim/overshoot"
+        android:duration="800"
+        android:startOffset="0"
+        android:valueFrom="0.412"
+        android:valueTo="0"
+        android:propertyName="trimPathOffset"/>
+    <objectAnimator
+        android:interpolator="@anim/overshoot"
+        android:duration="800"
+        android:startOffset="0"
+        android:valueFrom="0.607"
+        android:valueTo="0.55"
+        android:propertyName="trimPathStart"/>
+    <objectAnimator
+        android:interpolator="@anim/overshoot"
+        android:duration="800"
+        android:startOffset="0"
+        android:valueFrom="1"
+        android:valueTo="0.91"
+        android:propertyName="trimPathEnd"/>
+</set>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dual_shade_educational_tooltip_notifs">Llisca des de la part superior dreta per obrir les notificacions</string>
+    <string name="dual_shade_educational_tooltip_qs">Llisca des de la part superior esquerra per obrir la configuració ràpida</string>
+</resources>

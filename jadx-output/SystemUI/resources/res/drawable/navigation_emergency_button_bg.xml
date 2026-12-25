@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/kgd_show_password_button_text_bg_color"/>
+    <corners android:radius="@dimen/coui_round_corner_full"/>
+    <size android:height="@dimen/kgd_security_button_height"/>
+</shape>

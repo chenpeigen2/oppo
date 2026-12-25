@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">ཤོག་ངོས་%1$d དང་ཁྱོན་ཤོག་ངོས་ %2$d ཡོད།</item>
+        <item quantity="other">ཤོག་ངོས་%1$d དང་ཁྱོན་ཤོག་ངོས་ %2$d ཡོད།</item>
+    </plurals>
+    <plurals name="flashback_support_app_unit">
+        <item quantity="one">%d</item>
+        <item quantity="other">%d</item>
+    </plurals>
+    <plurals name="keyguard_countdown_password_times">
+        <item quantity="one">སྐར་ཆ་ %d རྗེས་ནས་བསྐྱར་དུ་ཚོད་ལྟ་བྱེད།</item>
+        <item quantity="other">སྐར་ཆ་ %d རྗེས་བསྐྱར་དུ་ཚོད་ལྟ་བྱེད།</item>
+    </plurals>
+    <plurals name="keyguard_face_failed_attempts_countdown">
+        <item quantity="one">ངོ་གདོང་གིས་ཟྭ་འབྱེད་སྤྱོད་མི་ཆོག་པར་བྱས། སྐར་ཆ་ %d རྗེས་ནས་བསྐྱར་དུ་ཚོད་ལྟ་བྱོས།</item>
+        <item quantity="other">ངོ་གདོང་གིས་ཟྭ་འབྱེད་སྤྱོད་མི་ཆོག་པར་བྱས། སྐར་ཆ་ %d རྗེས་ནས་བསྐྱར་དུ་ཚོད་ལྟ་བྱོས།</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_failed_attempts_countdown">
+        <item quantity="one">མཛུབ་རིས་དང་ངོ་གདོང་གིས་ཟྭ་འབྱེད་སྤྱོད་མི་ཆོག་པར་བྱས། སྐར་ཆ་\n%d རྗེས་ནས་བསྐྱར་དུ་ཚོད་ལྟ་བྱོས།</item>
+        <item quantity="other">མཛུབ་རིས་དང་ངོ་གདོང་གིས་ཟྭ་འབྱེད་སྤྱོད་མི་ཆོག་པར་བྱས། སྐར་ཆ་\n%d རྗེས་ནས་བསྐྱར་དུ་ཚོད་ལྟ་བྱོས།</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_palm_failed_attempts_countdown">
+        <item quantity="one">མཛུབ་རིས་དང་ངོ་གདོང་། ལག་རིས་ཀྱིས་ཟྭ་འབྱེད་པ་སྤྱོད་མི་ཆོག་པར་བྱས་ཟིན། སྐར་ཆ་\n%d རྗེས་ནས་བསྐྱར་དུ་ཚོད་ལྟ་བྱོས།</item>
+        <item quantity="other">མཛུབ་རིས་དང་ངོ་གདོང་། ལག་རིས་ཀྱིས་ཟྭ་འབྱེད་པ་སྤྱོད་མི་ཆོག་པར་བྱས་ཟིན། སྐར་ཆ་\n%d རྗེས་ནས་བསྐྱར་དུ་ཚོད་ལྟ་བྱོས།</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_failed_attempts_countdown">
+        <item quantity="one">མཛུབ་རིས་ཀྱིས་ཟྭ་འབྱེད་པ་སྤྱོད་མི་ཆོག་པར་བྱས་ཟིན། སྐར་ཆ་ %d རྗེས་ནས་བསྐྱར་དུ་ཚོད་ལྟ་བྱོས།</item>
+        <item quantity="other">མཛུབ་རིས་ཀྱིས་ཟྭ་འབྱེད་པ་སྤྱོད་མི་ཆོག་པར་བྱས་ཟིན། སྐར་ཆ་ %d རྗེས་ནས་བསྐྱར་དུ་ཚོད་ལྟ་བྱོས།</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_palm_failed_attempts_countdown">
+        <item quantity="one">མཛུབ་རིས་དང་ལག་རིས་ཀྱིས་ཟྭ་འབྱེད་པ་སྤྱོད་མི་ཆོག་པར་བྱས་ཟིན། སྐར་ཆ་\n%d རྗེས་ནས་བསྐྱར་དུ་ཚོད་ལྟ་བྱོས།</item>
+        <item quantity="other">མཛུབ་རིས་དང་ལག་རིས་ཀྱིས་ཟྭ་འབྱེད་པ་སྤྱོད་མི་ཆོག་པར་བྱས་ཟིན། སྐར་ཆ་\n%d རྗེས་ནས་བསྐྱར་དུ་ཚོད་ལྟ་བྱོས།</item>
+    </plurals>
+    <plurals name="keyguard_olock_too_many_failed_attempts_countdown">
+        <item quantity="one">སྐར་ཆ་ %d རྗེས་སུ་བསྐྱར་དུ་ཚོད་ལྟ་གནང་རོགས།</item>
+        <item quantity="other">སྐར་ཆ་ %d རྗེས་སུ་བསྐྱར་དུ་ཚོད་ལྟ་གནང་རོགས།</item>
+    </plurals>
+    <plurals name="keyguard_password_failed_attempts_countdown">
+        <item quantity="one">ལག་ཁྱེར་ཁ་པར་ལ་ཟྭ་བརྒྱབ་ཟིན། སྐར་ཆ་ %d རྗེས་ནས་བསྐྱར་དུ་ཚོད་ལྟ་བྱོས།</item>
+        <item quantity="other">ལག་ཁྱེར་ཁ་པར་ལ་ཟྭ་བརྒྱབ་ཟིན། སྐར་ཆ་ %d རྗེས་ནས་བསྐྱར་དུ་ཚོད་ལྟ་བྱོས།</item>
+    </plurals>
+    <plurals name="new_notification_count">
+        <item quantity="one">བརྡ་ཐོ་ %d</item>
+        <item quantity="other">བརྡ་ཐོ་ %d</item>
+    </plurals>
+    <plurals name="notification_child_count">
+        <item quantity="one">བརྡ་ཐོ་ %d</item>
+        <item quantity="other">བརྡ་ཐོ་ %d</item>
+    </plurals>
+    <plurals name="notification_count_content">
+        <item quantity="one">ཁྱེད་ལ་རྒྱུད་ཁོངས་ལུས་བགོ་ལས་འབྱོར་བའི་བརྡ་ཐོ་གསར་བ་%1$dའབྱོར། རྒྱུད་ཁོངས་ལུས་བགོ་ལ་བརྗེ་སྒྱུར་བྱས་ནས་</item>
+        <item quantity="other">ཁྱེད་ལརྒྱུད་ཁོངས་ལུས་བགོ་ལས་འབྱོར་བའི་བརྡ་ཐོ་གསར་བ་%1$dལ་ལྟ་ཞིབ་བྱེད་རོགས། རྒྱུད་ཁོངས་ལུས་བགོ་ལ་བརྗེ་སྒྱུར་བྱས་ནས་ལྟ་ཞིབ་བྱེད་རོགས།</item>
+    </plurals>
+    <plurals name="notification_count_content_from_main">
+        <item quantity="one">ཁྱེད་ལ་རྒྱུད་ཁོངས་གཙོ་བོ་ལས་འབྱོར་བའི་བརྡ་ཐོ་གསར་བ་%1$dའབྱོར། རྒྱུད་ཁོངས་གཙོ་བོ་ལ་བརྗེ་སྒྱུར་བྱས་ནས་</item>
+        <item quantity="other">ཁྱེད་ལརྒྱུད་ཁོངས་གཙོ་བོ་ལས་འབྱོར་བའི་བརྡ་ཐོ་གསར་བ་%1$dལ་ལྟ་ཞིབ་བྱེད་རོགས། རྒྱུད་ཁོངས་གཙོ་བོ་ལ་བརྗེ་སྒྱུར་བྱས་ནས་ལྟ་ཞིབ་བྱེད་རོགས།</item>
+    </plurals>
+    <plurals name="notification_hidden_content">
+        <item quantity="one">བརྡ་ཐོ་ %d འབྱོར།</item>
+        <item quantity="other">བརྡ་ཐོ་ %d འབྱོར།</item>
+    </plurals>
+    <plurals name="oplus_qs_more_button_fgs_adaptation">
+        <item quantity="one">%dགཉེར་འདྲེན་བྱེད་བཞིན་པའི་ཞབས་ཞུ།</item>
+        <item quantity="other">%dགཉེར་འདྲེན་བྱེད་བཞིན་པའི་ཞབས་ཞུ།</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_notify_des">
+        <item quantity="one">སྐར་ཆ་ %d རྗེས་སུ་རིམ་འདས་གློག་བསྲི་རྣམ་པར་འཛུལ་སྲིད་པ་དང་། བྱེད་ནུས་ཆ་ཤས་ལ་ཚད་བཀག་ཐེབས་པ་མ་ཟད་རང་འགུལ་གྱིས་ཕྱིར་འཐེན་བྱེད་ཐབས་མེད། གློག་གསོག་ཚད་ 2%% ཡན་ལ་སླེབས་ན་རང་འགུལ་གྱིས་ཕྱིར་འཐེན་བྱེད།</item>
+        <item quantity="other">སྐར་ཆ་ %d རྗེས་སུ་རིམ་འདས་གློག་བསྲི་རྣམ་པར་འཛུལ་སྲིད་པ་དང་། བྱེད་ནུས་ཆ་ཤས་ལ་ཚད་བཀག་ཐེབས་པ་མ་ཟད་རང་འགུལ་གྱིས་ཕྱིར་འཐེན་བྱེད་ཐབས་མེད། གློག་གསོག་ཚད་ 2%% ཡན་ལ་སླེབས་ན་རང་འགུལ་གྱིས་ཕྱིར་འཐེན་བྱེད།</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_unlock_des">
+        <item quantity="one">སྐར་ཆ་ %d རྗེས་སུ་རིམ་འདས་གློག་བསྲི་རྣམ་པར་འཛུལ་སྲིད་པ་དང་། བྱེད་ནུས་ཆ་ཤས་ལ་ཚད་བཀག་ཐེབས་པ་མ་ཟད་རང་འགུལ་གྱིས་ཕྱིར་འཐེན་བྱེད་ཐབས་མེད། གློག་གསོག་ཚད་ 2%% ཡན་ལ་སླེབས་ན་རང་འགུལ་གྱིས་ཕྱིར་འཐེན་བྱེད།</item>
+        <item quantity="other">སྐར་ཆ་ %d རྗེས་སུ་རིམ་འདས་གློག་བསྲི་རྣམ་པར་འཛུལ་སྲིད་པ་དང་། བྱེད་ནུས་ཆ་ཤས་ལ་ཚད་བཀག་ཐེབས་པ་མ་ཟད་རང་འགུལ་གྱིས་ཕྱིར་འཐེན་བྱེད་ཐབས་མེད། གློག་གསོག་ཚད་ 2%% ཡན་ལ་སླེབས་ན་རང་འགུལ་གྱིས་ཕྱིར་འཐེན་བྱེད།</item>
+    </plurals>
+    <plurals name="qs_detail_hotspot_ap_device">
+        <item quantity="one">སྒྲིག་ཆས་ %s སྦྲེལ་མཐུད་བྱས་ཟིན།</item>
+        <item quantity="other">སྒྲིག་ཆས་ %s སྦྲེལ་མཐུད་བྱས་ཟིན།</item>
+    </plurals>
+    <plurals name="qs_hotspot_secondary_label_platform_devices">
+        <item quantity="one">སྒྲིག་ཆས་%d</item>
+        <item quantity="other">སྒྲིག་ཆས་%d</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">བརྡ་ཐོ་གསར་བ་%dཡོད།</item>
+        <item quantity="other">བརྡ་ཐོ་གསར་བ་%dཡོད།</item>
+    </plurals>
+</resources>

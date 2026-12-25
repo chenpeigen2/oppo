@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="one">%d dzień temu</item>
+        <item quantity="few">%d dni temu</item>
+        <item quantity="many">%d dni temu</item>
+        <item quantity="other">%d dnia temu</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="one">%d min temu</item>
+        <item quantity="few">%d min temu</item>
+        <item quantity="many">%d min temu</item>
+        <item quantity="other">%d min temu</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="one">%d rok temu</item>
+        <item quantity="few">%d lata temu</item>
+        <item quantity="many">%d lat temu</item>
+        <item quantity="other">%d roku temu</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Strona %1$d z %2$d</item>
+        <item quantity="few">Strona %1$d z %2$d</item>
+        <item quantity="many">Strona %1$d z %2$d</item>
+        <item quantity="other">Strona %1$d z %2$d</item>
+    </plurals>
+    <plurals name="flashback_support_app_unit">
+        <item quantity="one">%d aplikacja</item>
+        <item quantity="few">%d aplikacje</item>
+        <item quantity="many">%d aplikacji</item>
+        <item quantity="other">%d aplikacji</item>
+    </plurals>
+    <plurals name="keyguard_countdown_password_times">
+        <item quantity="one">Spróbuj ponownie za %d s</item>
+        <item quantity="few">Spróbuj ponownie za %d s</item>
+        <item quantity="many">Spróbuj ponownie za %d s</item>
+        <item quantity="other">Spróbuj ponownie za %d s</item>
+    </plurals>
+    <plurals name="keyguard_face_failed_attempts_countdown">
+        <item quantity="one">Nie można w tej chwili użyć funkcji odblokowania za pomocą twarzy. Spróbuj ponownie za %d s.</item>
+        <item quantity="few">Nie można w tej chwili użyć funkcji odblokowania za pomocą twarzy. Spróbuj ponownie za %d s.</item>
+        <item quantity="many">Nie można w tej chwili użyć funkcji odblokowania za pomocą twarzy. Spróbuj ponownie za %d s.</item>
+        <item quantity="other">Nie można w tej chwili użyć funkcji odblokowania za pomocą twarzy. Spróbuj ponownie za %d s.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_failed_attempts_countdown">
+        <item quantity="one">Nie można w tej chwili użyć funkcji odblokowania za pomocą twarzy lub odciskiem palca. Spróbuj ponownie za %d s.</item>
+        <item quantity="few">Nie można w tej chwili użyć funkcji odblokowania za pomocą twarzy lub odciskiem palca. Spróbuj ponownie za %d s.</item>
+        <item quantity="many">Nie można w tej chwili użyć funkcji odblokowania za pomocą twarzy lub odciskiem palca. Spróbuj ponownie za %d s.</item>
+        <item quantity="other">Nie można w tej chwili użyć funkcji odblokowania za pomocą twarzy lub odciskiem palca. Spróbuj ponownie za %d s.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_failed_attempts_countdown">
+        <item quantity="one">Nie można w tej chwili użyć funkcji odblokowania odciskiem palca. Spróbuj ponownie za %d s.</item>
+        <item quantity="few">Nie można w tej chwili użyć funkcji odblokowania odciskiem palca. Spróbuj ponownie za %d s.</item>
+        <item quantity="many">Nie można w tej chwili użyć funkcji odblokowania odciskiem palca. Spróbuj ponownie za %d s.</item>
+        <item quantity="other">Nie można w tej chwili użyć funkcji odblokowania odciskiem palca. Spróbuj ponownie za %d s.</item>
+    </plurals>
+    <plurals name="keyguard_olock_too_many_failed_attempts_countdown">
+        <item quantity="one">Spróbuj ponownie za %d s</item>
+        <item quantity="few">Spróbuj ponownie za %d s</item>
+        <item quantity="many">Spróbuj ponownie za %d s</item>
+        <item quantity="other">Spróbuj ponownie za %d s</item>
+    </plurals>
+    <plurals name="keyguard_password_failed_attempts_countdown">
+        <item quantity="one">Telefon zablokowany. Spróbuj ponownie za %d s.</item>
+        <item quantity="few">Telefon zablokowany. Spróbuj ponownie za %d s.</item>
+        <item quantity="many">Telefon zablokowany. Spróbuj ponownie za %d s.</item>
+        <item quantity="other">Telefon zablokowany. Spróbuj ponownie za %d s.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d nowe powiadomienie</item>
+        <item quantity="few">%d nowe powiadomienia</item>
+        <item quantity="many">%d nowych powiadomień</item>
+        <item quantity="other">%d nowego powiadomienia</item>
+    </plurals>
+    <plurals name="new_notification_count">
+        <item quantity="one">%d powiadomienie</item>
+        <item quantity="few">%d powiadomienia</item>
+        <item quantity="many">%d powiadomień</item>
+        <item quantity="other">Powiadomienia: %d</item>
+    </plurals>
+    <plurals name="notification_child_count">
+        <item quantity="one">%d powiadomienie</item>
+        <item quantity="few">%d powiadomienia</item>
+        <item quantity="many">%d powiadomień</item>
+        <item quantity="other">%d powiadomienia</item>
+    </plurals>
+    <plurals name="notification_count_content">
+        <item quantity="one">Masz %1$d nowe powiadomienie z klonu systemu. Przejdź do klonu, aby je wyświetlić.</item>
+        <item quantity="few">Masz %1$d nowe powiadomienia z systemu sklonowanego. Przełącz się na klon, aby je wyświetlić.</item>
+        <item quantity="many">Masz %1$d nowych powiadomień z systemu sklonowanego. Przełącz się na klon, aby je wyświetlić.</item>
+        <item quantity="other">Masz %1$d nowych powiadomień z klonu systemu. Przejdź do klonu, aby je wyświetlić.</item>
+    </plurals>
+    <plurals name="notification_count_content_from_main">
+        <item quantity="one">Masz %1$d nowe powiadomienie z głównego systemu. Przejdź do głównego systemu, aby je wyświetlić.</item>
+        <item quantity="few">Masz %1$d nowe powiadomienia z systemu głównego. Przełącz się na system główny, aby je wyświetlić.</item>
+        <item quantity="many">Masz %1$d nowych powiadomień z systemu głównego. Przełącz się na system główny, aby je wyświetlić.</item>
+        <item quantity="other">Masz %1$d nowych powiadomień z głównego systemu. Przejdź do głównego systemu, aby je wyświetlić.</item>
+    </plurals>
+    <plurals name="notification_hidden_content">
+        <item quantity="one">%d powiadomienie</item>
+        <item quantity="few">%d powiadomienia</item>
+        <item quantity="many">%d powiadomień</item>
+        <item quantity="other">Liczba powiadomień: %d</item>
+    </plurals>
+    <plurals name="oplus_qs_more_button_fgs_adaptation">
+        <item quantity="one">Aktywne usługi: %d</item>
+        <item quantity="few">Aktywne usługi: %d</item>
+        <item quantity="many">Aktywne usługi: %d</item>
+        <item quantity="other">Aktywne usługi: %d</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_notify_des">
+        <item quantity="one">Urządzenie przejdzie w tryb superenergooszczędny za %d s. W tym trybie można używać tylko kilku aplikacji. Ręczne opuszczenie tego trybu nie jest możliwe. Wyjście z tego trybu nastąpi automatycznie po naładowaniu urządzenia do 2%%.</item>
+        <item quantity="few">Urządzenie przejdzie w tryb superenergooszczędny za %d s. W tym trybie można używać tylko kilku aplikacji. Ręczne opuszczenie tego trybu nie jest możliwe. Wyjście z tego trybu nastąpi automatycznie po naładowaniu urządzenia do 2%%.</item>
+        <item quantity="many">Urządzenie przejdzie w tryb superenergooszczędny za %d s. W tym trybie można używać tylko kilku aplikacji. Ręczne opuszczenie tego trybu nie jest możliwe. Wyjście z tego trybu nastąpi automatycznie po naładowaniu urządzenia do 2%%.</item>
+        <item quantity="other">Urządzenie przejdzie w tryb superenergooszczędny za %d s. W tym trybie można używać tylko kilku aplikacji. Ręczne opuszczenie tego trybu nie jest możliwe. Wyjście z tego trybu nastąpi automatycznie po naładowaniu urządzenia do 2%%.</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_unlock_des">
+        <item quantity="one">Urządzenie przejdzie w tryb superenergooszczędny za %d s. W tym trybie można używać tylko kilku aplikacji. Ręczne opuszczenie tego trybu nie jest możliwe. Wyjście z tego trybu nastąpi automatycznie po naładowaniu urządzenia do 2%%.</item>
+        <item quantity="few">Urządzenie przejdzie w tryb superenergooszczędny za %d s. W tym trybie można używać tylko kilku aplikacji. Ręczne opuszczenie tego trybu nie jest możliwe. Wyjście z tego trybu nastąpi automatycznie po naładowaniu urządzenia do 2%%.</item>
+        <item quantity="many">Urządzenie przejdzie w tryb superenergooszczędny za %d s. W tym trybie można używać tylko kilku aplikacji. Ręczne opuszczenie tego trybu nie jest możliwe. Wyjście z tego trybu nastąpi automatycznie po naładowaniu urządzenia do 2%%.</item>
+        <item quantity="other">Urządzenie przejdzie w tryb superenergooszczędny za %d s. W tym trybie można używać tylko kilku aplikacji. Ręczne opuszczenie tego trybu nie jest możliwe. Wyjście z tego trybu nastąpi automatycznie po naładowaniu urządzenia do 2%%.</item>
+    </plurals>
+    <plurals name="qs_detail_hotspot_ap_device">
+        <item quantity="one">Połączone urządzenia: %s</item>
+        <item quantity="few">%s podłączone urządzenia</item>
+        <item quantity="many">%s podłączonych urządzeń</item>
+        <item quantity="other">Połączone urządzenia: %s</item>
+    </plurals>
+    <plurals name="qs_hotspot_secondary_label_platform_devices">
+        <item quantity="one">%d urządzenie</item>
+        <item quantity="few">%d urządzenia</item>
+        <item quantity="many">%d urządzeń</item>
+        <item quantity="other">%d urządzenia</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">Nowe powiadomienia: %d</item>
+        <item quantity="few">%d nowe powiadomienia</item>
+        <item quantity="many">%d nowych powiadomień</item>
+        <item quantity="other">Nowe powiadomienia: %d</item>
+    </plurals>
+</resources>

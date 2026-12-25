@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="24dp"
+    android:width="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <group>
+        <path
+            android:pathData="M7 3C6.07 3 5.6 3 5.22 3.1 4.2 3.38 3.38 4.2 3.1 5.22 3 5.61 3 6.07 3 7"
+            android:strokeColor="#ffffffff"
+            android:strokeWidth="1.4"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"/>
+        <path
+            android:pathData="M17 21c0.93 0 1.4 0 1.78-0.1 1.03-0.28 1.84-1.09 2.12-2.12C21 18.39 21 17.93 21 17"
+            android:strokeColor="#ffffffff"
+            android:strokeWidth="1.4"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"/>
+        <path
+            android:pathData="M3 17c0 0.93 0 1.4 0.1 1.78 0.28 1.03 1.09 1.84 2.12 2.12C5.61 21 6.07 21 7 21"
+            android:strokeColor="#ffffffff"
+            android:strokeWidth="1.4"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"/>
+        <path
+            android:pathData="M21 7c0-0.93 0-1.4-0.1-1.78-0.28-1.03-1.09-1.84-2.12-2.12C18.39 3 17.93 3 17 3"
+            android:strokeColor="#ffffffff"
+            android:strokeWidth="1.4"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"/>
+        <path
+            android:fillColor="#ffffffff"
+            android:pathData="M12 5c3.87 0 7 3.14 7 7 0 3.85-3.14 7-7 7-3.85 0-7-3.14-7-7 0-3.87 3.14-7 7-7Zm-0.25 1.71c-0.25-0.28-0.64-0.4-1-0.3L9.88 6.69c-0.16 0.06-0.21 0.26-0.1 0.36l2.64 2.52H8.35c-0.12 0-0.2 0.1-0.2 0.21v0.6c0 0.32 0.24 0.57 0.56 0.57h0.64v2.1c0 1.65 0.89 2.63 2.36 2.63 0.46 0 0.8-0.05 1.2-0.2v1.44c0 0.4 0.31 0.71 0.7 0.71h0.74c0.14 0 0.26-0.12 0.26-0.26v-6.42h1.04c0.12 0 0.2-0.1 0.2-0.21v-0.6c0-0.32-0.24-0.57-0.56-0.57H14.2l-2.46-2.85Zm1.15 7.3c-0.22 0.08-0.56 0.15-0.83 0.15-0.72 0-1.01-0.34-1.01-1.15v-2.07h1.84V14Z"/>
+    </group>
+</vector>

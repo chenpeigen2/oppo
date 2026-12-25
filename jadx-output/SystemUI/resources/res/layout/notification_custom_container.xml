@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.systemui.statusbar.notification.customcard.OplusCustomRow xmlns:android="http://schemas.android.com/apk/res/android"
+    android:focusable="true"
+    android:clickable="true"
+    android:clipChildren="false"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="0dp"
+    android:paddingEnd="0dp">
+    <com.android.systemui.statusbar.notification.row.NotificationBackgroundView
+        android:id="@+id/custombackgroundNormal"
+        android:tag="custombackgroundNormal"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+</com.oplus.systemui.statusbar.notification.customcard.OplusCustomRow>

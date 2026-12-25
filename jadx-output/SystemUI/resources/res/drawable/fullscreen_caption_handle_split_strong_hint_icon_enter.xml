@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:drawable="@drawable/fullscreen_caption_handle_icon_split">
+    <target
+        android:name="root"
+        android:animation="@drawable/_fullscreen_caption_handle_split_strong_hint_icon_enter__0_res_0x7f080401"/>
+    <target
+        android:name="splitIcon"
+        android:animation="@drawable/_fullscreen_caption_handle_split_strong_hint_icon_enter__1_res_0x7f080402"/>
+</animated-vector>

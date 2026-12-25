@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<inset xmlns:androidprv="http://schemas.android.com/apk/prv/res/android" xmlns:android="http://schemas.android.com/apk/res/android" android:inset="4dp">
+    <shape>
+        <corners android:radius="@dimen/volume_dialog_ringer_selected_button_background_radius"/>
+        <size
+            android:height="@dimen/volume_dialog_ringer_drawer_button_size"
+            android:width="@dimen/volume_dialog_ringer_drawer_button_size"/>
+        <solid android:color="@color/materialColorPrimary"/>
+    </shape>
+</inset>

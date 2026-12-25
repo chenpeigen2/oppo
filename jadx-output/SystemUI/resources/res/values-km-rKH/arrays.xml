@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="battery_options">
+        <item>បង្ហាញជាភាគរយជានិច្ច</item>
+        <item>បង្ហាញភាគរយថាមពលថ្មខណៈពេលបញ្ចូលថ្ម (លំនាំដើម)</item>
+        <item>កុំបង្ហាញរូបតំណាងនេះ</item>
+    </array>
+    <array name="clock_options">
+        <item>បង្ហាញម៉ោង នាទី និងវិនាទី</item>
+        <item>បង្ហាញម៉ោង និងនាទី (លំនាំដើម)</item>
+        <item>កុំបង្ហាញរូបតំណាងនេះ</item>
+    </array>
+    <array name="nav_bar_layouts">
+        <item>ធម្មតា</item>
+        <item>បង្រួម</item>
+        <item>រក្សាទុកខាងឆ្វេង</item>
+        <item>រក្សាទុកខាងស្ដាំ</item>
+    </array>
+</resources>

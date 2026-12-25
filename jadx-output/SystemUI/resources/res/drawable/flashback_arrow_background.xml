@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="100dp"/>
+    <solid android:color="@color/flash_item_background_color"/>
+    <stroke
+        android:width="@dimen/flashback_stroke_line_width"
+        android:color="@color/flashback_stroke_line_color"/>
+</shape>

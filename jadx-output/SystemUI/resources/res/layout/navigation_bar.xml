@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplusos.systemui.navigationbar.OplusNavigationBarView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/navigation_bar_view"
+    android:background="@drawable/system_bar_background"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.oplusos.systemui.navigationbar.OplusNavigationBarInflaterView
+        android:id="@+id/navigation_inflater"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+    <include layout="@layout/navbar_gesture_up_guide_bar"/>
+</com.oplusos.systemui.navigationbar.OplusNavigationBarView>

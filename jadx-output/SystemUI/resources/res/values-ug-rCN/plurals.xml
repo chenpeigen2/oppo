@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">%1$d - بەت، جەمئىي %2$d بەت</item>
+        <item quantity="other">%1$d - بەت، جەمئىي %2$d بەت</item>
+    </plurals>
+    <plurals name="flashback_support_app_unit">
+        <item quantity="one">%d دانە</item>
+        <item quantity="other">%d دانە</item>
+    </plurals>
+    <plurals name="keyguard_countdown_password_times">
+        <item quantity="one">%d سېكۇنتتىن كېيىن قايتا سىناڭ</item>
+        <item quantity="other">%d سېكۇنتتىن كېيىن قايتا سىناڭ</item>
+    </plurals>
+    <plurals name="keyguard_face_failed_attempts_countdown">
+        <item quantity="one">يۈزدە ئېچىش ئېتىلدى، %d سېكۇنتتىن كېيىن قايتا سىناڭ</item>
+        <item quantity="other">يۈزدە ئېچىش ئېتىلدى، %d سېكۇنتتىن كېيىن قايتا سىناڭ</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_failed_attempts_countdown">
+        <item quantity="one">بارماق ئىزى ۋە يۈزدە ئېچىش ئېتىلدى،\n%d سېكۇنتتىن كېيىن قايتا سىناڭ</item>
+        <item quantity="other">بارماق ئىزى ۋە يۈزدە ئېچىش ئېتىلدى،\n%d سېكۇنتتىن كېيىن قايتا سىناڭ</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_palm_failed_attempts_countdown">
+        <item quantity="one">بارماق ئىزى، چىراي ۋە ئالىقان ئىزىدا ئېچىش چەكلەندى،\n%d سېكۇنتتىن كېيىن قايتا سىناڭ.</item>
+        <item quantity="other">بارماق ئىزى، چىراي ۋە ئالىقان ئىزىدا ئېچىش چەكلەندى،\n%d سېكۇنتتىن كېيىن قايتا سىناڭ.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_failed_attempts_countdown">
+        <item quantity="one">بارماق ئىزىدا ئېچىش چەكلەندى، %d سېكۇنتتىن كېيىن قايتا سىناڭ</item>
+        <item quantity="other">بارماق ئىزىدا ئېچىش چەكلەندى، %d سېكۇنتتىن كېيىن قايتا سىناڭ</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_palm_failed_attempts_countdown">
+        <item quantity="one">بارماق ئىزى ۋە ئالىقان ئىزىدا ئېچىش چەكلەندى،\n%d سېكۇنتتىن كېيىن قايتا سىناڭ.</item>
+        <item quantity="other">بارماق ئىزى ۋە ئالىقان ئىزىدا ئېچىش چەكلەندى،\n%d سېكۇنتتىن كېيىن قايتا سىناڭ.</item>
+    </plurals>
+    <plurals name="keyguard_password_failed_attempts_countdown">
+        <item quantity="one">يانفون قۇلۇپلاندى، %d سېكۇنتتىن كېيىن قايتا سىناڭ</item>
+        <item quantity="other">يانفون قۇلۇپلاندى، %d سېكۇنتتىن كېيىن قايتا سىناڭ</item>
+    </plurals>
+    <plurals name="new_notification_count">
+        <item quantity="one">%d ئۇقتۇرۇش</item>
+        <item quantity="other">%d ئۇقتۇرۇش</item>
+    </plurals>
+    <plurals name="notification_child_count">
+        <item quantity="one">%d ئۇقتۇرۇش</item>
+        <item quantity="other">%d ئۇقتۇرۇش</item>
+    </plurals>
+    <plurals name="notification_count_content">
+        <item quantity="one">«سىستېما قوشمىقى» دىن كەلگەن %1$d يېڭى ئۇقتۇرۇشنى تاپشۇرۇۋالدىڭىز، «سىستېما قوشمىقى» غا ئالماشتۇرۇپ كۆرۈڭ</item>
+        <item quantity="other">«سىستېما قوشمىقى» دىن كەلگەن %1$d يېڭى ئۇقتۇرۇشنى تاپشۇرۇۋالدىڭىز، «سىستېما قوشمىقى» غا ئالماشتۇرۇپ كۆرۈڭ</item>
+    </plurals>
+    <plurals name="notification_count_content_from_main">
+        <item quantity="one">«باش سىستېما» دىن كەلگەن %1$d يېڭى ئۇقتۇرۇشنى تاپشۇرۇۋالدىڭىز، «باش سىستېما» غا ئالماشتۇرۇپ كۆرۈڭ</item>
+        <item quantity="other">«باش سىستېما» دىن كەلگەن %1$d يېڭى ئۇقتۇرۇشنى تاپشۇرۇۋالدىڭىز، «باش سىستېما» غا ئالماشتۇرۇپ كۆرۈڭ</item>
+    </plurals>
+    <plurals name="notification_hidden_content">
+        <item quantity="one">%d ئۇقتۇرۇش تاپشۇرۇۋېلىندى</item>
+        <item quantity="other">%d ئۇقتۇرۇش تاپشۇرۇۋېلىندى</item>
+    </plurals>
+    <plurals name="oplus_qs_more_button_fgs_adaptation">
+        <item quantity="one">%d دانە ئىجرا قىلىنىۋاتقان مۇلازىمەت</item>
+        <item quantity="other">%d دانە ئىجرا قىلىنىۋاتقان مۇلازىمەت</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_notify_des">
+        <item quantity="one">%d سېكۇنتتىن كېيىن ئالاھىدە توك تېجەش ھالىتىگە كىرىدۇ، بەزى ئىقتىدارلار چەكلىمىگە ئۇچرايدۇ ھەمدە ئاكتىپ چېكىنىشكە بولمايدۇ، توك قاچىلىنىپ 2%% تىن ئاشقاندا ئاپتوماتىك چېكىنىدۇ</item>
+        <item quantity="other">%d سېكۇنتتىن كېيىن ئالاھىدە توك تېجەش ھالىتىگە كىرىدۇ، بەزى ئىقتىدارلار چەكلىمىگە ئۇچرايدۇ ھەمدە ئاكتىپ چېكىنىشكە بولمايدۇ، توك قاچىلىنىپ 2%% تىن ئاشقاندا ئاپتوماتىك چېكىنىدۇ</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_unlock_des">
+        <item quantity="one">%d سېكۇنتتىن كېيىن ئالاھىدە توك تېجەش ھالىتىگە كىرىدۇ، بەزى ئىقتىدارلار چەكلىمىگە ئۇچرايدۇ ھەمدە ئاكتىپ چېكىنىشكە بولمايدۇ، توك قاچىلىنىپ 2%% تىن ئاشقاندا ئاپتوماتىك چېكىنىدۇ</item>
+        <item quantity="other">%d سېكۇنتتىن كېيىن ئالاھىدە توك تېجەش ھالىتىگە كىرىدۇ، بەزى ئىقتىدارلار چەكلىمىگە ئۇچرايدۇ ھەمدە ئاكتىپ چېكىنىشكە بولمايدۇ، توك قاچىلىنىپ 2%% تىن ئاشقاندا ئاپتوماتىك چېكىنىدۇ</item>
+    </plurals>
+    <plurals name="qs_detail_hotspot_ap_device">
+        <item quantity="one">%s ئۈسكۈنىگە ئۇلاندى</item>
+        <item quantity="other">%s ئۈسكۈنىگە ئۇلاندى</item>
+    </plurals>
+    <plurals name="qs_hotspot_secondary_label_platform_devices">
+        <item quantity="one">%d دانە ئۈسكۈنە</item>
+        <item quantity="other">%d دانە ئۈسكۈنە</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d تال يېڭى ئۇقتۇرۇش بار</item>
+        <item quantity="other">%d تال يېڭى ئۇقتۇرۇش بار</item>
+    </plurals>
+</resources>

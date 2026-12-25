@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dual_shade_educational_tooltip_notifs">Ծանուցումները բացելու համար սահեցրեք մատը վերևի աջ անկյունից</string>
+    <string name="dual_shade_educational_tooltip_qs">Արագ կարգավորումները բացելու համար սահեցրեք մատը վերևի ձախ անկյունից</string>
+</resources>

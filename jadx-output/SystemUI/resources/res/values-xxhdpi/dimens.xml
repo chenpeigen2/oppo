@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="biometric_dialog_fingerprint_icon_height">72dp</dimen>
+    <dimen name="biometric_dialog_fingerprint_icon_width">72dp</dimen>
+    <dimen name="coui_search_linear_divider_width">1dp</dimen>
+</resources>

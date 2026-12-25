@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:androidprv="http://schemas.android.com/apk/prv/res/android" xmlns:android="http://schemas.android.com/apk/res/android" android:paddingMode="stack">
+    <item
+        android:gravity="center"
+        android:id="@android:id/background">
+        <shape
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:shape="rectangle">
+            <corners android:radius="30dp"/>
+            <solid android:color="@color/materialColorSurfaceContainerHighest"/>
+        </shape>
+    </item>
+    <item
+        android:gravity="center"
+        android:id="@android:id/progress">
+        <clip>
+            <shape
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:shape="rectangle">
+                <corners android:radius="30dp"/>
+                <solid android:color="?android:attr/textColorPrimary"/>
+            </shape>
+        </clip>
+    </item>
+</layer-list>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <FrameLayout
+        android:layout_gravity="center_horizontal"
+        android:id="@+id/qs_tile_bg"
+        android:layout_width="@dimen/qs_add_tile_item_capsule_size"
+        android:layout_height="@dimen/qs_add_tile_item_capsule_size">
+        <ImageView
+            android:layout_gravity="center"
+            android:id="@+id/qs_tile_icon"
+            android:layout_width="@dimen/qs_add_tile_item_icon_size"
+            android:layout_height="@dimen/qs_add_tile_item_icon_size"
+            android:scaleType="centerCrop"/>
+    </FrameLayout>
+    <include layout="@layout/oplus_qs_preview_label"/>
+</LinearLayout>

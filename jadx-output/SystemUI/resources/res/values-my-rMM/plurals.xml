@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="other">စာမျက်နှာ %1$d / %2$d</item>
+    </plurals>
+    <plurals name="flashback_support_app_unit">
+        <item quantity="other">အက်ပ် %d ခု</item>
+    </plurals>
+    <plurals name="keyguard_countdown_password_times">
+        <item quantity="other">%d စက္ကန့်ကြာမှ ထပ်ကြိုးစားပါ</item>
+    </plurals>
+    <plurals name="keyguard_face_failed_attempts_countdown">
+        <item quantity="other">မျက်နှာဖြင့် လော့ခ်ဖွင့်စနစ်ကို ယခု သုံး၍မရပါ။ %d စက္ကန့်ကြာမှ ထပ်ကြိုးစားပါ။</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_failed_attempts_countdown">
+        <item quantity="other">လက်ဗွေ သို့မဟုတ် မျက်နှာဖြင့် လော့ခ်ဖွင့်စနစ်ကို ယခု သုံး၍မရပါ။ %d စက္ကန့်ကြာမှ ထပ်ကြိုးစားပါ။</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_palm_failed_attempts_countdown">
+        <item quantity="other">လက်ဗွေ၊ မျက်နှာနှင့် လက်ဖဝါးရာဖြင့် လော့ခ်ဖွင့်စနစ်ကို ပိတ်ထားသည်။ %d စက္ကန့်ကြာမှ ထပ်ကြိုးစားပါ။</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_failed_attempts_countdown">
+        <item quantity="other">လက်ဗွေဖြင့် လော့ခ်ဖွင့်စနစ်ကို ယခု သုံး၍မရပါ။ %d စက္ကန့်ကြာမှ ထပ်ကြိုးစားပါ။</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_palm_failed_attempts_countdown">
+        <item quantity="other">လက်ဗွေနှင့် လက်ဖဝါးရာဖြင့် လော့ခ်ဖွင့်စနစ်ကို ပိတ်ထားသည်။ %d စက္ကန့်ကြာမှ ထပ်ကြိုးစားပါ။</item>
+    </plurals>
+    <plurals name="keyguard_olock_too_many_failed_attempts_countdown">
+        <item quantity="other">%d စက္ကန့်ကြာမှ ထပ်ကြိုးစားပါ</item>
+    </plurals>
+    <plurals name="keyguard_password_failed_attempts_countdown">
+        <item quantity="other">ဖုန်းကို သော့ခတ်ထားသည်။ %d စက္ကန့်ကြာမှ ထပ်ကြိုးစားပါ။</item>
+    </plurals>
+    <plurals name="new_notification_count">
+        <item quantity="other">အသိပေးချက် %d ခု</item>
+    </plurals>
+    <plurals name="notification_child_count">
+        <item quantity="other">အသိပေးချက် %d ခု</item>
+    </plurals>
+    <plurals name="notification_count_content">
+        <item quantity="other">သင့်တွင် စနစ်ပွားမှ အသိပေးချက်အသစ် %1$d ခု ရှိသည်။ ၎င်းတို့အားကြည့်ရန် ကလုန်းသို့ ကူးပြောင်းပါ။</item>
+    </plurals>
+    <plurals name="notification_count_content_from_main">
+        <item quantity="other">သင့်တွင် ပင်မစနစ်မှ အသိပေးချက်အသစ် %1$d ခု ရှိသည်။ ၎င်းတို့အားကြည့်ရန် ပင်မစနစ်သို့ ကူးပြောင်းပါ။</item>
+    </plurals>
+    <plurals name="notification_hidden_content">
+        <item quantity="other">အသိပေးချက် %d ခု</item>
+    </plurals>
+    <plurals name="oplus_qs_more_button_fgs_adaptation">
+        <item quantity="other">ပွင့်နေသောဝန်ဆောင်မှု %d ခု</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_notify_des">
+        <item quantity="other">သင့်စက်သည် %d အကြာတွင် စူပါ ပါဝါချွေတာမုဒ်သို့ ဝင်ရောက်သွားမည်။ အက်ပ်အချို့ကိုသာ အသုံးပြုနိုင်ပြီး မုဒ်မှ ကိုယ်တိုင်ထွက်၍ မရနိုင်ပါ။ စက်ကို 2%% အထိ အားသွင်းပြီးလျှင် ၎င်းမှ အလိုအလျောက် ထွက်သွားပါမည်။</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_unlock_des">
+        <item quantity="other">သင့်စက်သည် %d စက္ကန့်အကြာတွင် စူပါ ပါဝါချွေတာမုဒ်သို့ ဝင်ရောက်သွားမည်။ အက်ပ်အချို့ကိုသာ အသုံးပြုနိုင်ပြီး မုဒ်မှ ကိုယ်တိုင်ထွက်၍ မရနိုင်ပါ။ စက်ကို 2%% အထိ အားသွင်းပြီးလျှင် ၎င်းမှ အလိုအလျောက် ထွက်သွားပါမည်။</item>
+    </plurals>
+    <plurals name="qs_detail_hotspot_ap_device">
+        <item quantity="other">စက် %s လုံးနှင့် ချိတ်ထားသည်</item>
+    </plurals>
+    <plurals name="qs_hotspot_secondary_label_platform_devices">
+        <item quantity="other">စက် %d လုံး</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="other">အသိပေးချက်အသစ် %d ခု</item>
+    </plurals>
+</resources>

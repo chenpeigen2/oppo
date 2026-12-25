@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:gravity="start|top"
+        android:id="@android:id/progress"
+        android:top="3.2dp"
+        android:bottom="2.72dp"
+        android:start="1.31dp"
+        android:end="2dp">
+        <clip
+            android:gravity="bottom"
+            android:clipOrientation="vertical">
+            <shape>
+                <solid android:color="@color/battery_power_progress_bg"/>
+                <corners android:radius="0.17dp"/>
+            </shape>
+        </clip>
+    </item>
+</layer-list>

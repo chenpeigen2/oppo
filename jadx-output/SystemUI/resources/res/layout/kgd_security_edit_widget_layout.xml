@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.keyguard.security.widget.EditInputWidget xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center_horizontal"
+    android:orientation="horizontal"
+    android:id="@+id/securityEditInputWidget"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_centerHorizontal="true">
+    <com.coui.appcompat.input.COUILockScreenPwdInputLayout
+        android:layout_gravity="center_horizontal"
+        android:id="@+id/pwd_input_layout"
+        android:layout_width="@dimen/Kgd_security_password_edit_input_widget_wight"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/keyguardMessageWidget"
+        android:layout_marginHorizontal="@dimen/kgd_security_lockdead_layout_margin_side"
+        app:couiIsScenesMode="desktop"/>
+</com.oplus.keyguard.security.widget.EditInputWidget>

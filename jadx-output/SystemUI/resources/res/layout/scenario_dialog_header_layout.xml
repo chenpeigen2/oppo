@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center"
+    android:layout_gravity="center"
+    android:orientation="horizontal"
+    android:paddingTop="4dp"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/scenario_dialog_header_height"
+    android:paddingHorizontal="@dimen/scenario_dialog_padding_horizontal">
+    <ImageView
+        android:gravity="center"
+        android:id="@+id/scenario_icon"
+        android:visibility="visible"
+        android:clickable="false"
+        android:clipToPadding="false"
+        android:layout_width="@dimen/scenario_dialog_icon_size"
+        android:layout_height="@dimen/scenario_dialog_icon_size"
+        android:scaleType="centerCrop"
+        android:importantForAccessibility="no"/>
+    <TextView
+        android:textAppearance="?attr/couiTextHeadlineM"
+        android:textColor="?attr/couiColorLabelPrimary"
+        android:gravity="start|center_vertical"
+        android:id="@+id/text"
+        android:focusable="true"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minHeight="24dp"
+        android:singleLine="true"
+        android:includeFontPadding="false"
+        android:importantForAccessibility="yes"
+        android:fontFamily="OPPO Sans 3.0"
+        android:textDirection="locale"
+        android:layout_marginStart="8dp"
+        android:textFontWeight="500"/>
+</LinearLayout>

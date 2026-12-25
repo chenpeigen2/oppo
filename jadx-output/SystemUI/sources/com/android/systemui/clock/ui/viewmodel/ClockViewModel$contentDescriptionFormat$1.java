@@ -1,0 +1,45 @@
+package com.android.systemui.clock.ui.viewmodel;
+
+import java.text.SimpleDateFormat;
+import java.util.Locale;
+import kotlin.ResultKt;
+import kotlin.Unit;
+import kotlin.coroutines.Continuation;
+import kotlin.coroutines.intrinsics.IntrinsicsKt__IntrinsicsKt;
+import kotlin.coroutines.jvm.internal.SuspendLambda;
+import kotlin.jvm.functions.Function3;
+import okio.Path$$ExternalSyntheticBUOutline0;
+
+/* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+/* loaded from: classes6.dex */
+final class ClockViewModel$contentDescriptionFormat$1 extends SuspendLambda implements Function3 {
+    /* synthetic */ boolean Z$0;
+    int label;
+    final /* synthetic */ ClockViewModel this$0;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public ClockViewModel$contentDescriptionFormat$1(ClockViewModel clockViewModel, Continuation continuation) {
+        super(3, continuation);
+        this.this$0 = clockViewModel;
+    }
+
+    @Override // kotlin.jvm.functions.Function3
+    public final Object invoke(Object obj, Object obj2, Object obj3) {
+        boolean zBooleanValue = ((Boolean) obj2).booleanValue();
+        ClockViewModel$contentDescriptionFormat$1 clockViewModel$contentDescriptionFormat$1 = new ClockViewModel$contentDescriptionFormat$1(this.this$0, (Continuation) obj3);
+        clockViewModel$contentDescriptionFormat$1.Z$0 = zBooleanValue;
+        return clockViewModel$contentDescriptionFormat$1.invokeSuspend(Unit.INSTANCE);
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Object invokeSuspend(Object obj) {
+        boolean z = this.Z$0;
+        IntrinsicsKt__IntrinsicsKt.getCOROUTINE_SUSPENDED();
+        if (this.label == 0) {
+            ResultKt.throwOnFailure(obj);
+            return new SimpleDateFormat(ClockViewModel.access$getContentDescriptionFormatString(this.this$0, z), Locale.getDefault());
+        }
+        Path$$ExternalSyntheticBUOutline0.m$1("call to 'resume' before 'invoke' with coroutine");
+        return null;
+    }
+}

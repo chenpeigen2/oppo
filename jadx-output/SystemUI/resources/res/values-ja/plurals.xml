@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="one">%d 日前</item>
+        <item quantity="other">%d 日前</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="one">%d 分前</item>
+        <item quantity="other">%d 分前</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="one">%d 年前</item>
+        <item quantity="other">%d 年前</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="other">%1$d / %2$d ページ</item>
+    </plurals>
+    <plurals name="flashback_support_app_unit">
+        <item quantity="other">%d 個のアプリ</item>
+    </plurals>
+    <plurals name="keyguard_countdown_password_times">
+        <item quantity="other">%d 秒後にもう一度お試しください</item>
+    </plurals>
+    <plurals name="keyguard_face_failed_attempts_countdown">
+        <item quantity="other">顔認証ロック解除は現在使用できません。%d 秒後にもう一度お試しください。</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_failed_attempts_countdown">
+        <item quantity="other">指紋認証または顔認証ロック解除は現在使用できません。%d 秒後にもう一度お試しください。</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_palm_failed_attempts_countdown">
+        <item quantity="other">指紋認証、顔認証、および掌紋認証のロック解除が無効です。%d 秒後にもう一度お試しください。</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_failed_attempts_countdown">
+        <item quantity="other">指紋認証ロック解除は現在使用できません。%d 秒後にもう一度お試しください。</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_palm_failed_attempts_countdown">
+        <item quantity="other">指紋認証および掌紋認証のロック解除が無効です。%d 秒後にもう一度お試しください。</item>
+    </plurals>
+    <plurals name="keyguard_olock_too_many_failed_attempts_countdown">
+        <item quantity="other">%d秒後に再試行してください</item>
+    </plurals>
+    <plurals name="keyguard_password_failed_attempts_countdown">
+        <item quantity="other">端末がロックされました。%d 秒後にもう一度お試しください。</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d 件の新しい通知</item>
+        <item quantity="other">%d 件の新しい通知</item>
+    </plurals>
+    <plurals name="new_notification_count">
+        <item quantity="other">%d 件の通知</item>
+    </plurals>
+    <plurals name="notification_child_count">
+        <item quantity="other">%d 件の通知</item>
+    </plurals>
+    <plurals name="notification_count_content">
+        <item quantity="other">システムクローンから %1$d 件の新規通知があります。クローンに切り替えて通知を表示します。</item>
+    </plurals>
+    <plurals name="notification_count_content_from_main">
+        <item quantity="other">メインシステムから %1$d 件の新規通知があります。メインシステムに切り替えて通知を表示します。</item>
+    </plurals>
+    <plurals name="notification_hidden_content">
+        <item quantity="other">%d 件の通知</item>
+    </plurals>
+    <plurals name="oplus_qs_more_button_fgs_adaptation">
+        <item quantity="other">%d 件のサービスが実行中です</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_notify_des">
+        <item quantity="other">この端末は、あと %d 秒で超省エネモードに入ります。使用できるアプリは数種類に限られ、手動でモードを終了することはできません。端末が 2%% まで充電されると自動的に終了します。</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_unlock_des">
+        <item quantity="other">この端末は、あと %d 秒で超省エネモードに入ります。使用できるアプリは数種類に限られ、手動でモードを終了することはできません。端末が 2%% まで充電されると自動的に終了します。</item>
+    </plurals>
+    <plurals name="qs_detail_hotspot_ap_device">
+        <item quantity="other">%s 台のデバイスが接続されました</item>
+    </plurals>
+    <plurals name="qs_hotspot_secondary_label_platform_devices">
+        <item quantity="other">%d 台の端末</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="other">%d 件の新しい通知</item>
+    </plurals>
+</resources>

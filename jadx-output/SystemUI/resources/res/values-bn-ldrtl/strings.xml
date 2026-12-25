@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dual_shade_educational_tooltip_notifs">বিজ্ঞপ্তি খুলতে উপরের ডান দিক থেকে সোয়াইপ করুন</string>
+    <string name="dual_shade_educational_tooltip_qs">দ্রুত সেটিংস খুলতে উপরের বাঁদিক থেকে সোয়াইপ করুন</string>
+</resources>

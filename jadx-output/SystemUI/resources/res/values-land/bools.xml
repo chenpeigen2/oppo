@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="config_edgeToEdgeBottomSheetDialog">false</bool>
+    <bool name="config_privacy_place_support">false</bool>
+    <bool name="config_qs_panel_land_split">true</bool>
+    <bool name="config_use_large_screen_shade_header">true</bool>
+    <bool name="config_use_split_notification_shade">true</bool>
+    <bool name="force_config_use_split_notification_shade">true</bool>
+    <bool name="force_small_clock_on_lockscreen">true</bool>
+    <bool name="is_ignore_nav_height_in_panel_ime_adjust">false</bool>
+    <bool name="screen_record_post_recording_flat_bottom_bar">true</bool>
+    <bool name="volume_dialog_ringer_drawer_should_open_to_the_side">true</bool>
+</resources>

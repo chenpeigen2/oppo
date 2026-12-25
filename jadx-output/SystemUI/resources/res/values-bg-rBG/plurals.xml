@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Страница %1$d от %2$d</item>
+        <item quantity="other">Страница %1$d от %2$d</item>
+    </plurals>
+    <plurals name="flashback_support_app_unit">
+        <item quantity="one">%d приложение</item>
+        <item quantity="other">%d приложения</item>
+    </plurals>
+    <plurals name="keyguard_countdown_password_times">
+        <item quantity="one">Опитайте отново след %d секунда</item>
+        <item quantity="other">Опитайте отново след %d секунди</item>
+    </plurals>
+    <plurals name="keyguard_face_failed_attempts_countdown">
+        <item quantity="one">Сега не може да се използва отключване с лицево разпознаване. Опитайте отново след %d секунда.</item>
+        <item quantity="other">Сега не може да се използва отключване с лицево разпознаване. Опитайте отново след %d секунди.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_failed_attempts_countdown">
+        <item quantity="one">Сега не може да се използва отключване с пръстов отпечатък или лице. Опитайте отново след %d секунда.</item>
+        <item quantity="other">Сега не може да се използва отключване с пръстов отпечатък или лице. Опитайте отново след %d секунди.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_failed_attempts_countdown">
+        <item quantity="one">Сега не може да се използва отключване с пръстов отпечатък. Опитайте отново след %d секунда.</item>
+        <item quantity="other">Сега не може да се използва отключване с пръстов отпечатък. Опитайте отново след %d секунди.</item>
+    </plurals>
+    <plurals name="keyguard_olock_too_many_failed_attempts_countdown">
+        <item quantity="one">Опитайте отново след %d секунда</item>
+        <item quantity="other">Опитайте отново след %d секунди</item>
+    </plurals>
+    <plurals name="keyguard_password_failed_attempts_countdown">
+        <item quantity="one">Телефонът е заключен. Опитайте отново след %d секунда.</item>
+        <item quantity="other">Телефонът е заключен. Опитайте отново след %d секунди.</item>
+    </plurals>
+    <plurals name="new_notification_count">
+        <item quantity="one">%d известие</item>
+        <item quantity="other">%d известия</item>
+    </plurals>
+    <plurals name="notification_child_count">
+        <item quantity="one">%d известие</item>
+        <item quantity="other">%d известия</item>
+    </plurals>
+    <plurals name="notification_count_content">
+        <item quantity="one">Имате %1$d ново известие от клонираното копие на системата. Превключете на клонираното копие, за да го видите.</item>
+        <item quantity="other">Имате %1$d нови известия от клонираното копие на системата. Превключете на клонираното копие, за да ги видите.</item>
+    </plurals>
+    <plurals name="notification_count_content_from_main">
+        <item quantity="one">Имате %1$d ново известие от основната система. Превключете на основната система, за да го видите.</item>
+        <item quantity="other">Имате %1$d нови известия от основната система. Превключете на основната система, за да ги видите.</item>
+    </plurals>
+    <plurals name="notification_hidden_content">
+        <item quantity="one">%d известие</item>
+        <item quantity="other">%d известия</item>
+    </plurals>
+    <plurals name="oplus_qs_more_button_fgs_adaptation">
+        <item quantity="one">%d активна услуга</item>
+        <item quantity="other">%d активни услуги</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_notify_des">
+        <item quantity="one">Вашето устройство ще влезе в „Суперенергоспестяващ режим“ след %d секунда. Могат да се използват само няколко приложения и не можете ръчно да излезете от режима. Ще излезете от него автоматично, когато устройството се зареди до 2%%.</item>
+        <item quantity="other">Вашето устройство ще влезе в „Суперенергоспестяващ режим“ след %d секунди. Могат да се използват само няколко приложения и не можете ръчно да излезете от режима. Ще излезете от него автоматично, когато устройството се зареди до 2%%.</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_unlock_des">
+        <item quantity="one">Вашето устройство ще влезе в „Суперенергоспестяващ режим“ след %d секунда. Могат да се използват само няколко приложения и не можете ръчно да излезете от режима. Ще излезете от него автоматично, когато устройството се зареди до 2%%.</item>
+        <item quantity="other">Вашето устройство ще влезе в „Суперенергоспестяващ режим“ след %d секунди. Могат да се използват само няколко приложения и не можете ръчно да излезете от режима. Ще излезете от него автоматично, когато устройството се зареди до 2%%.</item>
+    </plurals>
+    <plurals name="qs_detail_hotspot_ap_device">
+        <item quantity="one">%s свързано устройство</item>
+        <item quantity="other">%s свързани устройства</item>
+    </plurals>
+    <plurals name="qs_hotspot_secondary_label_platform_devices">
+        <item quantity="one">%d устройство</item>
+        <item quantity="other">%d устройства</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d ново известие</item>
+        <item quantity="other">%d нови известия</item>
+    </plurals>
+</resources>

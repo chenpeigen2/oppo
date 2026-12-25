@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="kgd_security_keyboard_margin_top">30dp</dimen>
+    <dimen name="kgd_security_numeric_edit_input_widget_margin_top">10dp</dimen>
+    <dimen name="kgd_security_numeric_resetbutton_margin_bottom">10dp</dimen>
+    <dimen name="kgd_security_numeric_resetbutton_margin_top">22dp</dimen>
+    <dimen name="kgd_security_pin_dial_keyboard_margin_top">15.5dp</dimen>
+    <dimen name="kgd_security_pin_keyboard_margin_top">27.5dp</dimen>
+    <dimen name="kgd_security_pin_resetbutton_margin_bottom">0dp</dimen>
+    <dimen name="kgd_security_pin_resetbutton_margin_top">27.5dp</dimen>
+    <dimen name="kgd_security_pin_simple_lock_margin_top">34dp</dimen>
+    <dimen name="navigation_key_width">90dp</dimen>
+    <dimen name="navigation_nearest_touch_frame_width_fold">360dp</dimen>
+    <dimen name="navigation_position_switch_view_width_fold">90dp</dimen>
+    <dimen name="navigation_side_padding_fold">90dp</dimen>
+    <dimen name="sud_content_illustration_max_height">468dp</dimen>
+    <dimen name="sud_content_illustration_max_width">468dp</dimen>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dual_shade_educational_tooltip_notifs">Přejetím z pravého horního rohu otevřete oznámení</string>
+    <string name="dual_shade_educational_tooltip_qs">Přejetím z levého horního rohu otevřete panel Rychlé nastavení</string>
+</resources>

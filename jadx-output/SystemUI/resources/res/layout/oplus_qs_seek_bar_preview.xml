@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <FrameLayout
+        android:layout_gravity="center_horizontal"
+        android:id="@+id/qs_seek_bar_bg"
+        android:layout_width="@dimen/qs_add_tile_item_capsule_size"
+        android:layout_height="138dp">
+        <ImageView
+            android:id="@+id/qs_seek_bar"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/oplus_qs_seek_bar_preview"
+            android:scaleType="centerInside"/>
+        <ImageView
+            android:layout_gravity="bottom|center_horizontal"
+            android:id="@+id/qs_seek_bar_icon"
+            android:layout_width="@dimen/qs_add_tile_item_seek_icon_size"
+            android:layout_height="@dimen/qs_add_tile_item_seek_icon_size"
+            android:layout_marginBottom="13dp"
+            android:scaleType="centerCrop"/>
+    </FrameLayout>
+    <include layout="@layout/oplus_qs_preview_label"/>
+</LinearLayout>

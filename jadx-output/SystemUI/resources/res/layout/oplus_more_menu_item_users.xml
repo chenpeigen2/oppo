@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:id="@+id/ll_oplus_more_menu_user"
+    android:paddingLeft="16dp"
+    android:paddingTop="@dimen/coui_popup_list_window_item_padding_top_and_bottom"
+    android:paddingRight="16dp"
+    android:paddingBottom="@dimen/coui_popup_list_window_item_padding_top_and_bottom"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:minHeight="48dp">
+    <TextView
+        android:textAppearance="?attr/couiTextAppearanceButton"
+        android:textSize="16dp"
+        android:textColor="?attr/couiColorPrimaryNeutral"
+        android:gravity="start|center_vertical"
+        android:layout_gravity="center_vertical"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/oplus_qs_more_button_switch_users"
+        android:layout_weight="1"
+        android:contentDescription="@string/oplus_qs_more_button_switch_users"
+        android:fontFamily="OPlusSans 4.0"
+        android:textDirection="locale"
+        android:textFontWeight="400"/>
+    <ImageView
+        android:layout_gravity="center_vertical"
+        android:id="@+id/iv_head"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_marginLeft="10dp"/>
+</LinearLayout>

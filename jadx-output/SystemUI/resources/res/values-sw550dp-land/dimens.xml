@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="qs_customize_panel_bottom_part_margin_top">0dp</dimen>
+    <dimen name="qs_edit_indicator_margin_bottom">56dp</dimen>
+    <dimen name="qs_privacy_sub_dialog_app_icon_size">50dp</dimen>
+    <dimen name="qs_privacy_sub_dialog_container_margin_bottom">16dp</dimen>
+    <dimen name="qs_privacy_sub_dialog_container_margin_top">12dp</dimen>
+    <dimen name="qs_privacy_sub_dialog_header_max_height">140dp</dimen>
+    <dimen name="qs_privacy_sub_dialog_header_padding_bottom">6dp</dimen>
+    <dimen name="qs_privacy_sub_dialog_header_padding_top">24dp</dimen>
+</resources>

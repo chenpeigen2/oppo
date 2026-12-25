@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <topicSubscriber action="com.oplus.onet.DBS_STATIC_SUBSCRIBER">
+        <topic
+            name="Oplus_HeySynergy_PcConnect_SyncNotification_Subscriber"
+            tag="0"/>
+    </topicSubscriber>
+</resources>

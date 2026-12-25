@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_gravity="center_horizontal"
+        android:id="@+id/fl_container"
+        android:duplicateParentState="true"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <ImageView
+            android:id="@+id/tile_bg"
+            android:duplicateParentState="true"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"/>
+        <ImageView
+            android:id="@+id/iv_tile_bg"
+            android:duplicateParentState="true"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:layout_marginTop="14dp"
+            android:layout_marginStart="14dp"
+            app:layout_constraintStart_toStartOf="@+id/tile_bg"
+            app:layout_constraintTop_toTopOf="@+id/tile_bg"/>
+        <FrameLayout
+            android:id="@+id/fl_icon_host"
+            android:duplicateParentState="true"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            app:layout_constraintBottom_toBottomOf="@+id/iv_tile_bg"
+            app:layout_constraintEnd_toEndOf="@+id/iv_tile_bg"
+            app:layout_constraintStart_toStartOf="@+id/iv_tile_bg"
+            app:layout_constraintTop_toTopOf="@+id/iv_tile_bg"/>
+        <include
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintBottom_toBottomOf="@+id/tile_bg"
+            app:layout_constraintStart_toStartOf="@+id/tile_bg"
+            layout="@layout/scenario_layout_tile_label"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</merge>

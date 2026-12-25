@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.systemui.qs.base.dialog.OplusQSDetailItems xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <androidx.recyclerview.widget.COUIRecyclerView
+        android:scrollbarStyle="outsideOverlay"
+        android:layout_gravity="center_horizontal"
+        android:id="@android:id/list"
+        android:scrollbars="vertical"
+        android:fadingEdgeLength="@dimen/qs_detail_item_height"
+        android:clipToPadding="false"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:requiresFadingEdge="vertical"/>
+    <androidx.core.widget.NestedScrollView
+        android:id="@android:id/empty"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <LinearLayout
+            android:gravity="center"
+            android:layout_gravity="center"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+            <com.coui.appcompat.progressbar.COUICompProgressIndicator
+                android:id="@+id/detail_loading"
+                android:visibility="gone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@null"
+                style="?attr/couiLoadingViewLargeStyle"/>
+            <ImageView
+                android:id="@android:id/icon"
+                android:layout_width="168dp"
+                android:layout_height="120dp"/>
+            <TextView
+                android:textSize="@dimen/qs_detail_empty_text_size"
+                android:textColor="@color/status_bar_qs_detail_empty_title"
+                android:gravity="center"
+                android:layout_gravity="center_horizontal"
+                android:id="@android:id/title"
+                android:layout_width="280dp"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</com.oplus.systemui.qs.base.dialog.OplusQSDetailItems>

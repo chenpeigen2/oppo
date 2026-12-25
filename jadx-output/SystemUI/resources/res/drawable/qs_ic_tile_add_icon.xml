@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="18dp"
+    android:width="18dp"
+    android:viewportWidth="18"
+    android:viewportHeight="18">
+    <path
+        android:fillColor="?attr/couiColorSuccess"
+        android:pathData="M9,9m-9,0a9,9 0,1 1,18 0a9,9 0,1 1,-18 0"/>
+    <path
+        android:fillColor="#fafafa"
+        android:pathData="M8.252,9.7502V13.5039H9.7482V9.7502H13.5V8.2539H9.7482V4.5039H8.252V8.2539H4.5V9.7502H8.252Z"
+        android:fillType="evenOdd"/>
+</vector>

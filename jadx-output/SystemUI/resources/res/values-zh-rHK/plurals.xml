@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="one">%d 天前</item>
+        <item quantity="other">%d 天前</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="one">%d 分鐘前</item>
+        <item quantity="other">%d 分鐘前</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="one">%d 年前</item>
+        <item quantity="other">%d 年前</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">第 %1$d 頁，共 %2$d 頁</item>
+        <item quantity="other">第 %1$d 頁，共 %2$d 頁</item>
+    </plurals>
+    <plurals name="flashback_support_app_unit">
+        <item quantity="one">%d 個</item>
+        <item quantity="other">%d 個</item>
+    </plurals>
+    <plurals name="keyguard_countdown_password_times">
+        <item quantity="one">%d 秒後重試</item>
+        <item quantity="other">%d 秒後重試</item>
+    </plurals>
+    <plurals name="keyguard_face_failed_attempts_countdown">
+        <item quantity="one">臉部解鎖已禁用，%d 秒後重試</item>
+        <item quantity="other">臉部解鎖已禁用，%d 秒後重試</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_failed_attempts_countdown">
+        <item quantity="one">指紋與臉部解鎖已禁用，\n%d 秒後重試</item>
+        <item quantity="other">指紋與臉部解鎖已禁用，\n%d 秒後重試</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_palm_failed_attempts_countdown">
+        <item quantity="one">指紋、臉部與掌紋解鎖已禁用，\n%d 秒後重試</item>
+        <item quantity="other">指紋、臉部與掌紋解鎖已禁用，\n%d 秒後重試</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_failed_attempts_countdown">
+        <item quantity="one">指紋解鎖已禁用，%d 秒後重試</item>
+        <item quantity="other">指紋解鎖已禁用，%d 秒後重試</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_palm_failed_attempts_countdown">
+        <item quantity="one">指紋與掌紋解鎖已禁用，\n%d 秒後重試</item>
+        <item quantity="other">指紋與掌紋解鎖已禁用，\n%d 秒後重試</item>
+    </plurals>
+    <plurals name="keyguard_olock_too_many_failed_attempts_countdown">
+        <item quantity="one">請 %d 秒後重試</item>
+        <item quantity="other">請 %d 秒後重試</item>
+    </plurals>
+    <plurals name="keyguard_password_failed_attempts_countdown">
+        <item quantity="one">手機已被鎖定，%d 秒後重試</item>
+        <item quantity="other">手機已被鎖定，%d 秒後重試</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d 個新通知</item>
+        <item quantity="other">%d 個新通知</item>
+    </plurals>
+    <plurals name="new_notification_count">
+        <item quantity="one">%d 個通知</item>
+        <item quantity="other">%d 個通知</item>
+    </plurals>
+    <plurals name="notification_child_count">
+        <item quantity="one">%d 個通知</item>
+        <item quantity="other">%d 個通知</item>
+    </plurals>
+    <plurals name="notification_count_content">
+        <item quantity="one">你收到 %1$d 個來自「系統分身」的新通知，切換至「系統分身」檢視</item>
+        <item quantity="other">你收到 %1$d 個來自「系統分身」的新通知，切換至「系統分身」檢視</item>
+    </plurals>
+    <plurals name="notification_count_content_from_main">
+        <item quantity="one">你收到 %1$d 個來自「主系統」的新通知，切換至「主系統」檢視</item>
+        <item quantity="other">你收到 %1$d 個來自「主系統」的新通知，切換至「主系統」檢視</item>
+    </plurals>
+    <plurals name="notification_hidden_content">
+        <item quantity="one">收到 %d 個通知</item>
+        <item quantity="other">收到 %d 個通知</item>
+    </plurals>
+    <plurals name="oplus_qs_more_button_fgs_adaptation">
+        <item quantity="one">%d 個正在運作的服務</item>
+        <item quantity="other">%d 個正在運作的服務</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_notify_des">
+        <item quantity="one">%d 秒後將進入超級省電模式，部分功能將受限且無法主動退出，充電至 2%% 以上自動退出</item>
+        <item quantity="other">%d 秒後將進入超級省電模式，部分功能將受限且無法主動退出，充電至 2%% 以上自動退出</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_unlock_des">
+        <item quantity="one">%d 秒後將進入超級省電模式，部分功能將受限且無法主動退出，充電至 2%% 以上自動退出</item>
+        <item quantity="other">%d 秒後將進入超級省電模式，部分功能將受限且無法主動退出，充電至 2%% 以上自動退出</item>
+    </plurals>
+    <plurals name="qs_detail_hotspot_ap_device">
+        <item quantity="one">已連接 %s 部裝置</item>
+        <item quantity="other">已連接 %s 部裝置</item>
+    </plurals>
+    <plurals name="qs_hotspot_secondary_label_platform_devices">
+        <item quantity="one">%d 部裝置</item>
+        <item quantity="other">%d 部裝置</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">有 %d 個新通知</item>
+        <item quantity="other">有 %d 個新通知</item>
+    </plurals>
+</resources>

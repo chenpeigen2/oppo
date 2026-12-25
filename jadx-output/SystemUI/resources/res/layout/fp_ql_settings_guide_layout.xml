@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.cardlist.COUICardListSelectedItemLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:id="@+id/guide_layout"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:contentDescription="@null"
+    android:importantForAccessibility="no"
+    android:layout_marginVertical="@dimen/fp_ql_guide_layout_margin_vertical">
+    <androidx.viewpager2.widget.ViewPager2
+        android:layout_gravity="center"
+        android:id="@+id/guide_viewpager"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:contentDescription="@null"
+        android:overScrollMode="never"
+        android:importantForAccessibility="no"
+        android:paddingHorizontal="@dimen/coui_preference_card_margin_horizontal"/>
+</com.coui.appcompat.cardlist.COUICardListSelectedItemLayout>

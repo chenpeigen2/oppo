@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dual_shade_educational_tooltip_notifs">Desliza desde la parte superior derecha para abrir las notificaciones</string>
+    <string name="dual_shade_educational_tooltip_qs">Desliza el dedo desde la parte superior izquierda para abrir la Configuración rápida</string>
+</resources>

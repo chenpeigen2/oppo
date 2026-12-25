@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:systemui="http://schemas.android.com/apk/res-auto"
+    android:theme="@style/Theme.SystemUI.QuickSettings.Header"
+    android:id="@+id/split_shade_status_bar"
+    android:paddingLeft="@dimen/qs_panel_padding_left"
+    android:paddingRight="@dimen/qs_panel_padding"
+    android:focusable="true"
+    android:visibility="gone"
+    android:clickable="false"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/split_shade_header_height">
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:id="@+id/rightLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginBottom="1dp">
+        <include
+            android:textSize="12dp"
+            android:id="@+id/qs_carrier_text"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_marginStart="44dp"
+            layout="@layout/oplus_qs_carrier"/>
+        <include
+            android:layout_gravity="center_vertical"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            layout="@layout/quick_qs_status_icons"/>
+    </LinearLayout>
+</LinearLayout>

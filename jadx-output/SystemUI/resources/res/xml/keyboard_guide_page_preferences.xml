@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.coui.appcompat.preference.COUIPreferenceCategory
+        app:couiShowDivider="false"
+        app:top_margin_type="small"/>
+    <com.coui.appcompat.preference.COUIMarkPreference
+        android:persistent="true"
+        android:title="@string/shortcut_button_keyboard_android"
+        android:key="keyboard_shortcut_android_preference"
+        android:summary="@string/shortcut_button_tips_android"
+        android:defaultValue="false"
+        app:couiShowDivider="false"
+        app:title_type="medium"/>
+    <com.coui.appcompat.preference.COUIPreferenceCategory
+        app:couiShowDivider="false"
+        app:top_margin_type="small"/>
+    <com.coui.appcompat.preference.COUIMarkPreference
+        android:persistent="true"
+        android:title="@string/shortcut_button_keyboard_windows"
+        android:key="keyboard_shortcut_windows_preference"
+        android:summary="@string/shortcut_button_tips_windows"
+        android:defaultValue="false"
+        app:couiShowDivider="false"
+        app:title_type="medium"/>
+    <com.coui.appcompat.preference.COUIPreferenceCategory
+        app:backgroundColor="@color/keyboard_shortcuts_guide_background"
+        app:couiShowDivider="false"
+        app:top_margin_type="small"/>
+    <com.coui.appcompat.preference.COUIMarkPreference
+        android:persistent="true"
+        android:title="@string/shortcut_button_keyboard_mac"
+        android:key="keyboard_shortcut_mac_preference"
+        android:summary="@string/shortcut_button_tips_mac"
+        android:defaultValue="false"
+        app:couiShowDivider="false"
+        app:title_type="medium"/>
+</androidx.preference.PreferenceScreen>

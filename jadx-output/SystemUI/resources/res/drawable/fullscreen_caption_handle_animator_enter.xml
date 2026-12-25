@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:drawable="@drawable/_fullscreen_caption_handle_animator_enter__0_res_0x7f0803f6">
+    <target
+        android:name="root"
+        android:animation="@drawable/_fullscreen_caption_handle_animator_enter__1_res_0x7f0803f7"/>
+    <target
+        android:name="dotParent"
+        android:animation="@drawable/_fullscreen_caption_handle_animator_enter__2_res_0x7f0803f8"/>
+    <target
+        android:name="leftDot"
+        android:animation="@drawable/_fullscreen_caption_handle_animator_enter__3_res_0x7f0803f9"/>
+    <target
+        android:name="rightDot"
+        android:animation="@drawable/_fullscreen_caption_handle_animator_enter__4_res_0x7f0803fa"/>
+</animated-vector>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dual_shade_educational_tooltip_notifs">알림을 열려면 오른쪽 상단에서 스와이프하세요.</string>
+    <string name="dual_shade_educational_tooltip_qs">빠른 설정을 열려면 왼쪽 상단에서 스와이프하세요.</string>
+</resources>

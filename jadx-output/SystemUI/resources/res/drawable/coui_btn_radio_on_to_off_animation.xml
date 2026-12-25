@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:drawable="@drawable/_coui_btn_radio_on_to_off_animation__0_res_0x7f080363">
+    <target
+        android:name="_R_G_STROKE"
+        android:animation="@drawable/_coui_btn_radio_on_to_off_animation__1_res_0x7f080364"/>
+    <target
+        android:name="_R_G_STROKE_PATH"
+        android:animation="@drawable/_coui_btn_radio_on_to_off_animation__2_res_0x7f080365"/>
+    <target
+        android:name="_R_G_OUT_CIRCLE"
+        android:animation="@drawable/_coui_btn_radio_on_to_off_animation__3_res_0x7f080366"/>
+    <target
+        android:name="_R_G_OUT_CIRCLE_PATH"
+        android:animation="@drawable/_coui_btn_radio_on_to_off_animation__4_res_0x7f080367"/>
+    <target
+        android:name="_R_G_INNER_CIRCLE"
+        android:animation="@drawable/_coui_btn_radio_on_to_off_animation__5_res_0x7f080368"/>
+    <target
+        android:name="_R_G_INNER_CIRCLE_PATH"
+        android:animation="@drawable/_coui_btn_radio_on_to_off_animation__6_res_0x7f080369"/>
+</animated-vector>

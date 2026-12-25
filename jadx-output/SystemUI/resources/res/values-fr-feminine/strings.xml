@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_cast_name">Connectée à %s.</string>
+    <string name="accessibility_quick_settings_user">Connectée en tant que %s</string>
+    <string name="usb_authorization_message_multi_untrusted">Les appareils suivants étaient connectés à votre %1$s. Ces appareils ne seront approuvés qu\'une fois que vous vous serez connectée.</string>
+    <string name="usb_authorization_message_untrusted">L\'appareil suivant était connecté à votre %1$s. Cet appareil ne sera approuvé qu\'une fois que vous vous serez connectée.</string>
+</resources>

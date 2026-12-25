@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.systemui.qs.deprecated.PagedTileLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/qs_pager"
+    android:paddingTop="@dimen/qs_pager_padding_top_offset"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:layout_width="match_parent"
+    android:layout_height="0dp"
+    android:layout_weight="1"/>

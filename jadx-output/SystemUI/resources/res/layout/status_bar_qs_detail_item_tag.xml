@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:textSize="10sp"
+    android:textColor="@color/status_bar_qs_detail_item_tag_text_color"
+    android:gravity="center_horizontal"
+    android:id="@+id/user_system_tag"
+    android:background="@drawable/status_bar_qs_detail_item_tag_background"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="@string/user_system_tag"
+    android:includeFontPadding="false"
+    android:fontFamily="sans-serif-medium"
+    android:paddingHorizontal="3dp"
+    android:paddingVertical="2dp"/>

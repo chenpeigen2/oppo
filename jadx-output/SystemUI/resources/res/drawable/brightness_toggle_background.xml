@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <ripple android:color="@color/status_bar_qs_brightness_toggle_press_background_color">
+            <item>
+                <shape android:shape="oval">
+                    <size
+                        android:height="@dimen/brightness_row_icon_width"
+                        android:width="@dimen/brightness_row_icon_width"/>
+                    <solid android:color="@color/status_bar_qs_brightness_toggle_press_background_color"/>
+                </shape>
+            </item>
+        </ripple>
+    </item>
+    <item>
+        <color android:color="@android:color/transparent"/>
+    </item>
+</selector>

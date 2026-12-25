@@ -1,0 +1,69 @@
+package com.android.systemui.qs.tiles.impl.custom.data.repository;
+
+import android.content.ComponentName;
+import android.content.Context;
+import android.content.pm.PackageManager;
+import android.content.pm.ServiceInfo;
+import android.graphics.drawable.Icon;
+import android.os.UserHandle;
+import com.android.systemui.qs.tiles.impl.custom.data.model.CustomTileDefaults;
+import kotlin.ResultKt;
+import kotlin.Unit;
+import kotlin.coroutines.Continuation;
+import kotlin.coroutines.intrinsics.IntrinsicsKt__IntrinsicsKt;
+import kotlin.coroutines.jvm.internal.SuspendLambda;
+import kotlin.jvm.functions.Function2;
+import kotlinx.coroutines.CoroutineScope;
+import okio.Path$$ExternalSyntheticBUOutline0;
+
+/* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+/* loaded from: classes6.dex */
+final class CustomTileDefaultsRepositoryImpl$loadDefaults$2 extends SuspendLambda implements Function2 {
+    final /* synthetic */ ComponentName $componentName;
+    final /* synthetic */ UserHandle $user;
+    int label;
+    final /* synthetic */ CustomTileDefaultsRepositoryImpl this$0;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public CustomTileDefaultsRepositoryImpl$loadDefaults$2(CustomTileDefaultsRepositoryImpl customTileDefaultsRepositoryImpl, UserHandle userHandle, ComponentName componentName, Continuation continuation) {
+        super(2, continuation);
+        this.this$0 = customTileDefaultsRepositoryImpl;
+        this.$user = userHandle;
+        this.$componentName = componentName;
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Continuation create(Object obj, Continuation continuation) {
+        return new CustomTileDefaultsRepositoryImpl$loadDefaults$2(this.this$0, this.$user, this.$componentName, continuation);
+    }
+
+    @Override // kotlin.jvm.functions.Function2
+    public final Object invoke(Object obj, Object obj2) {
+        return ((CustomTileDefaultsRepositoryImpl$loadDefaults$2) create((CoroutineScope) obj, (Continuation) obj2)).invokeSuspend(Unit.INSTANCE);
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Object invokeSuspend(Object obj) throws PackageManager.NameNotFoundException {
+        IntrinsicsKt__IntrinsicsKt.getCOROUTINE_SUSPENDED();
+        if (this.label != 0) {
+            Path$$ExternalSyntheticBUOutline0.m$1("call to 'resume' before 'invoke' with coroutine");
+            return null;
+        }
+        ResultKt.throwOnFailure(obj);
+        try {
+            Context contextCreateContextAsUser = this.this$0.context.createContextAsUser(this.$user, 0);
+            CustomTileDefaultsRepositoryImpl customTileDefaultsRepositoryImpl = this.this$0;
+            ComponentName componentName = this.$componentName;
+            PackageManager packageManager = contextCreateContextAsUser.getPackageManager();
+            customTileDefaultsRepositoryImpl.getClass();
+            ServiceInfo serviceInfo = packageManager.getServiceInfo(componentName, packageManager.getApplicationInfo(componentName.getPackageName(), 0).isSystemApp() ? 786944 : 786432);
+            int i = serviceInfo.icon;
+            if (i == 0) {
+                i = serviceInfo.applicationInfo.icon;
+            }
+            return i == 0 ? CustomTileDefaults.Error.INSTANCE : new CustomTileDefaults.Result(Icon.createWithResource(this.$componentName.getPackageName(), i), serviceInfo.loadLabel(contextCreateContextAsUser.getPackageManager()));
+        } catch (PackageManager.NameNotFoundException unused) {
+            return CustomTileDefaults.Error.INSTANCE;
+        }
+    }
+}

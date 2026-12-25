@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<config>
+    <version>2021060123</version>
+    <filter-name>app_flash_back_config</filter-name>
+    <app name="default" multi="true">
+        <interface name="addViews"  permitsPerSecond="1" maxBurstSeconds="1"/><!--1 times a second and store 1 seconds permit at most-->
+        <interface name="showViews" permitsPerSecond="0.5" maxBurstSeconds="2"/><!--0.5 times a second and store 1 seconds permit at most-->
+        <interface name="hideViews" permitsPerSecond="0.5" maxBurstSeconds="2"/>
+        <interface name="destroy"   permitsPerSecond="1" maxBurstSeconds="1"/>
+        <interface name="activity"  permitsPerSecond="1" maxBurstSeconds="5"/>
+        <interface name="action"    permitsPerSecond="50" maxBurstSeconds="3"/>
+        <interface name="state"     permitsPerSecond="1" maxBurstSeconds="5"/>
+        <interface name="focus"     permitsPerSecond="0.34" maxBurstSeconds="3"/> <!--1 times in 3 second-->
+    </app>
+    <app name="com.oplus.flashback" multi="true" signature_debug="57152BDFBA78F435FA884585FDF2859684BA0316" signature_release="57152BDFBA78F435FA884585FDF2859684BA0316">
+        <interface name="focus" permitsPerSecond="3.1" maxBurstSeconds="3"/><!--3.1 times a second and store 3 seconds permit at most-->
+        <interface name="addViews" permitsPerSecond="2" maxBurstSeconds="1"/><!--2 times a second and store 1 seconds permit at most-->
+        <interface name="action" permitsPerSecond="99" maxBurstSeconds="2"/>
+    </app>
+
+    <!-- air view support -->
+    <app name="com.baidu.BaiduMap" multi="false" region="CN" signature_debug="d6a5b604340cfbf0a013b13830345b4e4a0996beb7f50cb8569fbb73f67dfdc5" signature_release="23829a30f8aa1c8738f598b04f91c78f8058060d55f68d10f5d25e8f0b0031d6"/>
+    <app name="com.sdu.didi.psnger" multi="false" region="CN" flavor="13" signature_debug="5f67fe7488de4edf3383588eae30b31008d8310e42b443feeb34936a0dc686a3" signature_release="23829a30f8aa1c8738f598b04f91c78f8058060d55f68d10f5d25e8f0b0031d6"/>
+    <app name="com.tencent.tmgp.pubgmhd" region="CN" multi="false" game="true"/>
+    <app name="com.tencent.tmgp.sgame" region="CN" multi="false" game="true"/>
+
+    <app name="com.autonavi.minimap" multi="false" signature_release="ED:D0:4A:69:6A:0D:CD:41:29:82:0A:1C:03:AB:16:94:3E:C6:C5:3F" />
+    <app name="com.sankuai.meituan" multi="true" signature_release="0B:7D:82:CF:CF:38:75:D0:6C:D3:C1:35:C2:A5:AD:1D:55:97:F1:28" signature_debug="16:EC:BD:5B:FA:0C:96:01:D5:D4:69:DC:2A:E4:99:39:C5:40:6C:FC"/>
+    <app name="in.swiggy.android" multi="true" signature_release="1D:55:C1:A8:61:E5:21:1A:F0:8B:1C:1B:6D:C3:C9:89:41:2A:04:A9" signature_debug="04F928852B8FB563804D8E58BDFC04276554B32F"/>
+    <app name="com.application.zomato" multi="true" signature_release="08:B0:E4:FD:1D:A1:A2:FD:30:84:FA:9B:6F:F4:F9:E6:B3:89:B3:71" signature_debug="04F928852B8FB563804D8E58BDFC04276554B32F"/>
+
+    <app name="com.hey.airviewdemo1" multi="false" signature_debug="eb5f0631cb9b3180fe1c3d347cf2b9ee6941825018593fdb957c02015f31ca6a" signature_release="eb5f0631cb9b3180fe1c3d347cf2b9ee6941825018593fdb957c02015f31ca6a"/>
+    <app name="com.hey.airviewdemo2" multi="false" signature_debug="eb5f0631cb9b3180fe1c3d347cf2b9ee6941825018593fdb957c02015f31ca6a" signature_release="eb5f0631cb9b3180fe1c3d347cf2b9ee6941825018593fdb957c02015f31ca6a"/>
+    <app name="com.hey.airviewdemo3" multi="false" signature_debug="eb5f0631cb9b3180fe1c3d347cf2b9ee6941825018593fdb957c02015f31ca6a" signature_release="eb5f0631cb9b3180fe1c3d347cf2b9ee6941825018593fdb957c02015f31ca6a"/>
+    <app name="com.hey.airviewdemo4" multi="false" signature_debug="eb5f0631cb9b3180fe1c3d347cf2b9ee6941825018593fdb957c02015f31ca6a" signature_release="eb5f0631cb9b3180fe1c3d347cf2b9ee6941825018593fdb957c02015f31ca6a"/>
+    <app name="com.hey.airviewdemo5" multi="false" signature_debug="eb5f0631cb9b3180fe1c3d347cf2b9ee6941825018593fdb957c02015f31ca6a" signature_release="eb5f0631cb9b3180fe1c3d347cf2b9ee6941825018593fdb957c02015f31ca6a"/>
+
+    <app name="com.mobile.legends" multi="false" region="EXP" game="true">
+        <supportRegion>IN</supportRegion>
+        <supportRegion>ID</supportRegion>
+        <supportRegion>TH</supportRegion>
+        <supportRegion>VN</supportRegion>
+    </app>
+    <app name="com.garena.game.kgid" multi="false" region="EXP" game="true">
+        <supportRegion>ID</supportRegion>
+    </app>
+    <app name="com.garena.game.kgvn" multi="false" region="EXP" game="true">
+        <supportRegion>VN</supportRegion>
+    </app>
+    <app name="com.garena.game.kgth" multi="false" region="EXP" game="true">
+        <supportRegion>TH</supportRegion>
+    </app>
+    <app name="com.tencent.ig" multi="false" region="EXP" game="true">
+        <blackRegion>IN</blackRegion>
+    </app>
+    <app name="com.tencent.igce" game="true" multi="false" region="EXP">
+        <blackRegion>IN</blackRegion>
+    </app>
+    <app name="com.vng.pubgmobile" multi="false" region="EXP" game="true">
+        <supportRegion>VN</supportRegion>
+    </app>
+    <app name="com.tencent.iglite" multi="false" region="EXP" game="true">
+        <supportRegion>IN</supportRegion>
+        <supportRegion>ID</supportRegion>
+        <supportRegion>TH</supportRegion>
+        <supportRegion>VN</supportRegion>
+    </app>
+
+    <app name="com.pubg.imobile" multi="false" region="EXP" game="true">
+        <supportRegion>IN</supportRegion>
+    </app>
+
+    <app name="com.tencent.tmgp.cod" multi="false" region="CN" game="true"/>
+    <app name="com.tencent.tmgp.dnftest" multi="false" region="CN" game="true"/>
+    <app name="com.tencent.KiHan" multi="false" region="CN" game="true"/>
+
+    <app name="com.coloros.floatassistant" multi="true" signature_debug="16ECBD5BFA0C9601D5D469DC2AE49939C5406CFC" signature_release="16ECBD5BFA0C9601D5D469DC2AE49939C5406CFC">
+        <interface name="addViews"  permitsPerSecond="5" maxBurstSeconds="3"/>
+        <interface name="showViews" permitsPerSecond="5" maxBurstSeconds="2"/>
+        <interface name="hideViews" permitsPerSecond="5" maxBurstSeconds="2"/>
+        <interface name="destroy"   permitsPerSecond="5" maxBurstSeconds="5"/>
+        <interface name="activity"  permitsPerSecond="5" maxBurstSeconds="5"/>
+        <interface name="action"    permitsPerSecond="50" maxBurstSeconds="5"/>
+        <interface name="state"     permitsPerSecond="10" maxBurstSeconds="5"/>
+        <interface name="focus"     permitsPerSecond="10" maxBurstSeconds="3"/>
+    </app>
+    <!-- air view support end -->
+
+    <!-- flash back support -->
+    <app name="com.coloros.alarmclock" multi="true" signature_release="16ECBD5BFA0C9601D5D469DC2AE49939C5406CFC">
+        <interface name="addViews"  permitsPerSecond="1" maxBurstSeconds="3"/>
+        <interface name="action"    permitsPerSecond="10000" maxBurstSeconds="3"/> <!-- 1ms special. -->
+    </app>
+    <!-- flash back support end -->
+
+    <!--for test-->
+    <app name="com.oppo.itest" multi="true"/>
+    <app name="com.oplus.autotest.androidsmoketesting" multi="true"/>
+    <app name="com.android.flashbackdemo" multi="true" signature_debug="04:F9:28:85:2B:8FB563804D8E58BDFC042765:54:B3:2F" signature_release="04F928852B8FB563804D8E58BDFC04276554B32F"/>
+    <app name="com.android.flashbackdemo1" multi="true" signature_debug="04F928852B8FB563804D8E58BDFC04276554B32F" signature_release="04F928852B8FB563804D8E58BDFC04276554B32F"/>
+    <app name="com.android.flashbackdemo2" multi="true" signature_debug="04F928852B8FB563804D8E58BDFC04276554B32F" signature_release="04F928852B8FB563804D8E58BDFC04276554B32F"/>
+    <app name="com.android.flashbackdemo3" multi="true" signature_debug="04F928852B8FB563804D8E58BDFC04276554B32F" signature_release="04F928852B8FB563804D8E58BDFC04276554B32F"/>
+    <app name="com.android.flashbackdemo4" multi="true" signature_debug="04F928852B8FB563804D8E58BDFC04276554B32F" signature_release="04F928852B8FB563804D8E58BDFC04276554B32F"/>
+    <app name="com.android.flashbackdemo5" multi="true" signature_debug="04F928852B8FB563804D8E58BDFC04276554B32F" signature_release="04F928852B8FB563804D8E58BDFC04276554B32F"/>
+    <app name="com.android.multiviews" multi="true">
+        <blackVersion>v0.1</blackVersion>
+        <blackVersion>v0.2</blackVersion>
+        <interface name="focus" permitsPerSecond="3.1" maxBurstSeconds="3"/><!--3.1 times a second and store 3 seconds permit at most-->
+        <interface name="addViews" permitsPerSecond="2" maxBurstSeconds="1"/><!--2 times a second and store 1 seconds permit at most-->
+        <interface name="action" permitsPerSecond="99" maxBurstSeconds="2"/>
+    </app>
+    <!--for test end-->
+</config>

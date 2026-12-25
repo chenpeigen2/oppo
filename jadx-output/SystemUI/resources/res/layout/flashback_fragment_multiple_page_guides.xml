@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root_layout"
+    android:background="@color/flash_settings_background_color"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.coui.appcompat.button.COUIButton
+        android:id="@+id/button01"
+        android:background="@drawable/large_main_button_bg"
+        android:layout_width="@dimen/large_button_width"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        android:text="@string/sure"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:contentDescription="@string/sure"
+        style="?attr/couiButtonColorfulDefaultStyle"/>
+    <com.coui.appcompat.indicator.COUIPageIndicator
+        android:layout_gravity="bottom|center_horizontal"
+        android:id="@+id/cpi"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/common_margin"
+        android:layout_above="@+id/button01"
+        android:layout_centerHorizontal="true"
+        app:dotSize="6dp"
+        app:dotSpacing="3dp"
+        app:dotStrokeWidth="0.7dp"/>
+    <View
+        android:id="@+id/divider_line"
+        android:background="?attr/couiColorDivider"
+        android:visibility="invisible"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/multiple_page_guides_divider_height"
+        android:layout_marginBottom="@dimen/multiple_page_guides_view_pager_margin_bottom"
+        android:layout_above="@+id/cpi"
+        android:forceDarkAllowed="false"/>
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/view_pager"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@+id/divider_line"
+        android:layout_centerHorizontal="true"
+        android:layout_marginHorizontal="@dimen/multiple_page_guides_margin_horizontal"/>
+</RelativeLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.systemui.preventmode.OplusSubDisplayPreventModeView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/prevent_mode_view"
+    android:visibility="visible"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <include layout="@layout/oplus_prevent_mode_window_view_content"/>
+</com.oplus.systemui.preventmode.OplusSubDisplayPreventModeView>

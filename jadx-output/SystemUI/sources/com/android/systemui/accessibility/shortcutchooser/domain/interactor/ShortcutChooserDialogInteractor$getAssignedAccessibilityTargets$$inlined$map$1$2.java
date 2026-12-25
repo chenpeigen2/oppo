@@ -1,0 +1,161 @@
+package com.android.systemui.accessibility.shortcutchooser.domain.interactor;
+
+import kotlin.coroutines.Continuation;
+import kotlin.coroutines.jvm.internal.ContinuationImpl;
+import kotlinx.coroutines.flow.FlowCollector;
+
+/* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+/* loaded from: classes6.dex */
+public final class ShortcutChooserDialogInteractor$getAssignedAccessibilityTargets$$inlined$map$1$2 implements FlowCollector {
+    public /* synthetic */ FlowCollector $this_unsafeFlow;
+    public /* synthetic */ ShortcutChooserDialogInteractor this$0;
+
+    /* renamed from: com.android.systemui.accessibility.shortcutchooser.domain.interactor.ShortcutChooserDialogInteractor$getAssignedAccessibilityTargets$$inlined$map$1$2$1, reason: invalid class name */
+    public final class AnonymousClass1 extends ContinuationImpl {
+        int I$0;
+        int I$1;
+        Object L$0;
+        Object L$1;
+        Object L$2;
+        Object L$3;
+        Object L$4;
+        Object L$5;
+        Object L$6;
+        int label;
+        /* synthetic */ Object result;
+
+        public AnonymousClass1(Continuation continuation) {
+            super(continuation);
+        }
+
+        @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+        public final Object invokeSuspend(Object obj) {
+            this.result = obj;
+            this.label |= Integer.MIN_VALUE;
+            return ShortcutChooserDialogInteractor$getAssignedAccessibilityTargets$$inlined$map$1$2.this.emit(null, this);
+        }
+    }
+
+    /* JADX WARN: Code restructure failed: missing block: B:21:0x00c7, code lost:
+    
+        if (r9.emit(r10, r0) == r1) goto L22;
+     */
+    /* JADX WARN: Removed duplicated region for block: B:7:0x0013  */
+    @Override // kotlinx.coroutines.flow.FlowCollector
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public final java.lang.Object emit(java.lang.Object r9, kotlin.coroutines.Continuation r10) {
+        /*
+            r8 = this;
+            boolean r0 = r10 instanceof com.android.systemui.accessibility.shortcutchooser.domain.interactor.ShortcutChooserDialogInteractor$getAssignedAccessibilityTargets$$inlined$map$1$2.AnonymousClass1
+            if (r0 == 0) goto L13
+            r0 = r10
+            com.android.systemui.accessibility.shortcutchooser.domain.interactor.ShortcutChooserDialogInteractor$getAssignedAccessibilityTargets$$inlined$map$1$2$1 r0 = (com.android.systemui.accessibility.shortcutchooser.domain.interactor.ShortcutChooserDialogInteractor$getAssignedAccessibilityTargets$$inlined$map$1$2.AnonymousClass1) r0
+            int r1 = r0.label
+            r2 = -2147483648(0xffffffff80000000, float:-0.0)
+            r3 = r1 & r2
+            if (r3 == 0) goto L13
+            int r1 = r1 - r2
+            r0.label = r1
+            goto L18
+        L13:
+            com.android.systemui.accessibility.shortcutchooser.domain.interactor.ShortcutChooserDialogInteractor$getAssignedAccessibilityTargets$$inlined$map$1$2$1 r0 = new com.android.systemui.accessibility.shortcutchooser.domain.interactor.ShortcutChooserDialogInteractor$getAssignedAccessibilityTargets$$inlined$map$1$2$1
+            r0.<init>(r10)
+        L18:
+            java.lang.Object r10 = r0.result
+            java.lang.Object r1 = kotlin.coroutines.intrinsics.IntrinsicsKt__IntrinsicsKt.getCOROUTINE_SUSPENDED()
+            int r2 = r0.label
+            r3 = 2
+            r4 = 1
+            r5 = 0
+            if (r2 == 0) goto L5a
+            if (r2 == r4) goto L3c
+            if (r2 != r3) goto L36
+            java.lang.Object r8 = r0.L$3
+            kotlinx.coroutines.flow.FlowCollector r8 = (kotlinx.coroutines.flow.FlowCollector) r8
+            java.lang.Object r8 = r0.L$1
+            com.android.systemui.accessibility.shortcutchooser.domain.interactor.ShortcutChooserDialogInteractor$getAssignedAccessibilityTargets$$inlined$map$1$2$1 r8 = (com.android.systemui.accessibility.shortcutchooser.domain.interactor.ShortcutChooserDialogInteractor$getAssignedAccessibilityTargets$$inlined$map$1$2.AnonymousClass1) r8
+            kotlin.ResultKt.throwOnFailure(r10)
+            goto Lca
+        L36:
+            java.lang.String r8 = "call to 'resume' before 'invoke' with coroutine"
+            okio.Path$$ExternalSyntheticBUOutline0.m$1(r8)
+            return r5
+        L3c:
+            int r8 = r0.I$0
+            java.lang.Object r9 = r0.L$6
+            java.util.List r9 = (java.util.List) r9
+            java.lang.Object r9 = r0.L$5
+            kotlin.coroutines.Continuation r9 = (kotlin.coroutines.Continuation) r9
+            java.lang.Object r9 = r0.L$4
+            kotlinx.coroutines.flow.FlowCollector r9 = (kotlinx.coroutines.flow.FlowCollector) r9
+            java.lang.Object r2 = r0.L$3
+            kotlinx.coroutines.flow.FlowCollector r2 = (kotlinx.coroutines.flow.FlowCollector) r2
+            java.lang.Object r4 = r0.L$2
+            java.lang.Object r6 = r0.L$1
+            com.android.systemui.accessibility.shortcutchooser.domain.interactor.ShortcutChooserDialogInteractor$getAssignedAccessibilityTargets$$inlined$map$1$2$1 r6 = (com.android.systemui.accessibility.shortcutchooser.domain.interactor.ShortcutChooserDialogInteractor$getAssignedAccessibilityTargets$$inlined$map$1$2.AnonymousClass1) r6
+            java.lang.Object r7 = r0.L$0
+            kotlin.ResultKt.throwOnFailure(r10)
+            goto La1
+        L5a:
+            kotlin.ResultKt.throwOnFailure(r10)
+            kotlinx.coroutines.flow.FlowCollector r10 = r8.$this_unsafeFlow
+            r2 = r9
+            java.util.List r2 = (java.util.List) r2
+            com.android.systemui.accessibility.shortcutchooser.domain.interactor.ShortcutChooserDialogInteractor r8 = r8.this$0
+            java.lang.Object r6 = kotlin.coroutines.jvm.internal.SpillingKt.nullOutSpilledVariable(r9)
+            r0.L$0 = r6
+            java.lang.Object r6 = kotlin.coroutines.jvm.internal.SpillingKt.nullOutSpilledVariable(r0)
+            r0.L$1 = r6
+            java.lang.Object r6 = kotlin.coroutines.jvm.internal.SpillingKt.nullOutSpilledVariable(r9)
+            r0.L$2 = r6
+            java.lang.Object r6 = kotlin.coroutines.jvm.internal.SpillingKt.nullOutSpilledVariable(r10)
+            r0.L$3 = r6
+            r0.L$4 = r10
+            java.lang.Object r6 = kotlin.coroutines.jvm.internal.SpillingKt.nullOutSpilledVariable(r0)
+            r0.L$5 = r6
+            java.lang.Object r6 = kotlin.coroutines.jvm.internal.SpillingKt.nullOutSpilledVariable(r2)
+            r0.L$6 = r6
+            r6 = 0
+            r0.I$0 = r6
+            r0.I$1 = r6
+            r0.label = r4
+            com.android.systemui.accessibility.shortcutchooser.domain.interactor.ShortcutChooserDialogInteractor$Companion r4 = com.android.systemui.accessibility.shortcutchooser.domain.interactor.ShortcutChooserDialogInteractor.Companion
+            java.lang.Object r8 = r8.filterExcludedTargets(r2, r0)
+            if (r8 != r1) goto L9a
+            goto Lc9
+        L9a:
+            r4 = r9
+            r7 = r4
+            r9 = r10
+            r2 = r9
+            r10 = r8
+            r8 = r6
+            r6 = r0
+        La1:
+            java.lang.Object r7 = kotlin.coroutines.jvm.internal.SpillingKt.nullOutSpilledVariable(r7)
+            r0.L$0 = r7
+            java.lang.Object r6 = kotlin.coroutines.jvm.internal.SpillingKt.nullOutSpilledVariable(r6)
+            r0.L$1 = r6
+            java.lang.Object r4 = kotlin.coroutines.jvm.internal.SpillingKt.nullOutSpilledVariable(r4)
+            r0.L$2 = r4
+            java.lang.Object r2 = kotlin.coroutines.jvm.internal.SpillingKt.nullOutSpilledVariable(r2)
+            r0.L$3 = r2
+            r0.L$4 = r5
+            r0.L$5 = r5
+            r0.L$6 = r5
+            r0.I$0 = r8
+            r0.label = r3
+            java.lang.Object r8 = r9.emit(r10, r0)
+            if (r8 != r1) goto Lca
+        Lc9:
+            return r1
+        Lca:
+            kotlin.Unit r8 = kotlin.Unit.INSTANCE
+            return r8
+        */
+        throw new UnsupportedOperationException("Method not decompiled: com.android.systemui.accessibility.shortcutchooser.domain.interactor.ShortcutChooserDialogInteractor$getAssignedAccessibilityTargets$$inlined$map$1$2.emit(java.lang.Object, kotlin.coroutines.Continuation):java.lang.Object");
+    }
+}

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:ordering="together">
+    <objectAnimator
+        android:duration="190"
+        android:startOffset="0"
+        android:valueFrom="2.5"
+        android:valueTo="2.5"
+        android:propertyName="strokeWidth"/>
+    <objectAnimator
+        android:duration="10"
+        android:startOffset="190"
+        android:valueFrom="2.5"
+        android:valueTo="0"
+        android:propertyName="strokeWidth"/>
+    <objectAnimator
+        android:interpolator="@anim/ease"
+        android:duration="200"
+        android:startOffset="0"
+        android:valueFrom="@string/path_bluetooth_slash_on"
+        android:valueTo="@string/path_bluetooth_slash_off"
+        android:valueType="pathType"
+        android:propertyName="pathData"/>
+</set>

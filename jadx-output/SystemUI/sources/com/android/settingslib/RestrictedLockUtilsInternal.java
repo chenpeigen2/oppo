@@ -1,0 +1,85 @@
+package com.android.settingslib;
+
+import android.app.admin.DevicePolicyManager;
+import android.app.admin.EnforcingAdmin;
+import android.content.ComponentName;
+import android.content.Context;
+import android.content.pm.PackageManager;
+import android.os.UserHandle;
+import android.os.UserManager;
+import android.util.Log;
+import com.android.keyguard.logging.KeyguardLogger$$ExternalSyntheticOutline0;
+import com.android.settingslib.RestrictedLockUtils;
+import java.util.List;
+import java.util.Objects;
+
+/* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+/* loaded from: classes3.dex */
+public abstract class RestrictedLockUtilsInternal extends RestrictedLockUtils {
+    public static final boolean DEBUG = Log.isLoggable("RestrictedLockUtils", 3);
+    static Proxy sProxy = new Proxy();
+
+    /* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+    class Proxy {
+    }
+
+    public static RestrictedLockUtils.EnforcedAdmin checkIfRestrictionEnforced(Context context, String str, int i) {
+        DevicePolicyManager devicePolicyManager;
+        ComponentName deviceOwnerComponentOnAnyUser;
+        DevicePolicyManager devicePolicyManager2 = (DevicePolicyManager) context.getSystemService("device_policy");
+        RestrictedLockUtils.EnforcedAdmin enforcedAdmin = null;
+        if (devicePolicyManager2 != null) {
+            UserManager userManager = UserManager.get(context);
+            UserHandle userHandleOf = UserHandle.of(i);
+            List userRestrictionSources = userManager.getUserRestrictionSources(str, userHandleOf);
+            if (!userRestrictionSources.isEmpty()) {
+                int size = userRestrictionSources.size();
+                if (size > 1) {
+                    RestrictedLockUtils.EnforcedAdmin enforcedAdmin2 = new RestrictedLockUtils.EnforcedAdmin();
+                    enforcedAdmin2.enforcedRestriction = str;
+                    enforcedAdmin2.user = userHandleOf;
+                    if (DEBUG) {
+                        StringBuilder sbM = KeyguardLogger$$ExternalSyntheticOutline0.m(size, "Multiple (", ") enforcing users for restriction '", str, "' on user ");
+                        sbM.append(userHandleOf);
+                        sbM.append("; returning default admin (");
+                        sbM.append(enforcedAdmin2);
+                        sbM.append(")");
+                        Log.d("RestrictedLockUtils", sbM.toString());
+                    }
+                    return enforcedAdmin2;
+                }
+                UserManager.EnforcingUser enforcingUser = (UserManager.EnforcingUser) userRestrictionSources.get(0);
+                if (enforcingUser.getUserRestrictionSource() != 1) {
+                    EnforcingAdmin enforcingAdmin = devicePolicyManager2.getEnforcingAdmin(i, str);
+                    if (enforcingAdmin != null) {
+                        return new RestrictedLockUtils.EnforcedAdmin(str, enforcingAdmin.getComponentName(), enforcingAdmin.getUserHandle());
+                    }
+                    UserHandle userHandle = enforcingUser.getUserHandle();
+                    if (userHandle != null && (devicePolicyManager = (DevicePolicyManager) context.getSystemService("device_policy")) != null) {
+                        try {
+                            ComponentName profileOwner = ((DevicePolicyManager) context.createPackageContextAsUser(context.getPackageName(), 0, userHandle).getSystemService(DevicePolicyManager.class)).getProfileOwner();
+                            if (profileOwner != null) {
+                                enforcedAdmin = new RestrictedLockUtils.EnforcedAdmin(str, profileOwner, userHandle);
+                            } else if (Objects.equals(devicePolicyManager.getDeviceOwnerUser(), userHandle) && (deviceOwnerComponentOnAnyUser = devicePolicyManager.getDeviceOwnerComponentOnAnyUser()) != null) {
+                                enforcedAdmin = new RestrictedLockUtils.EnforcedAdmin(str, deviceOwnerComponentOnAnyUser, userHandle);
+                            }
+                        } catch (PackageManager.NameNotFoundException e) {
+                            throw new IllegalStateException(e);
+                        }
+                    }
+                    if (enforcedAdmin != null) {
+                        return enforcedAdmin;
+                    }
+                    RestrictedLockUtils.EnforcedAdmin enforcedAdmin3 = new RestrictedLockUtils.EnforcedAdmin();
+                    enforcedAdmin3.enforcedRestriction = str;
+                    return enforcedAdmin3;
+                }
+            }
+        }
+        return null;
+    }
+
+    public static boolean hasBaseUserRestriction(Context context, String str, int i) {
+        return ((UserManager) context.getSystemService("user")).hasBaseUserRestriction(str, UserHandle.of(i));
+    }
+}

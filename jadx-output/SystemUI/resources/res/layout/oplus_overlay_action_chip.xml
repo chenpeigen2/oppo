@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.systemui.clipboardoverlay.OplusOverlayActionChip xmlns:android="http://schemas.android.com/apk/res/android"
+    android:theme="@android:style/Theme.DeviceDefault.DayNight"
+    android:gravity="center"
+    android:layout_gravity="left"
+    android:id="@+id/overlay_action_chip"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/overlay_action_chip_margin_top"
+    android:alpha="0">
+    <LinearLayout
+        android:gravity="center"
+        android:background="@drawable/action_chip_background"
+        android:layout_width="@dimen/overlay_action_chip_width"
+        android:layout_height="wrap_content"
+        android:minHeight="@dimen/overlay_action_chip_height">
+        <TextView
+            android:textAppearance="@style/couiTextAppearanceDescription"
+            android:textSize="@dimen/overlay_action_chip_text_size"
+            android:textColor="@color/overlay_action_chip_text_color"
+            android:ellipsize="end"
+            android:id="@+id/overlay_action_chip_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:maxLines="2"
+            android:fontFamily="OPlusSans 3.0"
+            android:textAlignment="center"
+            android:textFontWeight="500"/>
+    </LinearLayout>
+</com.oplus.systemui.clipboardoverlay.OplusOverlayActionChip>

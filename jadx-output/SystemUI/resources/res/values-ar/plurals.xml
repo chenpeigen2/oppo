@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="zero">قبل %d يوم</item>
+        <item quantity="one">قبل يوم واحد (%d)</item>
+        <item quantity="two">قبل يومين (%d)</item>
+        <item quantity="few">قبل %d أيام</item>
+        <item quantity="many">قبل %d يومًا</item>
+        <item quantity="other">قبل %d يوم</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="zero">قبل %d دقيقة</item>
+        <item quantity="one">قبل دقيقة واحدة (%d)</item>
+        <item quantity="two">قبل دقيقتين (%d)</item>
+        <item quantity="few">قبل %d دقائق</item>
+        <item quantity="many">قبل %d دقيقة</item>
+        <item quantity="other">قبل %d دقيقة</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="zero">قبل %d سنة</item>
+        <item quantity="one">قبل %d سنة</item>
+        <item quantity="two">قبل سنتين (%d)</item>
+        <item quantity="few">قبل %d سنوات</item>
+        <item quantity="many">قبل %d سنة</item>
+        <item quantity="other">قبل %d سنة</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="zero">صفحة %1$d من %2$d</item>
+        <item quantity="one">صفحة %1$d من %2$d</item>
+        <item quantity="two">صفحة %1$d من %2$d</item>
+        <item quantity="few">صفحة %1$d من %2$d</item>
+        <item quantity="many">صفحة %1$d من %2$d</item>
+        <item quantity="other">صفحة %1$d من %2$d</item>
+    </plurals>
+    <plurals name="flashback_support_app_unit">
+        <item quantity="zero">%d تطبيق</item>
+        <item quantity="one">تطبيق واحد</item>
+        <item quantity="two">تطبيقان</item>
+        <item quantity="few">%d تطبيقات</item>
+        <item quantity="many">%d تطبيقًا</item>
+        <item quantity="other">%d تطبيق</item>
+    </plurals>
+    <plurals name="keyguard_countdown_password_times">
+        <item quantity="zero">حاول مرة أخرى خلال %d ثانية</item>
+        <item quantity="one">حاول مرة أخرى خلال ثانية واحدة</item>
+        <item quantity="two">حاول مرة أخرى خلال ثانيتين</item>
+        <item quantity="few">حاول مرة أخرى خلال %d ثوانٍ</item>
+        <item quantity="many">حاول مرة أخرى خلال %d ثانية</item>
+        <item quantity="other">حاول مرة أخرى خلال %d ثانية</item>
+    </plurals>
+    <plurals name="keyguard_face_failed_attempts_countdown">
+        <item quantity="zero">لا يمكن استخدام فتح القفل باستخدام الوجه الآن. حاول مرة أخرى خلال %d ثانية.</item>
+        <item quantity="one">لا يمكن استخدام فتح القفل باستخدام الوجه الآن. حاول مرة أخرى خلال ثانية واحدة.</item>
+        <item quantity="two">لا يمكن استخدام فتح القفل باستخدام الوجه الآن. حاول مرة أخرى خلال ثانيتين.</item>
+        <item quantity="few">لا يمكن استخدام فتح القفل باستخدام الوجه الآن. حاول مرة أخرى خلال %d ثوانٍ.</item>
+        <item quantity="many">لا يمكن استخدام فتح القفل باستخدام الوجه الآن. حاول مرة أخرى خلال %d ثانية.</item>
+        <item quantity="other">لا يمكن استخدام فتح القفل باستخدام الوجه الآن. حاول مرة أخرى خلال %d ثانية.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_failed_attempts_countdown">
+        <item quantity="zero">لا يمكن استخدام فتح القفل باستخدام الوجه أو بصمة الإصبع الآن. حاول مرة أخرى خلال %d ثانية.</item>
+        <item quantity="one">لا يمكن استخدام فتح القفل باستخدام الوجه أو بصمة الإصبع الآن. حاول مرة أخرى خلال ثانية واحدة.</item>
+        <item quantity="two">لا يمكن استخدام فتح القفل باستخدام الوجه أو بصمة الإصبع الآن. حاول مرة أخرى خلال ثانيتين.</item>
+        <item quantity="few">لا يمكن استخدام فتح القفل باستخدام الوجه أو بصمة الإصبع الآن. حاول مرة أخرى خلال %d ثوانٍ.</item>
+        <item quantity="many">لا يمكن استخدام فتح القفل باستخدام الوجه أو بصمة الإصبع الآن. حاول مرة أخرى خلال %d ثانية.</item>
+        <item quantity="other">لا يمكن استخدام فتح القفل باستخدام الوجه أو بصمة الإصبع الآن. حاول مرة أخرى خلال %d ثانية.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_palm_failed_attempts_countdown">
+        <item quantity="zero">تم تعطيل إلغاء القفل ببصمة الإصبع والوجه وبصمة راحة اليد. حاول مرة أخرى خلال %d ثانية.</item>
+        <item quantity="one">تم تعطيل إلغاء القفل ببصمة الإصبع والوجه وبصمة راحة اليد. حاول مرة أخرى خلال ثانية واحدة.</item>
+        <item quantity="two">تم تعطيل إلغاء القفل ببصمة الإصبع والوجه وبصمة راحة اليد. حاول مرة أخرى خلال ثانيتين.</item>
+        <item quantity="few">تم تعطيل إلغاء القفل ببصمة الإصبع والوجه وبصمة راحة اليد. حاول مرة أخرى خلال %d ثوانٍ.</item>
+        <item quantity="many">تم تعطيل إلغاء القفل ببصمة الإصبع والوجه وبصمة راحة اليد. حاول مرة أخرى خلال %d ثانية.</item>
+        <item quantity="other">تم تعطيل إلغاء القفل ببصمة الإصبع والوجه وبصمة راحة اليد. حاول مرة أخرى خلال %d ثانية.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_failed_attempts_countdown">
+        <item quantity="zero">لا يمكن استخدام إلغاء القفل باستخدام البصمة الآن. حاول مرة أخرى خلال %d ثانية.</item>
+        <item quantity="one">لا يمكن استخدام إلغاء القفل باستخدام البصمة الآن. حاول مرة أخرى خلال ثانية واحدة.</item>
+        <item quantity="two">لا يمكن استخدام إلغاء القفل باستخدام البصمة الآن. حاول مرة أخرى خلال ثانيتين.</item>
+        <item quantity="few">لا يمكن استخدام إلغاء القفل باستخدام البصمة الآن. حاول مرة أخرى خلال %d ثوانٍ.</item>
+        <item quantity="many">لا يمكن استخدام إلغاء القفل باستخدام البصمة الآن. حاول مرة أخرى خلال %d ثانية.</item>
+        <item quantity="other">لا يمكن استخدام إلغاء القفل باستخدام البصمة الآن. حاول مرة أخرى خلال %d ثانية.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_palm_failed_attempts_countdown">
+        <item quantity="zero">تم تعطيل إلغاء القفل ببصمة الإصبع وبصمة راحة اليد. حاول مرة أخرى خلال %d ثانية.</item>
+        <item quantity="one">تم تعطيل إلغاء القفل ببصمة الإصبع وبصمة راحة اليد. حاول مرة أخرى خلال ثانية واحدة.</item>
+        <item quantity="two">تم تعطيل إلغاء القفل ببصمة الإصبع وبصمة راحة اليد. حاول مرة أخرى خلال ثانيتين.</item>
+        <item quantity="few">تم تعطيل إلغاء القفل ببصمة الإصبع وبصمة راحة اليد. حاول مرة أخرى خلال %d ثوانٍ.</item>
+        <item quantity="many">تم تعطيل إلغاء القفل ببصمة الإصبع وبصمة راحة اليد. حاول مرة أخرى خلال %d ثانية.</item>
+        <item quantity="other">تم تعطيل إلغاء القفل ببصمة الإصبع وبصمة راحة اليد. حاول مرة أخرى خلال %d ثانية.</item>
+    </plurals>
+    <plurals name="keyguard_olock_too_many_failed_attempts_countdown">
+        <item quantity="zero">حاول مرة أخرى بعد %d ثانية</item>
+        <item quantity="one">حاول مرة أخرى بعد (%d) من الثواني</item>
+        <item quantity="two">حاول مرة أخرى بعد ثانيتَين (%d)</item>
+        <item quantity="few">حاول مرة أخرى بعد %d ثوانٍ</item>
+        <item quantity="many">حاول مرة أخرى بعد %d ثانيةً</item>
+        <item quantity="other">حاول مرة أخرى بعد %d ثانية</item>
+    </plurals>
+    <plurals name="keyguard_password_failed_attempts_countdown">
+        <item quantity="zero">الهاتف مقفل. حاول مرة أخرى خلال %d ثانية.</item>
+        <item quantity="one">الهاتف مقفل. حاول مرة أخرى خلال ثانية واحدة.</item>
+        <item quantity="two">الهاتف مقفل. حاول مرة أخرى خلال ثانيتين.</item>
+        <item quantity="few">الهاتف مقفل. حاول مرة أخرى خلال %d ثوانٍ.</item>
+        <item quantity="many">الهاتف مقفل. حاول مرة أخرى خلال %d ثانية.</item>
+        <item quantity="other">الهاتف مقفل. حاول مرة أخرى خلال %d ثانية.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="zero">%d إشعار جديد</item>
+        <item quantity="one">إشعار جديد واحد (%d)</item>
+        <item quantity="two">إشعاران جديدان (%d)</item>
+        <item quantity="few">%d إشعارات جديدة</item>
+        <item quantity="many">%d إشعارًا جديدًا</item>
+        <item quantity="other">%d إشعار جديد</item>
+    </plurals>
+    <plurals name="new_notification_count">
+        <item quantity="zero">%d إشعار</item>
+        <item quantity="one">%d إشعار واحد</item>
+        <item quantity="two">إشعاران</item>
+        <item quantity="few">%d إشعارات</item>
+        <item quantity="many">إشعارًا</item>
+        <item quantity="other">%dإشعار</item>
+    </plurals>
+    <plurals name="notification_child_count">
+        <item quantity="zero">%d إشعار</item>
+        <item quantity="one">%d إشعار واحد</item>
+        <item quantity="two">إشعاران</item>
+        <item quantity="few">%d إشعارات</item>
+        <item quantity="many">إشعارًا</item>
+        <item quantity="other">%d إشعار</item>
+    </plurals>
+    <plurals name="notification_count_content">
+        <item quantity="zero">لديك %1$d إشعار جديد من نسخة النظام. قم بالتبديل إلى النسخة لعرضه.</item>
+        <item quantity="one">لديك %1$d من الإشعارات الجديدة من نسخة النظام. قم بالتبديل إلى النسخة لعرضها.</item>
+        <item quantity="two">لديك إشعاران جديدان من نسخة النظام. قم بالتبديل إلى النسخة لعرضهما.</item>
+        <item quantity="few">لديك %1$d إشعارات جديدة من نسخة النظام. قم بالتبديل إلى النسخة لعرضها.</item>
+        <item quantity="many">لديك %1$d إشعارًا جديدًا من نسخة النظام. قم بالتبديل إلى النسخة لعرضها.</item>
+        <item quantity="other">لديك %1$d من الإشعارات الجديدة من نسخة النظام. قم بالتبديل إلى النسخة لعرضها.</item>
+    </plurals>
+    <plurals name="notification_count_content_from_main">
+        <item quantity="zero">لديك %1$d إشعار جديد من النظام الرئيسي. قم بالتبديل إلى النظام الرئيسي لعرضه.</item>
+        <item quantity="one">لديك %1$d من الإشعارات الجديدة من النظام الرئيسي. قم بالتبديل إلى النظام الرئيسي لعرضها.</item>
+        <item quantity="two">لديك إشعاران جديدان من النظام الرئيسي. قم بالتبديل إلى النظام الرئيسي لعرضهما.</item>
+        <item quantity="few">لديك %1$d إشعارات جديدة من النظام الرئيسي. قم بالتبديل إلى النظام الرئيسي لعرضها.</item>
+        <item quantity="many">لديك %1$d إشعارًا جديدًا من النظام الرئيسي. قم بالتبديل إلى النظام الرئيسي لعرضها.</item>
+        <item quantity="other">لديك %1$d من الإشعارات الجديدة من النظام الرئيسي. قم بالتبديل إلى النظام الرئيسي لعرضها.</item>
+    </plurals>
+    <plurals name="notification_hidden_content">
+        <item quantity="zero">%d إشعار</item>
+        <item quantity="one">إشعار واحد</item>
+        <item quantity="two">إشعاران</item>
+        <item quantity="few">%d إشعارات</item>
+        <item quantity="many">%d إشعارًا</item>
+        <item quantity="other">%d إشعار</item>
+    </plurals>
+    <plurals name="oplus_qs_more_button_fgs_adaptation">
+        <item quantity="zero">%d خدمة نشطة</item>
+        <item quantity="one">خدمة نشطة واحدة</item>
+        <item quantity="two">خدمتان نشطتان</item>
+        <item quantity="few">%d خدمات نشطة</item>
+        <item quantity="many">%d خدمة نشطة</item>
+        <item quantity="other">%d خدمة نشطة</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_notify_des">
+        <item quantity="zero">سيدخل جهازك في وضع توفير الطاقة الفائق خلال %d ثانية. يمكن استخدام عدة تطبيقات فقط، ولا يمكنك الخروج من الوضع يدويًا. سيتم الخروج منه تلقائيًا بعد شحن الجهاز ليصل مستوى البطارية إلى ٢٪.</item>
+        <item quantity="one">سيدخل جهازك في وضع توفير الطاقة الفائق خلال ثانية واحدة. يمكن استخدام عدة تطبيقات فقط، ولا يمكنك الخروج من الوضع يدويًا. سيتم الخروج منه تلقائيًا بعد شحن الجهاز ليصل مستوى البطارية إلى ٢٪.</item>
+        <item quantity="two">سيدخل جهازك في وضع توفير الطاقة الفائق خلال ثانيتين. يمكن استخدام عدة تطبيقات فقط، ولا يمكنك الخروج من الوضع يدويًا. سيتم الخروج منه تلقائيًا بعد شحن الجهاز ليصل مستوى البطارية إلى ٢٪.</item>
+        <item quantity="few">سيدخل جهازك في وضع توفير الطاقة الفائق خلال %d ثوانٍ. يمكن استخدام عدة تطبيقات فقط، ولا يمكنك الخروج من الوضع يدويًا. سيتم الخروج منه تلقائيًا بعد شحن الجهاز ليصل مستوى البطارية إلى ٢٪.</item>
+        <item quantity="many">سيدخل جهازك في وضع توفير الطاقة الفائق خلال %d ثانية. يمكن استخدام عدة تطبيقات فقط، ولا يمكنك الخروج من الوضع يدويًا. سيتم الخروج منه تلقائيًا بعد شحن الجهاز ليصل مستوى البطارية إلى ٢٪.</item>
+        <item quantity="other">سيدخل جهازك في وضع توفير الطاقة الفائق خلال %d ثانية. يمكن استخدام عدة تطبيقات فقط، ولا يمكنك الخروج من الوضع يدويًا. سيتم الخروج منه تلقائيًا بعد شحن الجهاز ليصل مستوى البطارية إلى ٢٪.</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_unlock_des">
+        <item quantity="zero">سيدخل جهازك في وضع توفير الطاقة الفائق خلال %d ثانية. يمكن استخدام عدة تطبيقات فقط، ولا يمكنك الخروج من الوضع يدويًا. سيتم الخروج منه تلقائيًا بعد شحن الجهاز ليصل مستوى البطارية إلى ٢٪.</item>
+        <item quantity="one">سيدخل جهازك في وضع توفير الطاقة الفائق خلال ثانية واحدة. يمكن استخدام عدة تطبيقات فقط، ولا يمكنك الخروج من الوضع يدويًا. سيتم الخروج منه تلقائيًا بعد شحن الجهاز ليصل مستوى البطارية إلى ٢٪.</item>
+        <item quantity="two">سيدخل جهازك في وضع توفير الطاقة الفائق خلال ثانيتين. يمكن استخدام عدة تطبيقات فقط، ولا يمكنك الخروج من الوضع يدويًا. سيتم الخروج منه تلقائيًا بعد شحن الجهاز ليصل مستوى البطارية إلى ٢٪.</item>
+        <item quantity="few">سيدخل جهازك في وضع توفير الطاقة الفائق خلال %d ثوانٍ. يمكن استخدام عدة تطبيقات فقط، ولا يمكنك الخروج من الوضع يدويًا. سيتم الخروج منه تلقائيًا بعد شحن الجهاز ليصل مستوى البطارية إلى ٢٪.</item>
+        <item quantity="many">سيدخل جهازك في وضع توفير الطاقة الفائق خلال %d ثانية. يمكن استخدام عدة تطبيقات فقط، ولا يمكنك الخروج من الوضع يدويًا. سيتم الخروج منه تلقائيًا بعد شحن الجهاز ليصل مستوى البطارية إلى ٢٪.</item>
+        <item quantity="other">سيدخل جهازك في وضع توفير الطاقة الفائق خلال %d ثانية. يمكن استخدام عدة تطبيقات فقط، ولا يمكنك الخروج من الوضع يدويًا. سيتم الخروج منه تلقائيًا بعد شحن الجهاز ليصل مستوى البطارية إلى ٢٪.</item>
+    </plurals>
+    <plurals name="qs_detail_hotspot_ap_device">
+        <item quantity="zero">%s أجهزة متصلة</item>
+        <item quantity="one">%s جهاز متصل</item>
+        <item quantity="two">جهازان متصلان</item>
+        <item quantity="few">%s أجهزة متصلة</item>
+        <item quantity="many">%s جهازًا متصلاً</item>
+        <item quantity="other">%s من الأجهزة متصلة</item>
+    </plurals>
+    <plurals name="qs_hotspot_secondary_label_platform_devices">
+        <item quantity="zero">%d جهاز</item>
+        <item quantity="one">جهاز واحد</item>
+        <item quantity="two">جهازان</item>
+        <item quantity="few">%d أجهزة</item>
+        <item quantity="many">%d جهازًا</item>
+        <item quantity="other">%d جهاز</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="zero">%d من الإشعارات الجديدة</item>
+        <item quantity="one">إشعار جديد %d</item>
+        <item quantity="two">%d من الإشعارات الجديدة</item>
+        <item quantity="few">%d من الإشعارات الجديدة</item>
+        <item quantity="many">%d من الإشعارات الجديدة</item>
+        <item quantity="other">%d من الإشعارات الجديدة</item>
+    </plurals>
+</resources>

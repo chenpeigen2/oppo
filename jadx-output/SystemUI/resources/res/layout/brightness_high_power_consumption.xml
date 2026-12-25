@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.systemui.qs.widget.BrightnessHighPowerConsumptionTextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:textColor="@color/status_bar_brightness_high_power_consumption"
+    android:gravity="center"
+    android:visibility="gone"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="@string/brightness_high_power_consumption"
+    android:textFontWeight="500"/>

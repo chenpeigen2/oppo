@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="405dp"
+    android:width="248dp"
+    android:viewportWidth="248"
+    android:viewportHeight="405">
+    <path
+        android:fillColor="@drawable/_kgd_prevent_mode_sketch_map_img__0_res_0x7f08050d"
+        android:pathData="M37,7.5L211,7.5A29,29 0,0 1,240 36.5L240,374.5A29,29 0,0 1,211 403.5L37,403.5A29,29 0,0 1,8 374.5L8,36.5A29,29 0,0 1,37 7.5z"
+        android:strokeAlpha="0.6"
+        android:fillAlpha="0.06"/>
+    <path
+        android:fillColor="#ff0800"
+        android:pathData="M0.5,50C0.5,36.97 0.5,30.46 2.17,25.17C5.7,13.97 14.47,5.2 25.67,1.67C30.96,0 37.47,0 50.5,0H197.5C210.53,0 217.04,0 222.32,1.67C233.53,5.2 242.3,13.97 245.83,25.17C247.5,30.46 247.5,36.97 247.5,50V50H0.5V50Z"
+        android:strokeAlpha="0.4"
+        android:fillAlpha="0.4"/>
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M37,7.5L211,7.5A29,29 0,0 1,240 36.5L240,374.5A29,29 0,0 1,211 403.5L37,403.5A29,29 0,0 1,8 374.5L8,36.5A29,29 0,0 1,37 7.5z"
+        android:strokeColor="@drawable/_kgd_prevent_mode_sketch_map_img__1_res_0x7f08050e"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round"
+        android:strokeAlpha="0.6"
+        android:fillAlpha="0.6"/>
+</vector>

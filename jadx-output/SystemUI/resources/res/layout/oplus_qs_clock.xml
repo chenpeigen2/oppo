@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.systemui.qs.widget.OplusQSClock xmlns:android="http://schemas.android.com/apk/res/android" xmlns:systemui="http://schemas.android.com/apk/res-auto"
+    android:textSize="13dp"
+    android:textColor="@color/status_bar_qs_footer_text_color"
+    android:ellipsize="end"
+    android:gravity="start|center_vertical"
+    android:id="@+id/oplus_qs_clock"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:singleLine="true"
+    android:fontFamily="sans-serif-semibold"
+    android:textDirection="locale"
+    android:paddingEnd="@dimen/qs_footer_clock_margin_end"
+    systemui:amPmStyle="gone"
+    systemui:isDateTimePanel="true"
+    systemui:showDark="false"/>

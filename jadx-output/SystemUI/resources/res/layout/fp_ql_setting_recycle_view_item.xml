@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.systemui.biometrics.finger.udfps.fpquicklaunch.setting.view.FpQLItemTextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:textSize="@dimen/Keyguard_fp_ql_item_text_view_size"
+    android:id="@+id/icon"
+    android:layout_width="@dimen/Keyguard_fp_ql_Item_view_width"
+    android:layout_height="@dimen/Keyguard_fp_ql_Item_view_height"
+    android:forceDarkAllowed="false"/>

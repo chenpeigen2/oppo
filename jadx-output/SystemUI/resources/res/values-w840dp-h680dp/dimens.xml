@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="oplus_biometric_prompt_panel_max_width">690dp</dimen>
+</resources>

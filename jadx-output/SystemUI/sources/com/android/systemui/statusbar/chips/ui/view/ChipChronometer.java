@@ -1,0 +1,66 @@
+package com.android.systemui.statusbar.chips.ui.view;
+
+import android.content.Context;
+import android.util.AttributeSet;
+import android.view.View;
+import android.widget.Chronometer;
+import kotlin.jvm.internal.DefaultConstructorMarker;
+
+/* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+/* loaded from: classes3.dex */
+public final class ChipChronometer extends Chronometer {
+    public int minimumTextWidth;
+    public boolean shouldHideText;
+
+    public /* synthetic */ ChipChronometer(Context context, AttributeSet attributeSet, int i, int i2, DefaultConstructorMarker defaultConstructorMarker) {
+        this(context, (i2 & 2) != 0 ? null : attributeSet, (i2 & 4) != 0 ? 0 : i);
+    }
+
+    @Override // android.widget.TextView, android.view.View
+    public final void onMeasure(int i, int i2) {
+        if (this.shouldHideText) {
+            setMeasuredDimension(0, 0);
+            return;
+        }
+        super.onMeasure(View.MeasureSpec.makeMeasureSpec(0, 0), i2);
+        int measuredWidth = getMeasuredWidth();
+        if (measuredWidth > Chronometer.resolveSize(measuredWidth, i)) {
+            this.shouldHideText = true;
+            setVisibility(8);
+            setMeasuredDimension(0, 0);
+        } else {
+            int i3 = this.minimumTextWidth;
+            if (measuredWidth < i3) {
+                measuredWidth = i3;
+            }
+            this.minimumTextWidth = measuredWidth;
+            setMeasuredDimension(measuredWidth, View.MeasureSpec.getSize(i2));
+        }
+    }
+
+    @Override // android.widget.Chronometer
+    public void setBase(long j) {
+        this.minimumTextWidth = 0;
+        this.shouldHideText = false;
+        setVisibility(0);
+        forceLayout();
+        super.setBase(j);
+    }
+
+    public final void setShouldHideText(boolean z) {
+        this.shouldHideText = z;
+        requestLayout();
+    }
+
+    public ChipChronometer(Context context, AttributeSet attributeSet) {
+        this(context, attributeSet, 0, 4, null);
+    }
+
+    public ChipChronometer(Context context) {
+        this(context, null, 0, 6, null);
+    }
+
+    public ChipChronometer(Context context, AttributeSet attributeSet, int i) {
+        super(context, attributeSet, i);
+    }
+}

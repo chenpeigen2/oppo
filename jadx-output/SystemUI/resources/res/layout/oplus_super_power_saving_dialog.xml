@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:paddingBottom="0dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="@dimen/margin_M10"
+    android:paddingEnd="@dimen/margin_M10">
+    <TextView
+        android:textAppearance="@style/COUIDialogTextAppearance.Title"
+        android:textSize="15sp"
+        android:textColor="?attr/couiColorPrimaryNeutral"
+        android:id="@+id/suggest_content"
+        android:scrollbars="vertical"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:maxHeight="@dimen/super_save_power_dialog_items_max_height"
+        android:text="@string/super_power_save_content"
+        android:textDirection="locale"
+        android:textAlignment="viewStart"/>
+</LinearLayout>

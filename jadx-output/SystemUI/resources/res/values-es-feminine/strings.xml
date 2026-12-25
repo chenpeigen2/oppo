@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guest_notification_session_active">Estás en modo Invitada</string>
+</resources>

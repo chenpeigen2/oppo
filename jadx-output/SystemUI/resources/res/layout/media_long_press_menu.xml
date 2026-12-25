@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView
+        android:id="@+id/remove_text"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"/>
+    <ImageButton
+        android:id="@+id/settings"
+        android:visibility="gone"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:src="@drawable/ic_settings"/>
+    <FrameLayout
+        android:id="@+id/dismiss"
+        android:background="@drawable/qs_media_light_source"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="1dp">
+        <TextView
+            android:id="@+id/dismiss_text"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="1dp"/>
+    </FrameLayout>
+    <FrameLayout
+        android:id="@+id/cancel"
+        android:background="@drawable/qs_media_light_source"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="1dp">
+        <TextView
+            android:id="@+id/cancel_text"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="1dp"/>
+    </FrameLayout>
+</merge>

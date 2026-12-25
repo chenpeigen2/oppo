@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:drawable="@drawable/vd_airplane">
+    <target
+        android:name="plane"
+        android:animation="@drawable/_qs_airplane_icon_on__0_res_0x7f080592"/>
+    <target
+        android:name="plane_path"
+        android:animation="@drawable/_qs_airplane_icon_on__1_res_0x7f080593"/>
+</animated-vector>

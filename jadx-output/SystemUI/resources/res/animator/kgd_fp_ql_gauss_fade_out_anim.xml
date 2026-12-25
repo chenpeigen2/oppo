@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android">
+    <animator
+        android:interpolator="@interpolator/kgd_fp_ql_dynamic_gauss_interpolator"
+        android:duration="180"
+        android:valueFrom="1f"
+        android:valueTo="0f"
+        android:valueType="floatType"/>
+    <animator
+        android:interpolator="@interpolator/kgd_fp_ql_dynamic_gauss_interpolator"
+        android:duration="180"
+        android:valueFrom="#b3000000"
+        android:valueTo="#00000000"
+        android:valueType="colorType"/>
+</set>

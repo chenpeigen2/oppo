@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="battery_options">
+        <item>ہمیشہ فیصد میں ظاہر کریں</item>
+        <item>چارجنگ کے دوران بیٹری کی توانائی کا فیصد ظاہر کریں (طے شدہ)</item>
+        <item>یہ آئیکن ظاہر نہ کریں</item>
+    </array>
+    <array name="clock_options">
+        <item>گھنٹے، منٹ اور سیکنڈز ظاہر کریں</item>
+        <item>گھنٹے اور منٹ ظاہر کریں (طے شدہ)</item>
+        <item>یہ آئیکن ظاہر نہ کریں</item>
+    </array>
+    <array name="nav_bar_layouts">
+        <item>نارمل</item>
+        <item>کمپیکٹ</item>
+        <item>بائیں طرف رہیں</item>
+        <item>دائیں طرف رہیں</item>
+    </array>
+</resources>

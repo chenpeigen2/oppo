@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <corners
+        android:topLeftRadius="@dimen/qs_customizer_top_rectangle_smooth_radius"
+        android:topRightRadius="@dimen/qs_customizer_top_rectangle_smooth_radius"/>
+    <solid android:color="@color/qs_customize_bottom_bg"/>
+    <smooth-weight android:gradientRadius="1.1"/>
+</shape>

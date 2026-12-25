@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.systemui.qs.widget.OplusQSDateView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:systemui="http://schemas.android.com/apk/res-auto"
+    android:textSize="16dp"
+    android:textColor="@color/status_bar_qs_footer_text_color"
+    android:ellipsize="marquee"
+    android:gravity="start|center_vertical"
+    android:id="@+id/oplus_qs_date"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:singleLine="true"
+    android:fontFamily="OPlusSans 3.5"
+    android:textDirection="locale"
+    android:textFontWeight="500"
+    systemui:datePattern="@string/abbrev_wday_month_day_no_year_alarm"/>

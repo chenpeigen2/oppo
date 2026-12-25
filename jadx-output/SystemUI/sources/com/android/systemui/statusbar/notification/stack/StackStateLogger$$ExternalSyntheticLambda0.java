@@ -1,0 +1,59 @@
+package com.android.systemui.statusbar.notification.stack;
+
+import androidx.car.app.serialization.Bundler$$ExternalSyntheticOutline0;
+import androidx.exifinterface.media.ExifInterface$$ExternalSyntheticOutline1;
+import com.android.keyguard.logging.KeyguardLogger$$ExternalSyntheticOutline0;
+import com.android.systemui.log.core.LogMessage;
+import com.android.systemui.util.DumpUtilsKt;
+import kotlin.jvm.functions.Function1;
+
+/* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+/* loaded from: classes4.dex */
+public final /* synthetic */ class StackStateLogger$$ExternalSyntheticLambda0 implements Function1 {
+    public final /* synthetic */ int $r8$classId;
+
+    public /* synthetic */ StackStateLogger$$ExternalSyntheticLambda0(int i) {
+        this.$r8$classId = i;
+    }
+
+    @Override // kotlin.jvm.functions.Function1
+    public final Object invoke(Object obj) {
+        LogMessage logMessage = (LogMessage) obj;
+        switch (this.$r8$classId) {
+            case 0:
+                String str2 = logMessage.getStr2();
+                String str1 = logMessage.getStr1();
+                boolean bool1 = logMessage.getBool1();
+                StringBuilder sbM = ExifInterface$$ExternalSyntheticOutline1.m("Animation End, type: ", str2, ", notif key: ", str1, ", isHeadsUp: ");
+                sbM.append(bool1);
+                return sbM.toString();
+            case 1:
+                String str12 = logMessage.getStr1();
+                boolean bool12 = logMessage.getBool1();
+                boolean bool2 = logMessage.getBool2();
+                StringBuilder sbM2 = KeyguardLogger$$ExternalSyntheticOutline0.m("ProcessAnimationEvents ANIMATION_TYPE_REMOVE_SWIPED_OUT for: ", str12, ", isFullySwipedOut: ", bool12, ", isHeadsUp: ");
+                sbM2.append(bool2);
+                return sbM2.toString();
+            case 2:
+                return Bundler$$ExternalSyntheticOutline0.m("Heads up notification appear animation ended ", logMessage.getStr1(), " ");
+            case 3:
+                return Bundler$$ExternalSyntheticOutline0.m("Heads up notification view appearing ", logMessage.getStr1(), " ");
+            case 4:
+                String str13 = logMessage.getStr1();
+                String strVisibilityString = DumpUtilsKt.visibilityString(logMessage.getInt1());
+                boolean bool13 = logMessage.getBool1();
+                StringBuilder sbM3 = ExifInterface$$ExternalSyntheticOutline1.m("ProcessAnimationEvents ANIMATION_TYPE_REMOVE for: ", str13, ", changingViewVisibility: ", strVisibilityString, ", isHeadsUp: ");
+                sbM3.append(bool13);
+                return sbM3.toString();
+            case 5:
+                String str22 = logMessage.getStr2();
+                String str14 = logMessage.getStr1();
+                boolean bool14 = logMessage.getBool1();
+                StringBuilder sbM4 = ExifInterface$$ExternalSyntheticOutline1.m("Animation Start, type: ", str22, ", notif key: ", str14, ", isHeadsUp: ");
+                sbM4.append(bool14);
+                return sbM4.toString();
+            default:
+                return Bundler$$ExternalSyntheticOutline0.m("Heads up view appearing ", logMessage.getStr1(), " for ANIMATION_TYPE_ADD");
+        }
+    }
+}

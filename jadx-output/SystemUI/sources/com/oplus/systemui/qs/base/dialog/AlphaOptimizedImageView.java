@@ -1,0 +1,30 @@
+package com.oplus.systemui.qs.base.dialog;
+
+import android.content.Context;
+import android.util.AttributeSet;
+import android.widget.ImageView;
+
+/* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+/* loaded from: classes8.dex */
+public class AlphaOptimizedImageView extends ImageView {
+    public AlphaOptimizedImageView(Context context) {
+        this(context, null);
+    }
+
+    @Override // android.widget.ImageView, android.view.View
+    public final boolean hasOverlappingRendering() {
+        return false;
+    }
+
+    public AlphaOptimizedImageView(Context context, AttributeSet attributeSet) {
+        this(context, attributeSet, 0);
+    }
+
+    public AlphaOptimizedImageView(Context context, AttributeSet attributeSet, int i) {
+        this(context, attributeSet, i, 0);
+    }
+
+    public AlphaOptimizedImageView(Context context, AttributeSet attributeSet, int i, int i2) {
+        super(context, attributeSet, i, i2);
+    }
+}

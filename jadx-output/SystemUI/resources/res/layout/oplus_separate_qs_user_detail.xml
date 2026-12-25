@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.systemui.qs.user.separate.OplusSeparateQSUserDetailView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:sysui="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:fillViewport="true"
+    android:paddingVertical="12dp">
+    <com.android.systemui.qs.tiles.UserDetailView
+        android:id="@+id/qs_userDetailView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        sysui:horizontalSpacing="0dp"
+        sysui:numColumns="3"
+        sysui:verticalSpacing="0dp"/>
+</com.oplus.systemui.qs.user.separate.OplusSeparateQSUserDetailView>

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">%1$d psl. iš %2$d</item>
+        <item quantity="few">%1$d psl. iš %2$d</item>
+        <item quantity="many">%1$d psl. iš %2$d</item>
+        <item quantity="other">%1$d psl. iš %2$d</item>
+    </plurals>
+    <plurals name="flashback_support_app_unit">
+        <item quantity="one">%d programa</item>
+        <item quantity="few">%d programos</item>
+        <item quantity="many">%d programos</item>
+        <item quantity="other">%d programos</item>
+    </plurals>
+    <plurals name="keyguard_countdown_password_times">
+        <item quantity="one">Bandykite dar kartą po %d sek</item>
+        <item quantity="few">Bandykite dar kartą po %d sek</item>
+        <item quantity="many">Bandykite dar kartą po %d sek</item>
+        <item quantity="other">Bandykite dar kartą po %d sek</item>
+    </plurals>
+    <plurals name="keyguard_face_failed_attempts_countdown">
+        <item quantity="one">Dabar negalima naudoti atrakinimo veidu. Bandykite dar kartą po %d sek.</item>
+        <item quantity="few">Dabar negalima naudoti atrakinimo veidu. Bandykite dar kartą po %d sek.</item>
+        <item quantity="many">Dabar negalima naudoti atrakinimo veidu. Bandykite dar kartą po %d sek.</item>
+        <item quantity="other">Dabar negalima naudoti atrakinimo veidu. Bandykite dar kartą po %d sek.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_failed_attempts_countdown">
+        <item quantity="one">Dabar negalima naudoti atrakinimo veidu ir piršto atspaudu. Bandykite dar kartą po %d sek.</item>
+        <item quantity="few">Dabar negalima naudoti atrakinimo veidu ir piršto atspaudu. Bandykite dar kartą po %d sek.</item>
+        <item quantity="many">Dabar negalima naudoti atrakinimo veidu ir piršto atspaudu. Bandykite dar kartą po %d sek.</item>
+        <item quantity="other">Dabar negalima naudoti atrakinimo veidu ir piršto atspaudu. Bandykite dar kartą po %d sek.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_failed_attempts_countdown">
+        <item quantity="one">Dabar negalima naudoti atrakinimo pirštų atspaudu. Bandykite dar kartą po %d sek.</item>
+        <item quantity="few">Dabar negalima naudoti atrakinimo pirštų atspaudu. Bandykite dar kartą po %d sek.</item>
+        <item quantity="many">Dabar negalima naudoti atrakinimo pirštų atspaudu. Bandykite dar kartą po %d sek.</item>
+        <item quantity="other">Dabar negalima naudoti atrakinimo pirštų atspaudu. Bandykite dar kartą po %d sek.</item>
+    </plurals>
+    <plurals name="keyguard_password_failed_attempts_countdown">
+        <item quantity="one">Telefonas užrakintas. Bandykite dar kartą po %d sek.</item>
+        <item quantity="few">Telefonas užrakintas. Bandykite dar kartą po %d sek.</item>
+        <item quantity="many">Telefonas užrakintas. Bandykite dar kartą po %d sek.</item>
+        <item quantity="other">Telefonas užrakintas. Bandykite dar kartą po %d sek.</item>
+    </plurals>
+    <plurals name="new_notification_count">
+        <item quantity="one">%d pranešimas</item>
+        <item quantity="few">%d pranešimų</item>
+        <item quantity="many">%d pranešimų</item>
+        <item quantity="other">%d pranešimų</item>
+    </plurals>
+    <plurals name="notification_child_count">
+        <item quantity="one">%d pranešimas</item>
+        <item quantity="few">%d pranešimai</item>
+        <item quantity="many">%d pranešimų</item>
+        <item quantity="other">%d pranešimų</item>
+    </plurals>
+    <plurals name="notification_count_content">
+        <item quantity="one">Turite %1$d naują pranešimą iš sistemos klono. Įjunkite kloną ir peržiūrėkite jį.</item>
+        <item quantity="few">Turite %1$d naujus pranešimus iš sistemos klono. Įjunkite kloną ir peržiūrėkite juos.</item>
+        <item quantity="many">Turite %1$d naujų pranešimų iš sistemos klono. Įjunkite kloną ir peržiūrėkite juos.</item>
+        <item quantity="other">Turite naujų pranešimų iš sistemos klono: %1$d. Įjunkite kloną ir peržiūrėkite juos.</item>
+    </plurals>
+    <plurals name="notification_count_content_from_main">
+        <item quantity="one">Turite %1$d naują pranešimą iš pagrindinės sistemos. Įjunkite pagrindinę sistemą ir peržiūrėkite jį.</item>
+        <item quantity="few">Turite %1$d naujus pranešimus iš pagrindinės sistemos. Įjunkite pagrindinę sistemą ir peržiūrėkite juos.</item>
+        <item quantity="many">Turite %1$d naujų pranešimų iš pagrindinės sistemos. Įjunkite pagrindinę sistemą ir peržiūrėkite juos.</item>
+        <item quantity="other">Turite naujų pranešimų iš pagrindinės sistemos: %1$d. Įjunkite pagrindinę sistemą ir peržiūrėkite juos.</item>
+    </plurals>
+    <plurals name="notification_hidden_content">
+        <item quantity="one">%d pranešimas</item>
+        <item quantity="few">%d pranešimai</item>
+        <item quantity="many">%d pranešimo</item>
+        <item quantity="other">%d pranešimų</item>
+    </plurals>
+    <plurals name="oplus_qs_more_button_fgs_adaptation">
+        <item quantity="one">%d aktyvi paslauga</item>
+        <item quantity="few">%d aktyvios paslaugos</item>
+        <item quantity="many">%d aktyvios paslaugos</item>
+        <item quantity="other">%d aktyvių paslaugų</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_notify_des">
+        <item quantity="one">Jūsų įrenginys pereis į ypatingąjį energijos taupymo režimą po %d sek. Galima naudoti tik kelias programas, o režimo negalima išjungti rankiniu būdu. Režimas bus išjungtas automatiškai, kai įrenginys bus įkrautas iki 2 %%.</item>
+        <item quantity="few">Jūsų įrenginys pereis į ypatingąjį energijos taupymo režimą po %d sek. Galima naudoti tik kelias programas, o režimo negalima išjungti rankiniu būdu. Režimas bus išjungtas automatiškai, kai įrenginys bus įkrautas iki 2 %%.</item>
+        <item quantity="many">Jūsų įrenginys pereis į ypatingąjį energijos taupymo režimą po %d sek. Galima naudoti tik kelias programas, o režimo negalima išjungti rankiniu būdu. Režimas bus išjungtas automatiškai, kai įrenginys bus įkrautas iki 2 %%.</item>
+        <item quantity="other">Jūsų įrenginys pereis į ypatingąjį energijos taupymo režimą po %d sek. Galima naudoti tik kelias programas, o režimo negalima išjungti rankiniu būdu. Režimas bus išjungtas automatiškai, kai įrenginys bus įkrautas iki 2 %%.</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_unlock_des">
+        <item quantity="one">Jūsų įrenginys pereis į ypatingąjį energijos taupymo režimą po %d sek. Galima naudoti tik kelias programas, o režimo negalima išjungti rankiniu būdu. Režimas bus išjungtas automatiškai, kai įrenginys bus įkrautas iki 2 %%.</item>
+        <item quantity="few">Jūsų įrenginys pereis į ypatingąjį energijos taupymo režimą po %d sek. Galima naudoti tik kelias programas, o režimo negalima išjungti rankiniu būdu. Režimas bus išjungtas automatiškai, kai įrenginys bus įkrautas iki 2 %%.</item>
+        <item quantity="many">Jūsų įrenginys pereis į ypatingąjį energijos taupymo režimą po %d sek. Galima naudoti tik kelias programas, o režimo negalima išjungti rankiniu būdu. Režimas bus išjungtas automatiškai, kai įrenginys bus įkrautas iki 2 %%.</item>
+        <item quantity="other">Jūsų įrenginys pereis į ypatingąjį energijos taupymo režimą po %d sek. Galima naudoti tik kelias programas, o režimo negalima išjungti rankiniu būdu. Režimas bus išjungtas automatiškai, kai įrenginys bus įkrautas iki 2 %%.</item>
+    </plurals>
+    <plurals name="qs_detail_hotspot_ap_device">
+        <item quantity="one">Prijungtas %s įrenginys</item>
+        <item quantity="few">Prijungti %s įrenginiai</item>
+        <item quantity="many">Prijungta %s įrenginio</item>
+        <item quantity="other">Prijungta įrenginių: %s</item>
+    </plurals>
+    <plurals name="qs_hotspot_secondary_label_platform_devices">
+        <item quantity="one">%d įrenginys</item>
+        <item quantity="few">%d įrenginiai</item>
+        <item quantity="many">%d įrenginiai</item>
+        <item quantity="other">%d įrenginiai</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d naujas pranešimas</item>
+        <item quantity="few">%d nauji pranešimai</item>
+        <item quantity="many">%d naujo pranešimo</item>
+        <item quantity="other">Naujų pranešimų: %d</item>
+    </plurals>
+</resources>

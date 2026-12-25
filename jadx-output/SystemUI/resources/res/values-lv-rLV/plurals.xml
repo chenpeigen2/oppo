@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="zero">%1$d. no %2$d lapas(-ām)</item>
+        <item quantity="one">%1$d. no %2$d lapas(-ām)</item>
+        <item quantity="other">%1$d. no %2$d lapas(-ām)</item>
+    </plurals>
+    <plurals name="flashback_support_app_unit">
+        <item quantity="zero">%d lietotņu</item>
+        <item quantity="one">%d lietotne</item>
+        <item quantity="other">%d lietotne(-es)</item>
+    </plurals>
+    <plurals name="keyguard_countdown_password_times">
+        <item quantity="zero">Mēģiniet vēlreiz pēc %d sekundēm</item>
+        <item quantity="one">Mēģiniet vēlreiz pēc %d sekundes</item>
+        <item quantity="other">Mēģiniet vēlreiz pēc %d sekundēm</item>
+    </plurals>
+    <plurals name="keyguard_face_failed_attempts_countdown">
+        <item quantity="zero">Šobrīd nevar izmantot atbloķēšanu ar sejas atpazīšanu. Mēģiniet vēlreiz pēc %d sekundēm.</item>
+        <item quantity="one">Šobrīd nevar izmantot atbloķēšanu ar sejas atpazīšanu. Mēģiniet vēlreiz pēc %d sekundes.</item>
+        <item quantity="other">Šobrīd nevar izmantot atbloķēšanu ar sejas atpazīšanu. Mēģiniet vēlreiz pēc %d sekundēm.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_failed_attempts_countdown">
+        <item quantity="zero">Šobrīd nevar izmantot atbloķēšanu ar pirksta nospiedumu vai sejas atpazīšanu. Mēģiniet vēlreiz pēc %d sekundēm.</item>
+        <item quantity="one">Šobrīd nevar izmantot atbloķēšanu ar pirksta nospiedumu vai sejas atpazīšanu. Mēģiniet vēlreiz pēc %d sekundes.</item>
+        <item quantity="other">Šobrīd nevar izmantot atbloķēšanu ar pirksta nospiedumu vai sejas atpazīšanu. Mēģiniet vēlreiz pēc %d sekundēm.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_failed_attempts_countdown">
+        <item quantity="zero">Šobrīd nevar izmantot atbloķēšanu ar pirksta nospiedumu. Mēģiniet vēlreiz pēc %d sekundēm.</item>
+        <item quantity="one">Šobrīd nevar izmantot atbloķēšanu ar pirksta nospiedumu. Mēģiniet vēlreiz pēc %d sekundes.</item>
+        <item quantity="other">Šobrīd nevar izmantot atbloķēšanu ar pirksta nospiedumu. Mēģiniet vēlreiz pēc %d sekundēm.</item>
+    </plurals>
+    <plurals name="keyguard_password_failed_attempts_countdown">
+        <item quantity="zero">Tālrunis ir bloķēts. Mēģiniet vēlreiz pēc %d sekundēm.</item>
+        <item quantity="one">Tālrunis ir bloķēts. Mēģiniet vēlreiz pēc %d sekundes.</item>
+        <item quantity="other">Tālrunis ir bloķēts. Mēģiniet vēlreiz pēc %d sekundēm.</item>
+    </plurals>
+    <plurals name="new_notification_count">
+        <item quantity="zero">%d paziņojumi</item>
+        <item quantity="one">%d paziņojums</item>
+        <item quantity="other">%d paziņojumi</item>
+    </plurals>
+    <plurals name="notification_child_count">
+        <item quantity="zero">%d paziņojumu</item>
+        <item quantity="one">%d paziņojums</item>
+        <item quantity="other">%d paziņojumi</item>
+    </plurals>
+    <plurals name="notification_count_content">
+        <item quantity="zero">Jums ir %1$d jauni paziņojumi no sistēmas klona. Pārslēdzieties uz klonu, lai to apskatītu.</item>
+        <item quantity="one">Jums ir %1$d jauns paziņojums no sistēmas klona. Pārslēdzieties uz klonu, lai to apskatītu.</item>
+        <item quantity="other">Jums ir %1$d jauns(-i) paziņojums(-i) no sistēmas klona. Pārslēdzieties uz klonu, lai to apskatītu.</item>
+    </plurals>
+    <plurals name="notification_count_content_from_main">
+        <item quantity="zero">Jums ir %1$d jauni paziņojumi no galvenās sistēmas. Pārslēdzieties uz galveno sistēmu, lai tos apskatītu.</item>
+        <item quantity="one">Jums ir %1$d jauns paziņojums no galvenās sistēmas. Pārslēdzieties uz galveno sistēmu, lai to apskatītu.</item>
+        <item quantity="other">Jums ir %1$d jauns(-i) paziņojums(-i) no galvenās sistēmas. Pārslēdzieties uz galveno sistēmu, lai tos apskatītu.</item>
+    </plurals>
+    <plurals name="notification_hidden_content">
+        <item quantity="zero">%d paziņojumi</item>
+        <item quantity="one">%d paziņojums</item>
+        <item quantity="other">%d paziņojumi</item>
+    </plurals>
+    <plurals name="oplus_qs_more_button_fgs_adaptation">
+        <item quantity="zero">%d aktīvi pakalpojumi</item>
+        <item quantity="one">%d aktīvs pakalpojums</item>
+        <item quantity="other">%d aktīvi pakalpojumi</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_notify_des">
+        <item quantity="zero">Ierīce pāries īpašajā enerģijas taupīšanas režīmā pēc %d sekundēm. Var izmantot tikai dažas lietotnes, un no šī režīma nevar iziet manuāli. Iziešana no tā notiks automātiski, kad ierīce būs uzlādēta līdz 2 %%.</item>
+        <item quantity="one">Ierīce pāries īpašajā enerģijas taupīšanas režīmā pēc %d sekundes. Var izmantot tikai dažas lietotnes, un no šī režīma nevar iziet manuāli. Iziešana no tā notiks automātiski, kad ierīce būs uzlādēta līdz 2 %%.</item>
+        <item quantity="other">Ierīce pāries īpašajā enerģijas taupīšanas režīmā pēc %d sekundēm. Var izmantot tikai dažas lietotnes, un no šī režīma nevar iziet manuāli. Iziešana no tā notiks automātiski, kad ierīce būs uzlādēta līdz 2 %%.</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_unlock_des">
+        <item quantity="zero">Ierīce pāries īpašajā enerģijas taupīšanas režīmā pēc %d sekundēm. Var izmantot tikai dažas lietotnes, un no šī režīma nevar iziet manuāli. Iziešana no tā notiks automātiski, kad ierīce būs uzlādēta līdz 2 %%.</item>
+        <item quantity="one">Ierīce pāries īpašajā enerģijas taupīšanas režīmā pēc %d sekundes. Var izmantot tikai dažas lietotnes, un no šī režīma nevar iziet manuāli. Iziešana no tā notiks automātiski, kad ierīce būs uzlādēta līdz 2 %%.</item>
+        <item quantity="other">Ierīce pāries īpašajā enerģijas taupīšanas režīmā pēc %d sekundēm. Var izmantot tikai dažas lietotnes, un no šī režīma nevar iziet manuāli. Iziešana no tā notiks automātiski, kad ierīce būs uzlādēta līdz 2 %%.</item>
+    </plurals>
+    <plurals name="qs_detail_hotspot_ap_device">
+        <item quantity="zero">%s ierīces pievienotas</item>
+        <item quantity="one">Pievienota %s ierīce</item>
+        <item quantity="other">Pievienotas %s ierīces</item>
+    </plurals>
+    <plurals name="qs_hotspot_secondary_label_platform_devices">
+        <item quantity="zero">%d ierīces</item>
+        <item quantity="one">%d ierīce</item>
+        <item quantity="other">%d ierīces</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="zero">%d jauni paziņojumi</item>
+        <item quantity="one">Jauns %d paziņojums</item>
+        <item quantity="other">Jauni %d paziņojumi</item>
+    </plurals>
+</resources>

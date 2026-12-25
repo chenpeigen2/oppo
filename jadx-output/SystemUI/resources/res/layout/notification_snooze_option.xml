@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:textSize="@dimen/notification_info_text_size"
+    android:textColor="?attr/couiColorPrimaryNeutral"
+    android:gravity="center_vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/snooze_options_item_padding_top"
+    android:layout_marginStart="@dimen/notification_info_content_padding_collapsed"/>

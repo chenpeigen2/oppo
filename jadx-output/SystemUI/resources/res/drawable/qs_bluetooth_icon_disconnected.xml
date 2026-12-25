@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:drawable="@drawable/vd_bluetooth_buds">
+    <target
+        android:name="circle_left"
+        android:animation="@drawable/_qs_bluetooth_icon_disconnected__0_res_0x7f0805a0"/>
+    <target
+        android:name="circle_left_path"
+        android:animation="@drawable/_qs_bluetooth_icon_disconnected__1_res_0x7f0805a1"/>
+    <target
+        android:name="circle_right"
+        android:animation="@drawable/_qs_bluetooth_icon_disconnected__2_res_0x7f0805a2"/>
+    <target
+        android:name="circle_right_path"
+        android:animation="@drawable/_qs_bluetooth_icon_disconnected__3_res_0x7f0805a3"/>
+</animated-vector>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="battery_options">
+        <item>بىردەك پىرسەنتىنى كۆرسىتىش</item>
+        <item>توكلىغاندا پىرسەنتىنى كۆرسىتىش (سۈكۈتتىكى)</item>
+        <item>بۇ بەلگىنى كۆرسەتمەسلىك</item>
+    </array>
+    <array name="clock_options">
+        <item>سائەت، مىنۇت ۋە سىكۇنتنى كۆرسىتىش</item>
+        <item>سائەت ۋە مىنۇتنى كۆرسىتىش (سۈكۈتتىكى)</item>
+        <item>بۇ بەلگىنى كۆرسەتمەسلىك</item>
+    </array>
+    <array name="nav_bar_layouts">
+        <item>ئادەتتىكى</item>
+        <item>يېقىن</item>
+        <item>سولغا يېقىن</item>
+        <item>ئوڭغا يېقىن</item>
+    </array>
+</resources>

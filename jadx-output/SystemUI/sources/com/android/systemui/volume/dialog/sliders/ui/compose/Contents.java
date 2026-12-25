@@ -1,0 +1,177 @@
+package com.android.systemui.volume.dialog.sliders.ui.compose;
+
+/* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+/* loaded from: classes7.dex */
+public interface Contents {
+
+    /* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+    public interface Active extends Contents {
+
+        /* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+        public final class TrackEndIcon implements Active {
+            public static final TrackEndIcon INSTANCE = new TrackEndIcon();
+
+            @Override // com.android.systemui.volume.dialog.sliders.ui.compose.Contents
+            public final int calculatePosition(int i, int i2, float f, int i3) {
+                return (int) (((i2 * f) - i) - i3);
+            }
+
+            public boolean equals(Object obj) {
+                return this == obj || (obj instanceof TrackEndIcon);
+            }
+
+            @Override // com.android.systemui.volume.dialog.sliders.ui.compose.Contents.Active, com.android.systemui.volume.dialog.sliders.ui.compose.Contents
+            public Contents getMirrored() {
+                return Inactive.TrackStartIcon.INSTANCE;
+            }
+
+            public final int hashCode() {
+                return 2049270406;
+            }
+
+            public String toString() {
+                return "TrackEndIcon";
+            }
+        }
+
+        /* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+        public final class TrackStartIcon implements Active {
+            public static final TrackStartIcon INSTANCE = new TrackStartIcon();
+
+            @Override // com.android.systemui.volume.dialog.sliders.ui.compose.Contents
+            public final int calculatePosition(int i, int i2, float f, int i3) {
+                return 0;
+            }
+
+            public boolean equals(Object obj) {
+                return this == obj || (obj instanceof TrackStartIcon);
+            }
+
+            @Override // com.android.systemui.volume.dialog.sliders.ui.compose.Contents.Active, com.android.systemui.volume.dialog.sliders.ui.compose.Contents
+            public Contents getMirrored() {
+                return Inactive.TrackEndIcon.INSTANCE;
+            }
+
+            public final int hashCode() {
+                return -1182915059;
+            }
+
+            public String toString() {
+                return "TrackStartIcon";
+            }
+        }
+
+        @Override // com.android.systemui.volume.dialog.sliders.ui.compose.Contents
+        /* synthetic */ Contents getMirrored();
+
+        @Override // com.android.systemui.volume.dialog.sliders.ui.compose.Contents
+        default boolean isVisible(int i, int i2, float f, int i3) {
+            return ((int) ((((float) i2) * f) - ((float) i3))) > i;
+        }
+    }
+
+    /* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+    public interface Inactive extends Contents {
+
+        /* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+        public final class TrackEndIcon implements Inactive {
+            public static final TrackEndIcon INSTANCE = new TrackEndIcon();
+
+            @Override // com.android.systemui.volume.dialog.sliders.ui.compose.Contents
+            public final int calculatePosition(int i, int i2, float f, int i3) {
+                return i2 - i;
+            }
+
+            public boolean equals(Object obj) {
+                return this == obj || (obj instanceof TrackEndIcon);
+            }
+
+            @Override // com.android.systemui.volume.dialog.sliders.ui.compose.Contents.Inactive, com.android.systemui.volume.dialog.sliders.ui.compose.Contents
+            public Contents getMirrored() {
+                return Active.TrackStartIcon.INSTANCE;
+            }
+
+            public final int hashCode() {
+                return -1715769343;
+            }
+
+            public String toString() {
+                return "TrackEndIcon";
+            }
+        }
+
+        /* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+        public final class TrackStartIcon implements Inactive {
+            public static final TrackStartIcon INSTANCE = new TrackStartIcon();
+
+            @Override // com.android.systemui.volume.dialog.sliders.ui.compose.Contents
+            public final int calculatePosition(int i, int i2, float f, int i3) {
+                return (int) ((i2 * f) + i3);
+            }
+
+            public boolean equals(Object obj) {
+                return this == obj || (obj instanceof TrackStartIcon);
+            }
+
+            @Override // com.android.systemui.volume.dialog.sliders.ui.compose.Contents.Inactive, com.android.systemui.volume.dialog.sliders.ui.compose.Contents
+            public Contents getMirrored() {
+                return Active.TrackEndIcon.INSTANCE;
+            }
+
+            public final int hashCode() {
+                return 1271316680;
+            }
+
+            public String toString() {
+                return "TrackStartIcon";
+            }
+        }
+
+        @Override // com.android.systemui.volume.dialog.sliders.ui.compose.Contents
+        /* synthetic */ Contents getMirrored();
+
+        @Override // com.android.systemui.volume.dialog.sliders.ui.compose.Contents
+        default boolean isVisible(int i, int i2, float f, int i3) {
+            float f2 = i2;
+            return f2 - ((f * f2) + ((float) i3)) > ((float) i);
+        }
+    }
+
+    /* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+    public final class Track implements Contents {
+        public static final Track INSTANCE = new Track();
+
+        @Override // com.android.systemui.volume.dialog.sliders.ui.compose.Contents
+        public final int calculatePosition(int i, int i2, float f, int i3) {
+            return 0;
+        }
+
+        public boolean equals(Object obj) {
+            return this == obj || (obj instanceof Track);
+        }
+
+        @Override // com.android.systemui.volume.dialog.sliders.ui.compose.Contents
+        public Contents getMirrored() {
+            throw new IllegalStateException("unsupported for Track");
+        }
+
+        public final int hashCode() {
+            return -486981024;
+        }
+
+        @Override // com.android.systemui.volume.dialog.sliders.ui.compose.Contents
+        public final boolean isVisible(int i, int i2, float f, int i3) {
+            return true;
+        }
+
+        public String toString() {
+            return "Track";
+        }
+    }
+
+    int calculatePosition(int i, int i2, float f, int i3);
+
+    Contents getMirrored();
+
+    boolean isVisible(int i, int i2, float f, int i3);
+}

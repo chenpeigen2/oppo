@@ -1,0 +1,14 @@
+package com.oplus.systemui.media.controls.pipeline;
+
+import java.util.concurrent.Callable;
+
+/* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+/* loaded from: classes4.dex */
+public final class OplusMediaPlayerManager$logMedia$1 implements Callable {
+    public /* synthetic */ String $info;
+
+    @Override // java.util.concurrent.Callable
+    public final Object call() {
+        return "debug: DEBUG_MEDIA: ".concat(this.$info);
+    }
+}

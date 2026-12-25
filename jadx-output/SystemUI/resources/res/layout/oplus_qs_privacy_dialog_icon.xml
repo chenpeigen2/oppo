@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:id="@+id/privacy_item"
+    android:focusable="true"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:importantForAccessibility="yes"
+    android:layout_marginEnd="@dimen/qs_privacy_dialog_item_perm_icon_margin_end">
+    <TextView
+        android:textColor="@color/transparent"
+        android:layout_gravity="center"
+        android:id="@+id/text_description"
+        android:visibility="visible"
+        android:layout_width="@dimen/qs_privacy_dialog_item_perm_icon_size"
+        android:layout_height="@dimen/qs_privacy_dialog_item_perm_icon_size"
+        android:importantForAccessibility="yes"/>
+    <TextView
+        android:textColor="@color/transparent"
+        android:layout_gravity="center"
+        android:id="@+id/text_description_icon"
+        android:visibility="visible"
+        android:layout_width="@dimen/qs_privacy_dialog_item_perm_icon_size"
+        android:layout_height="@dimen/qs_privacy_dialog_item_perm_icon_size"
+        android:importantForAccessibility="yes"/>
+    <ImageView
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:id="@+id/icon"
+        android:visibility="visible"
+        android:clickable="false"
+        android:clipToPadding="false"
+        android:layout_width="@dimen/qs_privacy_dialog_item_perm_icon_size"
+        android:layout_height="@dimen/qs_privacy_dialog_item_perm_icon_size"
+        android:scaleType="centerCrop"/>
+</FrameLayout>

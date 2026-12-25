@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:textSize="@dimen/qs_customizer_tile_app_label_text_size"
+    android:textColor="@color/status_bar_qs_tile_second_label_color"
+    android:ellipsize="marquee"
+    android:gravity="center"
+    android:id="@+id/app_label"
+    android:padding="0dp"
+    android:visibility="gone"
+    android:clickable="false"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:singleLine="true"/>

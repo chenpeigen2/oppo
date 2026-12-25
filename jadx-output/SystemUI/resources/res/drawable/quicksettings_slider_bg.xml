@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="414dp"
+    android:width="186dp"
+    android:viewportWidth="186"
+    android:viewportHeight="414">
+    <path
+        android:fillColor="@color/status_bar_qs_brightness_slider_bg_color"
+        android:pathData="M186,60L186,354A60,60 0,0 1,126 414L60,414A60,60 0,0 1,0 354L0,60A60,60 0,0 1,60 0L126,0A60,60 0,0 1,186 60z"
+        android:fillAlpha="0.7"/>
+    <path
+        android:fillColor="@color/status_bar_qs_brightness_slider_bg_color"
+        android:pathData="M186,60L186,354A60,60 0,0 1,126 414L60,414A60,60 0,0 1,0 354L0,60A60,60 0,0 1,60 0L126,0A60,60 0,0 1,186 60z"
+        android:fillAlpha="0.3"/>
+</vector>

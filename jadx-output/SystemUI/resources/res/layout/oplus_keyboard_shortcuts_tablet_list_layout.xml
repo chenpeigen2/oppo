@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:id="@+id/keyboard_shortcuts_linear_layout_view"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="@dimen/keyboard_shortcuts_padding_start"
+    android:paddingEnd="@dimen/keyboard_shortcuts_padding_end">
+    <TextView
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="?attr/couiColorLabelPrimary"
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:id="@+id/keyboard_shortcuts_scroll_title_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="6dp"
+        android:text="@string/keyboard_shortcut_group_system_shortcuts_helper"
+        android:fontFamily="OPlus Sans SC 3.5"/>
+    <TextView
+        android:textSize="14sp"
+        android:textColor="?attr/couiColorLabelPrimary"
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:id="@+id/keyboard_shortcuts_type"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="6dp"
+        android:fontFamily="OPlus Sans SC 3.5"/>
+    <androidx.recyclerview.widget.COUIRecyclerView
+        android:scrollbarThumbVertical="@drawable/coui_scrollbar_handle_vertical"
+        android:id="@+id/rcl_keyboard_shortcuts"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        android:layout_weight="1"
+        app:couiScrollbars="vertical"/>
+    <TextView
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="?attr/couiColorPrimary"
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:id="@+id/keyboard_shortcuts_button"
+        android:paddingTop="@dimen/keyboard_shortcuts_button_padding_top"
+        android:paddingBottom="22dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/button_confirm"/>
+</LinearLayout>

@@ -1,0 +1,103 @@
+package kotlinx.coroutines;
+
+import kotlin.jvm.functions.Function3;
+import kotlin.jvm.internal.Intrinsics;
+
+/* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+/* loaded from: classes.dex */
+public final class CompletedContinuation {
+    public final Throwable cancelCause;
+    public final CancelHandler cancelHandler;
+    public final Object idempotentResume;
+    public final Function3 onCancellation;
+    public final Object result;
+
+    public /* synthetic */ CompletedContinuation(Object obj, CancelHandler cancelHandler, Function3 function3, Object obj2, Throwable th, int i) {
+        this(obj, (i & 2) != 0 ? null : cancelHandler, (i & 4) != 0 ? null : function3, (i & 8) != 0 ? null : obj2, (i & 16) != 0 ? null : th);
+    }
+
+    public static /* synthetic */ CompletedContinuation copy$default(CompletedContinuation completedContinuation, CancelHandler cancelHandler, Throwable th, int i) {
+        Object obj = completedContinuation.result;
+        if ((i & 2) != 0) {
+            cancelHandler = completedContinuation.cancelHandler;
+        }
+        CancelHandler cancelHandler2 = cancelHandler;
+        Function3 function3 = completedContinuation.onCancellation;
+        Object obj2 = completedContinuation.idempotentResume;
+        if ((i & 16) != 0) {
+            th = completedContinuation.cancelCause;
+        }
+        return completedContinuation.copy(obj, cancelHandler2, function3, obj2, th);
+    }
+
+    public final CancelHandler component2() {
+        return this.cancelHandler;
+    }
+
+    public final Function3 component3() {
+        return this.onCancellation;
+    }
+
+    public final Object component4() {
+        return this.idempotentResume;
+    }
+
+    public final Throwable component5() {
+        return this.cancelCause;
+    }
+
+    public final CompletedContinuation copy(Object obj, CancelHandler cancelHandler, Function3 function3, Object obj2, Throwable th) {
+        return new CompletedContinuation(obj, cancelHandler, function3, obj2, th);
+    }
+
+    public boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof CompletedContinuation)) {
+            return false;
+        }
+        CompletedContinuation completedContinuation = (CompletedContinuation) obj;
+        return Intrinsics.areEqual(this.result, completedContinuation.result) && Intrinsics.areEqual(this.cancelHandler, completedContinuation.cancelHandler) && Intrinsics.areEqual(this.onCancellation, completedContinuation.onCancellation) && Intrinsics.areEqual(this.idempotentResume, completedContinuation.idempotentResume) && Intrinsics.areEqual(this.cancelCause, completedContinuation.cancelCause);
+    }
+
+    public final boolean getCancelled() {
+        return this.cancelCause != null;
+    }
+
+    public final int hashCode() {
+        Object obj = this.result;
+        int iHashCode = (obj == null ? 0 : obj.hashCode()) * 31;
+        CancelHandler cancelHandler = this.cancelHandler;
+        int iHashCode2 = (iHashCode + (cancelHandler == null ? 0 : cancelHandler.hashCode())) * 31;
+        Function3 function3 = this.onCancellation;
+        int iHashCode3 = (iHashCode2 + (function3 == null ? 0 : function3.hashCode())) * 31;
+        Object obj2 = this.idempotentResume;
+        int iHashCode4 = (iHashCode3 + (obj2 == null ? 0 : obj2.hashCode())) * 31;
+        Throwable th = this.cancelCause;
+        return iHashCode4 + (th != null ? th.hashCode() : 0);
+    }
+
+    public final void invokeHandlers(CancellableContinuationImpl cancellableContinuationImpl, Throwable th) {
+        CancelHandler cancelHandler = this.cancelHandler;
+        if (cancelHandler != null) {
+            cancellableContinuationImpl.callCancelHandler(cancelHandler, th);
+        }
+        Function3 function3 = this.onCancellation;
+        if (function3 != null) {
+            cancellableContinuationImpl.callOnCancellation(function3, th, this.result);
+        }
+    }
+
+    public String toString() {
+        return "CompletedContinuation(result=" + this.result + ", cancelHandler=" + this.cancelHandler + ", onCancellation=" + this.onCancellation + ", idempotentResume=" + this.idempotentResume + ", cancelCause=" + this.cancelCause + ")";
+    }
+
+    public CompletedContinuation(Object obj, CancelHandler cancelHandler, Function3 function3, Object obj2, Throwable th) {
+        this.result = obj;
+        this.cancelHandler = cancelHandler;
+        this.onCancellation = function3;
+        this.idempotentResume = obj2;
+        this.cancelCause = th;
+    }
+}

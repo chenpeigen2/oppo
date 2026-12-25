@@ -1,0 +1,17 @@
+package com.android.systemui.qs.tiles.impl.flashlight.ui.mapper;
+
+import com.android.systemui.flashlight.shared.model.FlashlightModel;
+import com.android.systemui.qs.tiles.base.shared.model.QSTileState;
+import kotlin.jvm.functions.Function1;
+
+/* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+/* loaded from: classes6.dex */
+public final /* synthetic */ class FlashlightTileMapper$$ExternalSyntheticLambda0 implements Function1 {
+    public /* synthetic */ FlashlightModel f$0;
+    public /* synthetic */ FlashlightTileMapper f$1;
+
+    @Override // kotlin.jvm.functions.Function1
+    public final Object invoke(Object obj) {
+        return FlashlightTileMapper.$r8$lambda$aAcrCRGdKSR3zOXWoNHU9dWyAYY(this.f$0, this.f$1, (QSTileState.Builder) obj);
+    }
+}

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minHeight="48dp">
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+        <include
+            android:layout_gravity="center"
+            android:id="@+id/ll_keyboard_shortcuts_item"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            layout="@layout/oplus_keyboard_shortcut_tablet_app_item"/>
+    </LinearLayout>
+    <View
+        android:id="@+id/divider_line"
+        android:background="@color/keyboard_shortcuts_divider_line_color"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/keyboard_shortcuts_divider_line_height"
+        android:layout_marginStart="@dimen/keyboard_shortcuts_divider_start_padding"
+        android:layout_marginEnd="@dimen/keyboard_shortcuts_divider_end_padding"/>
+</LinearLayout>

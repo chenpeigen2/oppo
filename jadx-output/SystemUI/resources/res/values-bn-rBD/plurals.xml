@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">%2$d-এর %1$d পেজ</item>
+        <item quantity="other">%2$d-এর %1$d পেজ</item>
+    </plurals>
+    <plurals name="flashback_support_app_unit">
+        <item quantity="one">%d টি অ্যাপ</item>
+        <item quantity="other">%d টি অ্যাপ</item>
+    </plurals>
+    <plurals name="keyguard_countdown_password_times">
+        <item quantity="one">%d সেকেন্ড পরে আবার চেষ্টা করুন</item>
+        <item quantity="other">%d সেকেন্ড পরে আবার চেষ্টা করুন</item>
+    </plurals>
+    <plurals name="keyguard_face_failed_attempts_countdown">
+        <item quantity="one">ফেস আনলক এখন ব্যবহার করা যাবে না। %d সেকেন্ডের মধ্যে আবার চেষ্টা করুন।</item>
+        <item quantity="other">ফেস আনলক এখন ব্যবহার করা যাবে না। %d সেকেন্ডের মধ্যে আবার চেষ্টা করুন।</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_failed_attempts_countdown">
+        <item quantity="one">ফিঙ্গারপ্রিন্ট অথবা ফেস আনলক এখন ব্যবহার করা যাবে না। %d সেকেন্ডের মধ্যে আবার চেষ্টা করুন।</item>
+        <item quantity="other">ফিঙ্গারপ্রিন্ট অথবা ফেস আনলক এখন ব্যবহার করা যাবে না। %d সেকেন্ডের মধ্যে আবার চেষ্টা করুন।</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_palm_failed_attempts_countdown">
+        <item quantity="one">আঙুলের ছাপ, চেহারা ও হাতের তালুর ছাপের মাধ্যমে আনলক নিষ্ক্রিয় করা হয়েছে। %d সেকেন্ড পর আবার চেষ্টা করুন।</item>
+        <item quantity="other">আঙুলের ছাপ, চেহারা ও হাতের তালুর ছাপের মাধ্যমে আনলক নিষ্ক্রিয় করা হয়েছে। %d সেকেন্ডের মধ্যে আবার চেষ্টা করুন।</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_failed_attempts_countdown">
+        <item quantity="one">ফিঙ্গারপ্রিন্ট আনলক এখন ব্যবহার করা যাবে না। %d সেকেন্ডের মধ্যে আবার চেষ্টা করুন।</item>
+        <item quantity="other">ফিঙ্গারপ্রিন্ট আনলক এখন ব্যবহার করা যাবে না। %d সেকেন্ডের মধ্যে আবার চেষ্টা করুন।</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_palm_failed_attempts_countdown">
+        <item quantity="one">আঙুলের ছাপ ও হাতের তালুর ছাপের মাধ্যমে আনলক নিষ্ক্রিয় করা হয়েছে। %d সেকেন্ড পর আবার চেষ্টা করুন।</item>
+        <item quantity="other">আঙুলের ছাপ ও হাতের তালুর ছাপের মাধ্যমে আনলক নিষ্ক্রিয় করা হয়েছে। %d সেকেন্ডের মধ্যে আবার চেষ্টা করুন।</item>
+    </plurals>
+    <plurals name="keyguard_olock_too_many_failed_attempts_countdown">
+        <item quantity="one">%d সেকেন্ড পর আবার চেষ্টা করুন</item>
+        <item quantity="other">%d সেকেন্ড পর আবার চেষ্টা করুন</item>
+    </plurals>
+    <plurals name="keyguard_password_failed_attempts_countdown">
+        <item quantity="one">ফোন লক করা আছে। %d সেকেন্ডের মধ্যে আবার চেষ্টা করুন।</item>
+        <item quantity="other">ফোন লক করা আছে। %d সেকেন্ডের মধ্যে আবার চেষ্টা করুন।</item>
+    </plurals>
+    <plurals name="new_notification_count">
+        <item quantity="one">%d টি নোটিফিকেশন</item>
+        <item quantity="other">%d টি নোটিফিকেশন</item>
+    </plurals>
+    <plurals name="notification_child_count">
+        <item quantity="one">%d টি নোটিফিকেশন</item>
+        <item quantity="other">%d টি নোটিফিকেশন</item>
+    </plurals>
+    <plurals name="notification_count_content">
+        <item quantity="one">সিস্টেম ক্লোন থেকে আপনার %1$d টি নতুন নোটিফিকেশন আছে। এটা দেখতে ক্লোনে সুইচ করুন।</item>
+        <item quantity="other">সিস্টেম ক্লোন থেকে আপনার %1$d টি নতুন নোটিফিকেশন আছে। সেগুলো দেখতে ক্লোনে সুইচ করুন।</item>
+    </plurals>
+    <plurals name="notification_count_content_from_main">
+        <item quantity="one">মূল সিস্টেম থেকে আপনার %1$d টি নতুন নোটিফিকেশন আছে। এটা দেখতে মূল সিস্টেমে সুইচ করুন।</item>
+        <item quantity="other">মূল সিস্টেম থেকে আপনার %1$d টি নতুন নোটিফিকেশন আছে। সেগুলো দেখতে মূল সিস্টেমে সুইচ করুন।</item>
+    </plurals>
+    <plurals name="notification_hidden_content">
+        <item quantity="one">%d টি নোটিফিকেশন</item>
+        <item quantity="other">%d টি নোটিফিকেশন</item>
+    </plurals>
+    <plurals name="oplus_qs_more_button_fgs_adaptation">
+        <item quantity="one">%d টি সক্রিয় সেবা</item>
+        <item quantity="other">%d টি সক্রিয় সেবা</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_notify_des">
+        <item quantity="one">আপনার ডিভাইসটি %d সেকেন্ডের মধ্যে সুপার পাওয়ার সেভিং মোডে প্রবেশ করবে। শুধুমাত্র কয়েকটি অ্যাপ ব্যবহার করা যাবে এবং আপনি ম্যানুয়ালি মোড থেকে প্রস্থান করতে পারবেন না। ডিভাইসটি ২%% চার্জ হওয়ার পর এটি স্বয়ংক্রিয়ভাবে বন্ধ হয়ে যাবে।</item>
+        <item quantity="other">আপনার ডিভাইসটি %d সেকেন্ডের মধ্যে সুপার পাওয়ার সেভিং মোডে প্রবেশ করবে। শুধুমাত্র কয়েকটি অ্যাপ ব্যবহার করা যাবে এবং আপনি ম্যানুয়ালি মোড থেকে প্রস্থান করতে পারবেন না। ডিভাইসটি ২%% চার্জ হওয়ার পর এটি স্বয়ংক্রিয়ভাবে বন্ধ হয়ে যাবে।</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_unlock_des">
+        <item quantity="one">আপনার ডিভাইসটি %d সেকেন্ডের মধ্যে সুপার পাওয়ার সেভিং মোডে প্রবেশ করবে। শুধুমাত্র কয়েকটি অ্যাপ ব্যবহার করা যাবে এবং আপনি ম্যানুয়ালি মোড থেকে প্রস্থান করতে পারবেন না। ডিভাইসটি ২%% চার্জ হওয়ার পর এটি স্বয়ংক্রিয়ভাবে বন্ধ হয়ে যাবে।</item>
+        <item quantity="other">আপনার ডিভাইসটি %d সেকেন্ডের মধ্যে সুপার পাওয়ার সেভিং মোডে প্রবেশ করবে। শুধুমাত্র কয়েকটি অ্যাপ ব্যবহার করা যাবে এবং আপনি ম্যানুয়ালি মোড থেকে প্রস্থান করতে পারবেন না। ডিভাইসটি ২%% চার্জ হওয়ার পর এটি স্বয়ংক্রিয়ভাবে বন্ধ হয়ে যাবে।</item>
+    </plurals>
+    <plurals name="qs_detail_hotspot_ap_device">
+        <item quantity="one">%s টি ডিভাইস সংযুক্ত করা হয়েছে</item>
+        <item quantity="other">%s টি ডিভাইস সংযুক্ত করা হয়েছে</item>
+    </plurals>
+    <plurals name="qs_hotspot_secondary_label_platform_devices">
+        <item quantity="one">%d টি ডিভাইস</item>
+        <item quantity="other">%d টি ডিভাইস</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d নতুন নোটিফিকেশন</item>
+        <item quantity="other">%d নতুন নোটিফিকেশন</item>
+    </plurals>
+</resources>

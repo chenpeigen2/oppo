@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="one">%d روز قبل</item>
+        <item quantity="other">%d روز قبل</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="one">%d دقیقه قبل</item>
+        <item quantity="other">%d دقیقه قبل</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="one">%d سال قبل</item>
+        <item quantity="other">%d سال قبل</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">صفحه %1$d از %2$d</item>
+        <item quantity="other">صفحه %1$d از %2$d</item>
+    </plurals>
+    <plurals name="flashback_support_app_unit">
+        <item quantity="one">%d برنامک</item>
+        <item quantity="other">%d برنامک</item>
+    </plurals>
+    <plurals name="keyguard_countdown_password_times">
+        <item quantity="one">بعد از %d ثانيه دوباره امتحان کنيد</item>
+        <item quantity="other">بعد از %d ثانيه دوباره امتحان کنيد</item>
+    </plurals>
+    <plurals name="keyguard_face_failed_attempts_countdown">
+        <item quantity="one">بازکردن قفل با چهره در حال حاضر قابل‌استفاده نیست. بعد از %d ثانيه دوباره امتحان کنيد.</item>
+        <item quantity="other">بازکردن قفل با چهره در حال حاضر قابل‌استفاده نیست. بعد از %d ثانيه دوباره امتحان کنيد.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_failed_attempts_countdown">
+        <item quantity="one">بازگشایی قفل با چهره یا اثر انگشت در حال حاضر قابل‌استفاده نیست. بعد از %d ثانيه دوباره امتحان کنيد.</item>
+        <item quantity="other">بازگشایی قفل با چهره یا اثر انگشت در حال حاضر قابل‌استفاده نیست. بعد از %d ثانيه دوباره امتحان کنيد.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_failed_attempts_countdown">
+        <item quantity="one">بازکردن قفل با اثر انگشت در حال حاضر قابل‌استفاده نیست. بعد از %d ثانيه دوباره امتحان کنيد.</item>
+        <item quantity="other">بازکردن قفل با اثر انگشت در حال حاضر قابل‌استفاده نیست. بعد از %d ثانيه دوباره امتحان کنيد.</item>
+    </plurals>
+    <plurals name="keyguard_olock_too_many_failed_attempts_countdown">
+        <item quantity="one">بعد از %d ثانیه دوباره امتحان کنید</item>
+        <item quantity="other">بعد از %d ثانیه دوباره امتحان کنید</item>
+    </plurals>
+    <plurals name="keyguard_password_failed_attempts_countdown">
+        <item quantity="one">تلفن قفل است. بعد از %d ثانيه دوباره امتحان کنيد.</item>
+        <item quantity="other">تلفن قفل است. بعد از %d ثانيه دوباره امتحان کنيد.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d اعلان جدید</item>
+        <item quantity="other">%d اعلان جدید</item>
+    </plurals>
+    <plurals name="new_notification_count">
+        <item quantity="one">%d اعلان</item>
+        <item quantity="other">%d اعلان</item>
+    </plurals>
+    <plurals name="notification_child_count">
+        <item quantity="one">%d اعلان</item>
+        <item quantity="other">%d اعلان</item>
+    </plurals>
+    <plurals name="notification_count_content">
+        <item quantity="one">%1$d اعلان جدید از همسان سیستم دارید. برای مشاهده اعلان، به همسان بروید.</item>
+        <item quantity="other">%1$d اعلان جدید از همسان سیستم دارید. برای مشاهده اعلان‌ها، به همسان بروید.</item>
+    </plurals>
+    <plurals name="notification_count_content_from_main">
+        <item quantity="one">%1$d اعلان جدید از سیستم اصلی دارید. برای مشاهده اعلان، به سیستم اصلی بروید.</item>
+        <item quantity="other">%1$d اعلان جدید از سیستم اصلی دارید. برای مشاهده اعلان‌ها، به سیستم اصلی بروید.</item>
+    </plurals>
+    <plurals name="notification_hidden_content">
+        <item quantity="one">%d اعلان</item>
+        <item quantity="other">%d اعلان</item>
+    </plurals>
+    <plurals name="oplus_qs_more_button_fgs_adaptation">
+        <item quantity="one">%d سرویس فعال</item>
+        <item quantity="other">%d سرویس فعال</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_notify_des">
+        <item quantity="one">دستگاه شما بعد از %d ثانیه وارد حالت «فوق‌العاده صرفه‌جویی باتری» خواهد شد. فقط از چند برنامه می‌توان استفاده کرد و نمی‌توانید به صورت دستی از این حالت خارج شوید. پس از شارژ دستگاه تا ۲٪، به صورت خودکار از آن خارج خواهید شد.</item>
+        <item quantity="other">دستگاه شما بعد از %d ثانیه وارد حالت «فوق‌العاده صرفه‌جویی باتری» خواهد شد. فقط از چند برنامه می‌توان استفاده کرد و نمی‌توانید به صورت دستی از این حالت خارج شوید. پس از شارژ دستگاه تا ۲٪، به صورت خودکار از آن خارج خواهید شد.</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_unlock_des">
+        <item quantity="one">دستگاه شما بعد از %d ثانیه وارد حالت «فوق‌العاده صرفه‌جویی باتری» خواهد شد. فقط از چند برنامه می‌توان استفاده کرد و نمی‌توانید به صورت دستی از این حالت خارج شوید. پس از شارژ دستگاه تا ۲%%، به صورت خودکار از آن خارج خواهید شد.</item>
+        <item quantity="other">دستگاه شما بعد از %d ثانیه وارد حالت «فوق‌العاده صرفه‌جویی باتری» خواهد شد. فقط از چند برنامه می‌توان استفاده کرد و نمی‌توانید به صورت دستی از این حالت خارج شوید. پس از شارژ دستگاه تا ۲%%، به صورت خودکار از آن خارج خواهید شد.</item>
+    </plurals>
+    <plurals name="qs_detail_hotspot_ap_device">
+        <item quantity="one">%s دستگاه متصل شد</item>
+        <item quantity="other">%s دستگاه متصل شد</item>
+    </plurals>
+    <plurals name="qs_hotspot_secondary_label_platform_devices">
+        <item quantity="one">%d دستگاه</item>
+        <item quantity="other">%d دستگاه</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d اعلان‌ جدید</item>
+        <item quantity="other">%d اعلان‌ جدید</item>
+    </plurals>
+</resources>

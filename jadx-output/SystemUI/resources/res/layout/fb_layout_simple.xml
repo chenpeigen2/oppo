@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.flashback.view.widget.FlashViewsLinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/recycler_item_background"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <RelativeLayout
+        android:id="@+id/view_background"
+        android:layout_width="@dimen/flash_item_width"
+        android:layout_height="52dp">
+        <com.oplus.flashback.view.widget.FlashViewsTopIcon
+            android:id="@+id/iv_top_icon"
+            android:background="@drawable/move_top_icon"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"/>
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cv_small"
+            android:layout_width="@dimen/flash_item_icon_size"
+            android:layout_height="@dimen/flash_item_icon_size"
+            android:layout_marginTop="11dp"
+            android:layout_marginBottom="11dp"
+            android:layout_marginStart="@dimen/flash_item_icon_margin_edge"
+            android:layout_marginEnd="@dimen/flash_item_icon_margin_text"
+            app:cardBackgroundColor="@color/transparent"
+            app:cardCornerRadius="8dp"
+            app:cardElevation="0dp">
+            <ImageView
+                android:id="@+id/iv_small"
+                android:background="@color/transparent"
+                android:layout_width="@dimen/flash_item_icon_size"
+                android:layout_height="@dimen/flash_item_icon_size"
+                android:scaleType="fitXY"/>
+        </androidx.cardview.widget.CardView>
+        <com.oplus.flashback.view.widget.MarqueeTextView
+            android:textSize="@dimen/flash_item_primary_text_size"
+            android:id="@+id/tv_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/title"
+            android:fontFamily="sans-serif-medium"
+            android:layout_marginEnd="@dimen/flash_item_primary_text_margin_end"
+            android:layout_toEndOf="@+id/cv_small"
+            app:textColor="@color/flash_view_primary_text_color"/>
+    </RelativeLayout>
+</com.oplus.flashback.view.widget.FlashViewsLinearLayout>

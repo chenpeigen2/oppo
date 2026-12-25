@@ -1,0 +1,93 @@
+package androidx.core.view.insets;
+
+import android.graphics.Color;
+import android.graphics.drawable.GradientDrawable;
+import android.view.animation.PathInterpolator;
+import okio.Path$$ExternalSyntheticBUOutline0;
+
+/* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+/* loaded from: classes5.dex */
+public final class GradientProtection extends Protection {
+    public static final float[] ALPHAS;
+    public int mColor;
+    public final int[] mColors;
+    public final GradientDrawable mDrawable;
+    public boolean mHasColor;
+    public float mScale;
+
+    static {
+        float[] fArr = new float[100];
+        ALPHAS = fArr;
+        PathInterpolator pathInterpolator = new PathInterpolator(0.42f, 0.0f, 0.58f, 1.0f);
+        int length = fArr.length - 1;
+        for (int i = length; i >= 0; i--) {
+            ALPHAS[i] = pathInterpolator.getInterpolation((length - i) / length);
+        }
+    }
+
+    public GradientProtection(int i, int i2) {
+        super(i);
+        GradientDrawable gradientDrawable = new GradientDrawable();
+        this.mDrawable = gradientDrawable;
+        this.mColors = new int[100];
+        this.mColor = 0;
+        this.mScale = 1.2f;
+        if (i == 1) {
+            gradientDrawable.setOrientation(GradientDrawable.Orientation.LEFT_RIGHT);
+        } else if (i == 2) {
+            gradientDrawable.setOrientation(GradientDrawable.Orientation.TOP_BOTTOM);
+        } else if (i == 4) {
+            gradientDrawable.setOrientation(GradientDrawable.Orientation.RIGHT_LEFT);
+        } else if (i == 8) {
+            gradientDrawable.setOrientation(GradientDrawable.Orientation.BOTTOM_TOP);
+        }
+        setColor(i2);
+    }
+
+    private void setColorInner(int i) {
+        if (this.mColor != i) {
+            this.mColor = i;
+            int[] iArr = this.mColors;
+            for (int length = iArr.length - 1; length >= 0; length--) {
+                iArr[length] = Color.argb((int) (ALPHAS[length] * Color.alpha(i)), Color.red(i), Color.green(i), Color.blue(i));
+            }
+            this.mDrawable.setColors(iArr);
+            setDrawable(this.mDrawable);
+        }
+    }
+
+    @Override // androidx.core.view.insets.Protection
+    public final void dispatchColorHint(int i) {
+        if (this.mHasColor) {
+            return;
+        }
+        setColorInner(i);
+    }
+
+    public int getColor() {
+        return this.mColor;
+    }
+
+    public float getScale() {
+        return this.mScale;
+    }
+
+    @Override // androidx.core.view.insets.Protection
+    public final int getThickness(int i) {
+        return (int) (this.mScale * i);
+    }
+
+    public void setColor(int i) {
+        this.mHasColor = true;
+        setColorInner(i);
+    }
+
+    public void setScale(float f) {
+        if (f < 0.0f) {
+            Path$$ExternalSyntheticBUOutline0.m("Scale must not be negative.");
+        } else {
+            this.mScale = f;
+            updateLayout();
+        }
+    }
+}

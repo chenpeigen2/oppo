@@ -1,0 +1,154 @@
+[
+  {
+    "spec": "wifi",
+    "defaultSize": [2, 1]
+  },
+  {
+    "spec": "bt",
+    "defaultSize": [2, 1]
+  },
+  {
+    "spec": "innerFake_media",
+    "defaultSize": [2, 2],
+    "supportSizes": [[2, 2], [4, 2]]
+  },
+  {
+    "spec": "innerFake_brightness_volume",
+    "defaultSize": [2, 2],
+    "supportSizes": [[2, 2]]
+  },
+  {
+    "spec": "cell",
+    "defaultSize": [2, 1]
+  },
+  {
+    "spec": "dnd",
+    "defaultSize": [2, 1]
+  },
+  {
+    "spec": "ringermode",
+    "defaultSize": [2, 1]
+  },
+  {
+    "spec": "flashlight"
+  },
+  {
+    "spec": "location"
+  },
+  {
+    "spec": "airplane"
+  },
+  {
+    "spec": "controls"
+  },
+  {
+    "spec": "wallet"
+  },
+  {
+    "spec": "rotation"
+  },
+  {
+    "spec": "vibration"
+  },
+  {
+    "spec": "darkmode"
+  },
+  {
+    "spec": "screenshot"
+  },
+  {
+    "spec": "screenrecord"
+  },
+  {
+    "spec": "hotspot"
+  },
+  {
+    "spec": "calculator"
+  },
+  {
+    "spec": "nfc"
+  },
+  {
+    "spec": "lockscreen"
+  },
+  {
+    "spec": "qr_code_scanner"
+  },
+  {
+    "spec": "multisystem"
+  },
+  {
+    "spec": "innerFake_device",
+    "defaultSize": [2, 1],
+    "supportSizes": [[4, 1], [2, 1]]
+  },
+  {
+    "spec": "superpowersave"
+  },
+  {
+    "spec": "clear"
+  },
+  {
+    "spec": "smallscreen"
+  },
+  {
+    "spec": "nodisturb"
+  },
+  {
+    "spec": "envelope"
+  },
+  {
+    "spec": "googlenow"
+  },
+  {
+    "spec": "work"
+  },
+  {
+    "spec": "alipay"
+  },
+  {
+    "spec": "weixinpay"
+  },
+  {
+    "spec": "weixinscan"
+  },
+  {
+    "spec": "aliscan"
+  },
+  {
+    "spec": "cameratoggle"
+  },
+  {
+    "spec": "mictoggle"
+  },
+  {
+    "spec": "lris"
+  },
+  {
+    "spec": "osie"
+  },
+  {
+    "spec": "autoscreentemperature"
+  },
+  {
+    "spec": "inputmethod"
+  },
+  {
+    "spec": "shutdown"
+  },
+  {
+    "spec": "otg"
+  },
+  {
+    "spec": "breathinglight"
+  },
+  {
+    "spec": "battery"
+  },
+  {
+    "spec": "bedtime"
+  },
+  {
+    "spec": "notes"
+  }
+]

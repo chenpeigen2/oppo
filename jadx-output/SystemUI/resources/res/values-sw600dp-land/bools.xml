@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="force_config_use_split_notification_shade">false</bool>
+    <bool name="force_small_clock_on_lockscreen">false</bool>
+    <bool name="suc_footer_bar_button_align_end">true</bool>
+    <bool name="volume_dialog_ringer_drawer_should_open_to_the_side">false</bool>
+</resources>

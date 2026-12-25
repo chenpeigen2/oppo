@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_gravity="center_horizontal"
+    android:id="@+id/clock_root_view"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <com.oplus.systemui.aod.aodclock.off.clock.DialClockView
+        android:layout_gravity="center_horizontal"
+        android:id="@+id/aod_analog_clock_view"
+        android:layout_width="190dp"
+        android:layout_height="190dp"/>
+    <com.oplus.systemui.aod.aodclock.off.clock.DefaultClockView
+        android:layout_gravity="center_horizontal"
+        android:id="@+id/aod_default_clock_view"
+        android:visibility="gone"
+        android:layout_width="190dp"
+        android:layout_height="190dp"/>
+</FrameLayout>

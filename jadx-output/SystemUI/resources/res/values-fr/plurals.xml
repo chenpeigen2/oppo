@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="one">Il y a %d jour</item>
+        <item quantity="many">Il y a %d jours</item>
+        <item quantity="other">Il y a %d jours</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="one">Il y a %d min</item>
+        <item quantity="many">Il y a %d min</item>
+        <item quantity="other">Il y a %d min</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="one">Il y a %d an</item>
+        <item quantity="many">Il y a %d ans</item>
+        <item quantity="other">Il y a %d ans</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Page %1$d sur %2$d</item>
+        <item quantity="many">Page %1$d sur %2$d</item>
+        <item quantity="other">Page %1$d sur %2$d</item>
+    </plurals>
+    <plurals name="flashback_support_app_unit">
+        <item quantity="one">%d appli</item>
+        <item quantity="many">%d applis</item>
+        <item quantity="other">%d applis</item>
+    </plurals>
+    <plurals name="keyguard_countdown_password_times">
+        <item quantity="one">Réessayez dans %d seconde</item>
+        <item quantity="many">Réessayez dans %d secondes.</item>
+        <item quantity="other">Réessayez dans %d secondes.</item>
+    </plurals>
+    <plurals name="keyguard_face_failed_attempts_countdown">
+        <item quantity="one">Le déverrouillage par reconnaissance faciale ne peut pas être utilisé maintenant. Réessayez dans %d seconde.</item>
+        <item quantity="many">Le déverrouillage par reconnaissance faciale ne peut pas être utilisé maintenant. Réessayez dans %d secondes.</item>
+        <item quantity="other">Le déverrouillage par reconnaissance faciale ne peut pas être utilisé maintenant. Réessayez dans %d secondes.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_failed_attempts_countdown">
+        <item quantity="one">Le déverrouillage par empreinte digitale ou par reconnaissance faciale ne peut pas être utilisé maintenant. Réessayez dans %d seconde.</item>
+        <item quantity="many">Le déverrouillage par empreinte digitale ou par reconnaissance faciale ne peut pas être utilisé maintenant. Réessayez dans %d secondes.</item>
+        <item quantity="other">Le déverrouillage par empreinte digitale ou par reconnaissance faciale ne peut pas être utilisé maintenant. Réessayez dans %d secondes.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_palm_failed_attempts_countdown">
+        <item quantity="one">Déverrouillage par empreinte digitale, reconnaissance faciale et empreinte palmaire désactivé. Réessayez dans %d seconde.</item>
+        <item quantity="many">Déverrouillage par empreinte digitale, reconnaissance faciale et empreinte palmaire désactivé. Réessayez dans %d secondes.</item>
+        <item quantity="other">Déverrouillage par empreinte digitale, reconnaissance faciale et empreinte palmaire désactivé. Réessayez dans %d secondes.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_failed_attempts_countdown">
+        <item quantity="one">Le déverrouillage par empreinte digitale ne peut pas être utilisé maintenant. Réessayez dans %d seconde.</item>
+        <item quantity="many">Le déverrouillage par empreinte digitale ne peut pas être utilisé maintenant. Réessayez dans %d secondes.</item>
+        <item quantity="other">Le déverrouillage par empreinte digitale ne peut pas être utilisé maintenant. Réessayez dans %d secondes.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_palm_failed_attempts_countdown">
+        <item quantity="one">Déverrouillage par empreinte digitale et empreinte palmaire désactivé. Réessayez dans %d seconde.</item>
+        <item quantity="many">Déverrouillage par empreinte digitale et empreinte palmaire désactivé. Réessayez dans %d secondes.</item>
+        <item quantity="other">Déverrouillage par empreinte digitale et empreinte palmaire désactivé. Réessayez dans %d secondes.</item>
+    </plurals>
+    <plurals name="keyguard_olock_too_many_failed_attempts_countdown">
+        <item quantity="one">Réessayez dans %d seconde</item>
+        <item quantity="many">Réessayez dans %d secondes</item>
+        <item quantity="other">Réessayez dans %d secondes</item>
+    </plurals>
+    <plurals name="keyguard_password_failed_attempts_countdown">
+        <item quantity="one">Téléphone verrouillé. Réessayez dans %d seconde.</item>
+        <item quantity="many">Téléphone verrouillé. Réessayez dans %d secondes.</item>
+        <item quantity="other">Téléphone verrouillé. Réessayez dans %d secondes.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d nouvelle notification</item>
+        <item quantity="other">%d nouvelles notifications</item>
+    </plurals>
+    <plurals name="new_notification_count">
+        <item quantity="one">%d notification</item>
+        <item quantity="many">%d notifications</item>
+        <item quantity="other">%d notifications</item>
+    </plurals>
+    <plurals name="notification_child_count">
+        <item quantity="one">%d notification</item>
+        <item quantity="many">%d notifications</item>
+        <item quantity="other">%d notifications</item>
+    </plurals>
+    <plurals name="notification_count_content">
+        <item quantity="one">Vous avez %1$d nouvelle notification du système clone. Basculez vers le clone pour l&apos;afficher.</item>
+        <item quantity="many">Vous avez %1$d nouvelles notifications du système clone. Basculez vers le clone pour les afficher.</item>
+        <item quantity="other">Vous avez %1$d nouvelles notifications du système clone. Basculez vers le clone pour les afficher.</item>
+    </plurals>
+    <plurals name="notification_count_content_from_main">
+        <item quantity="one">Vous avez %1$d nouvelle notification du système principal. Basculez vers le système principal pour l&apos;afficher.</item>
+        <item quantity="many">Vous avez %1$d nouvelles notifications du système principal. Basculez vers le système principal pour les afficher.</item>
+        <item quantity="other">Vous avez %1$d nouvelles notifications du système principal. Basculez vers le système principal pour les afficher.</item>
+    </plurals>
+    <plurals name="notification_hidden_content">
+        <item quantity="one">%d notification</item>
+        <item quantity="many">%d notifications</item>
+        <item quantity="other">%d notifications</item>
+    </plurals>
+    <plurals name="oplus_qs_more_button_fgs_adaptation">
+        <item quantity="one">%d service actif</item>
+        <item quantity="many">%d services actifs</item>
+        <item quantity="other">%d services actifs</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_notify_des">
+        <item quantity="one">Votre appareil passera en mode Super économie d&apos;énergie dans %d seconde. Seules certaines applis peuvent être utilisées et vous ne pouvez pas quitter manuellement le mode. Il sera désactivé automatiquement dès que l&apos;appareil sera chargé à 2 %%.</item>
+        <item quantity="many">Votre appareil passera en mode Super économie d&apos;énergie dans %d secondes. Seules certaines applis peuvent être utilisées et vous ne pouvez pas quitter manuellement le mode. Il sera désactivé automatiquement dès que l&apos;appareil sera chargé à 2 %%.</item>
+        <item quantity="other">Votre appareil passera en mode Super économie d&apos;énergie dans %d secondes. Seules certaines applis peuvent être utilisées et vous ne pouvez pas quitter manuellement le mode. Il sera désactivé automatiquement dès que l&apos;appareil sera chargé à 2 %%.</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_unlock_des">
+        <item quantity="one">Votre appareil passera en mode Super économie d&apos;énergie dans %d seconde. Seules certaines applis peuvent être utilisées et vous ne pouvez pas quitter manuellement le mode. Il sera désactivé automatiquement dès que l&apos;appareil sera chargé à 2 %%.</item>
+        <item quantity="many">Votre appareil passera en mode Super économie d&apos;énergie dans %d secondes. Seules certaines applis peuvent être utilisées et vous ne pouvez pas quitter manuellement le mode. Il sera désactivé automatiquement dès que l&apos;appareil sera chargé à 2 %%.</item>
+        <item quantity="other">Votre appareil passera en mode Super économie d&apos;énergie dans %d secondes. Seules certaines applis peuvent être utilisées et vous ne pouvez pas quitter manuellement le mode. Il sera désactivé automatiquement dès que l&apos;appareil sera chargé à 2 %%.</item>
+    </plurals>
+    <plurals name="qs_detail_hotspot_ap_device">
+        <item quantity="one">%s appareil connecté</item>
+        <item quantity="many">%s appareils connectés</item>
+        <item quantity="other">%s appareils connectés</item>
+    </plurals>
+    <plurals name="qs_hotspot_secondary_label_platform_devices">
+        <item quantity="one">%d appareil</item>
+        <item quantity="many">%d appareils</item>
+        <item quantity="other">%d appareils</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d nouvelle notification</item>
+        <item quantity="many">%d nouvelles notifications</item>
+        <item quantity="other">%d nouvelles notifications</item>
+    </plurals>
+</resources>

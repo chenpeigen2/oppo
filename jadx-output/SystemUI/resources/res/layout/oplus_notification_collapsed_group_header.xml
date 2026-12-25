@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/oplus_notification_collapsed_group_header"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <FrameLayout
+        android:layout_gravity="start|center_vertical"
+        android:id="@+id/icon_container"
+        android:layout_width="@dimen/notification_group_collapsed_icon_container_size"
+        android:layout_height="@dimen/notification_group_collapsed_icon_container_size"
+        android:layout_marginStart="@dimen/notification_group_collapsed_icon_circle_start">
+        <com.oplus.systemui.notification.row.oplusgroup.OplusGroupNotificationRowIconView
+            android:layout_gravity="center"
+            android:id="@+id/icon"
+            android:background="@android:drawable/pointer_horizontal_double_arrow_icon"
+            android:layout_width="@dimen/notification_group_collapsed_icon_size"
+            android:layout_height="@dimen/notification_group_collapsed_icon_size"
+            android:maxDrawableWidth="@dimen/notification_group_collapsed_icon_size"
+            android:maxDrawableHeight="@dimen/notification_group_collapsed_icon_size"/>
+        <include
+            android:layout_gravity="end|top"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            layout="@layout/oplus_notification_collapsed_expand_button_number"/>
+    </FrameLayout>
+</FrameLayout>

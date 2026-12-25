@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/customized_view"
+    android:background="@drawable/oplus_biometric_prompt_vertical_list_content_view_background"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="24dp"
+    android:paddingVertical="16dp">
+    <TextView
+        android:textSize="14dp"
+        android:textColor="?attr/couiColorLabelSecondary"
+        android:id="@+id/customized_view_description"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="OPlusSans 3.5"/>
+</LinearLayout>

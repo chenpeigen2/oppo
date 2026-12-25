@@ -1,0 +1,36 @@
+package androidx.compose.animation;
+
+import androidx.compose.ui.Modifier;
+import androidx.compose.ui.layout.IntrinsicMeasurable;
+import androidx.compose.ui.layout.IntrinsicMeasureScope;
+import androidx.compose.ui.layout.Measurable;
+import androidx.compose.ui.layout.MeasureResult;
+import androidx.compose.ui.layout.MeasureScope;
+import androidx.compose.ui.node.LayoutModifierNode;
+
+/* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+/* loaded from: classes3.dex */
+public abstract class LayoutModifierNodeWithPassThroughIntrinsics extends Modifier.Node implements LayoutModifierNode {
+    @Override // androidx.compose.ui.node.LayoutModifierNode
+    public int maxIntrinsicHeight(IntrinsicMeasureScope intrinsicMeasureScope, IntrinsicMeasurable intrinsicMeasurable, int i) {
+        return intrinsicMeasurable.maxIntrinsicHeight(i);
+    }
+
+    @Override // androidx.compose.ui.node.LayoutModifierNode
+    public int maxIntrinsicWidth(IntrinsicMeasureScope intrinsicMeasureScope, IntrinsicMeasurable intrinsicMeasurable, int i) {
+        return intrinsicMeasurable.maxIntrinsicWidth(i);
+    }
+
+    /* renamed from: measure-3p2s80s */
+    public abstract /* synthetic */ MeasureResult mo50measure3p2s80s(MeasureScope measureScope, Measurable measurable, long j);
+
+    @Override // androidx.compose.ui.node.LayoutModifierNode
+    public int minIntrinsicHeight(IntrinsicMeasureScope intrinsicMeasureScope, IntrinsicMeasurable intrinsicMeasurable, int i) {
+        return intrinsicMeasurable.minIntrinsicHeight(i);
+    }
+
+    @Override // androidx.compose.ui.node.LayoutModifierNode
+    public int minIntrinsicWidth(IntrinsicMeasureScope intrinsicMeasureScope, IntrinsicMeasurable intrinsicMeasurable, int i) {
+        return intrinsicMeasurable.minIntrinsicWidth(i);
+    }
+}

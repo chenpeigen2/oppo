@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dual_shade_educational_tooltip_notifs">Märguannete avamiseks pühkige paremast ülanurgast alla</string>
+    <string name="dual_shade_educational_tooltip_qs">Kiirseadete avamiseks pühkige vasakust ülanurgast alla</string>
+</resources>

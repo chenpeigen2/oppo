@@ -1,0 +1,52 @@
+package com.android.systemui.mediaprojection.data.repository;
+
+import android.view.ContentRecordingSession;
+import android.view.Display;
+import kotlin.ResultKt;
+import kotlin.Unit;
+import kotlin.coroutines.Continuation;
+import kotlin.coroutines.intrinsics.IntrinsicsKt__IntrinsicsKt;
+import kotlin.coroutines.jvm.internal.SuspendLambda;
+import kotlin.jvm.functions.Function2;
+import kotlinx.coroutines.CoroutineScope;
+import okio.Path$$ExternalSyntheticBUOutline0;
+
+/* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+/* loaded from: classes6.dex */
+final class MediaProjectionManagerRepository$stateForSession$hostDeviceName$1 extends SuspendLambda implements Function2 {
+    final /* synthetic */ ContentRecordingSession $session;
+    int label;
+    final /* synthetic */ MediaProjectionManagerRepository this$0;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public MediaProjectionManagerRepository$stateForSession$hostDeviceName$1(MediaProjectionManagerRepository mediaProjectionManagerRepository, ContentRecordingSession contentRecordingSession, Continuation continuation) {
+        super(2, continuation);
+        this.this$0 = mediaProjectionManagerRepository;
+        this.$session = contentRecordingSession;
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Continuation create(Object obj, Continuation continuation) {
+        return new MediaProjectionManagerRepository$stateForSession$hostDeviceName$1(this.this$0, this.$session, continuation);
+    }
+
+    @Override // kotlin.jvm.functions.Function2
+    public final Object invoke(Object obj, Object obj2) {
+        return ((MediaProjectionManagerRepository$stateForSession$hostDeviceName$1) create((CoroutineScope) obj, (Continuation) obj2)).invokeSuspend(Unit.INSTANCE);
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Object invokeSuspend(Object obj) {
+        IntrinsicsKt__IntrinsicsKt.getCOROUTINE_SUSPENDED();
+        if (this.label != 0) {
+            Path$$ExternalSyntheticBUOutline0.m$1("call to 'resume' before 'invoke' with coroutine");
+            return null;
+        }
+        ResultKt.throwOnFailure(obj);
+        Display display = this.this$0.displayManager.getDisplay(this.$session.getVirtualDisplayId());
+        if (display != null) {
+            return display.getName();
+        }
+        return null;
+    }
+}

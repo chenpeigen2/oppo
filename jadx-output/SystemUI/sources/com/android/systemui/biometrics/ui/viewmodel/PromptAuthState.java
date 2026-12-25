@@ -1,0 +1,74 @@
+package com.android.systemui.biometrics.ui.viewmodel;
+
+import androidx.compose.animation.ChangeSize$$ExternalSyntheticOutline0;
+import com.android.systemui.biometrics.shared.model.BiometricModality;
+
+/* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+/* loaded from: classes6.dex */
+public final class PromptAuthState {
+    private final BiometricModality authenticatedModality;
+    public final long delay;
+    public final boolean isAuthenticated;
+    public final boolean needsUserConfirmation;
+    public boolean wasConfirmed;
+
+    public /* synthetic */ PromptAuthState(boolean z, BiometricModality biometricModality, boolean z2, int i) {
+        this(z, (i & 2) != 0 ? BiometricModality.None : biometricModality, (i & 4) != 0 ? false : z2, 0L);
+    }
+
+    public final PromptAuthState asExplicitlyConfirmed() {
+        PromptAuthState promptAuthState = new PromptAuthState(this.isAuthenticated, this.authenticatedModality, false, this.delay);
+        promptAuthState.wasConfirmed = true;
+        return promptAuthState;
+    }
+
+    public final BiometricModality component2() {
+        return this.authenticatedModality;
+    }
+
+    public final PromptAuthState copy(boolean z, BiometricModality biometricModality, boolean z2, long j) {
+        return new PromptAuthState(z, biometricModality, z2, j);
+    }
+
+    public boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof PromptAuthState)) {
+            return false;
+        }
+        PromptAuthState promptAuthState = (PromptAuthState) obj;
+        return this.isAuthenticated == promptAuthState.isAuthenticated && this.authenticatedModality == promptAuthState.authenticatedModality && this.needsUserConfirmation == promptAuthState.needsUserConfirmation && this.delay == promptAuthState.delay;
+    }
+
+    public final BiometricModality getAuthenticatedModality() {
+        return this.authenticatedModality;
+    }
+
+    public final long getDelay() {
+        return this.delay;
+    }
+
+    public final boolean getNeedsUserConfirmation() {
+        return this.needsUserConfirmation;
+    }
+
+    public final int hashCode() {
+        return Long.hashCode(this.delay) + ChangeSize$$ExternalSyntheticOutline0.m((this.authenticatedModality.hashCode() + (Boolean.hashCode(this.isAuthenticated) * 31)) * 31, 31, this.needsUserConfirmation);
+    }
+
+    public final boolean isAuthenticatedAndExplicitlyConfirmed() {
+        return this.isAuthenticated && this.wasConfirmed;
+    }
+
+    public String toString() {
+        return "PromptAuthState(isAuthenticated=" + this.isAuthenticated + ", authenticatedModality=" + this.authenticatedModality + ", needsUserConfirmation=" + this.needsUserConfirmation + ", delay=" + this.delay + ")";
+    }
+
+    public PromptAuthState(boolean z, BiometricModality biometricModality, boolean z2, long j) {
+        this.isAuthenticated = z;
+        this.authenticatedModality = biometricModality;
+        this.needsUserConfirmation = z2;
+        this.delay = j;
+    }
+}

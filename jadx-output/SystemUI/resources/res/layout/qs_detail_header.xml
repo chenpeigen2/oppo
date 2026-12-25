@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.keyguard.AlphaOptimizedLinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingTop="@dimen/qs_detail_header_padding_top"
+    android:paddingBottom="@dimen/qs_detail_header_padding_bottom"
+    android:clickable="false"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="@dimen/qs_detail_header_padding_horizontal"
+    android:paddingEnd="@dimen/qs_detail_header_padding_horizontal">
+    <TextView
+        android:textAppearance="?attr/couiTextHeadlineM"
+        android:textColor="?attr/couiColorLabelPrimary"
+        android:gravity="start|center_vertical"
+        android:id="@android:id/title"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/qs_detail_header_height"
+        android:singleLine="true"
+        android:includeFontPadding="false"
+        android:layout_weight="1"
+        android:fontFamily="OPlusSans 3.0"
+        android:textDirection="locale"
+        android:layout_marginStart="@dimen/qs_detail_header_tile_margin_start"
+        android:textFontWeight="500"/>
+    <ViewStub
+        android:id="@+id/detail_switch_stub"
+        android:layout="@layout/qs_detail_switch"
+        android:inflatedId="@+id/detail_switch"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+</com.android.keyguard.AlphaOptimizedLinearLayout>

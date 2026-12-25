@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.systemui.keyguard.wallpaper.pictorial.view.SpaceWidget xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <RelativeLayout
+        android:id="@+id/space_widget_layout"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/space_widget_container_height">
+        <androidx.viewpager2.widget.ViewPager2
+            android:layout_gravity="bottom"
+            android:id="@+id/widget_pager"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/space_widget_container_height"/>
+    </RelativeLayout>
+</com.oplus.systemui.keyguard.wallpaper.pictorial.view.SpaceWidget>

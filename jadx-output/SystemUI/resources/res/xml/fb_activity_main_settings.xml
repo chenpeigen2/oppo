@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="?attr/couiColorBackgroundWithCard"
+    android:title="@string/flashback_view_name">
+    <androidx.preference.Preference
+        android:layout="@layout/flashback_preference_header"
+        android:selectable="false"
+        app:allowDividerAbove="false"
+        app:allowDividerBelow="false"/>
+    <com.oplus.flashback.settings.utils.FlashBackTopTipsPreference
+        android:layout="@layout/flashback_setting_top_tips"
+        android:key="flashback_top_tips"
+        app:isPreferenceVisible="false"/>
+    <com.coui.appcompat.preference.COUIPreferenceCategory>
+        <com.oplus.flashback.settings.utils.FlashBackAnimationGuidePreference
+            android:selectable="false"
+            android:key="setting_flashback_guide_key"/>
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="setting_flashback_switch_key">
+        <com.coui.appcompat.preference.COUISwitchPreference
+            android:persistent="false"
+            android:key="flashback_toggle"
+            android:defaultValue="true"
+            app:allowDividerAbove="false"
+            app:allowDividerBelow="false"/>
+        <com.oplus.flashback.settings.utils.SettingJumpPreference
+            android:title="@string/flashback_support_app_title"
+            android:key="flashback_support_apps"
+            app:allowDividerAbove="false"
+            app:allowDividerBelow="false"
+            app:isPreferenceVisible="false"/>
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+</androidx.preference.PreferenceScreen>

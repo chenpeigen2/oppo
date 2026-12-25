@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.systemui.separate.OplusQSSimpleHeader xmlns:android="http://schemas.android.com/apk/res/android" xmlns:systemui="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/simple_qs_footer"
+    android:background="@null"
+    android:clickable="false"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:baselineAligned="false"
+    android:importantForAccessibility="yes"
+    android:accessibilityPaneTitle="@string/oplus_qs_content_description_notification_center">
+    <include
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/notification_center_header_height"
+        android:layout_marginTop="@dimen/notification_center_header_top_margin"
+        layout="@layout/oplus_qs_simple_fixed_fake_container"/>
+    <include
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/notification_center_header_height"
+        android:layout_marginTop="@dimen/notification_center_header_top_margin"
+        layout="@layout/oplus_qs_simple_fake_container"/>
+    <LinearLayout
+        android:orientation="vertical"
+        android:id="@+id/simple_qs_container"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/notification_center_header_top_margin">
+        <LinearLayout
+            android:orientation="vertical"
+            android:id="@+id/button_container_parent"
+            android:paddingTop="@dimen/notification_center_button_container_padding_top"
+            android:paddingBottom="@dimen/notification_center_button_container_padding_bottom"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/notification_center_button_container_margin_bottom">
+            <include layout="@layout/oplus_qs_simple_button_container"/>
+        </LinearLayout>
+        <LinearLayout
+            android:gravity="center_vertical"
+            android:orientation="vertical"
+            android:id="@+id/header_container"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/notification_center_header_height"
+            android:layout_marginBottom="@dimen/notification_center_header_margin_bottom"
+            android:paddingStart="@dimen/notification_center_header_padding"
+            android:paddingEnd="@dimen/notification_center_header_padding">
+            <include layout="@layout/quick_status_bar_expanded_header"/>
+        </LinearLayout>
+    </LinearLayout>
+</com.oplus.systemui.separate.OplusQSSimpleHeader>

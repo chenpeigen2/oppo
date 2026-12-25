@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">صفحہ %1$d از %2$d</item>
+        <item quantity="other">صفحہ %1$d از %2$d</item>
+    </plurals>
+    <plurals name="flashback_support_app_unit">
+        <item quantity="one">‫‏%d‬ ایپ</item>
+        <item quantity="other">‫‏%d‬ ایپس</item>
+    </plurals>
+    <plurals name="keyguard_countdown_password_times">
+        <item quantity="one">‫‏%d‬ سیکنڈ بعد دوبارہ کوشش کریں</item>
+        <item quantity="other">‫‏%d‬ سیکنڈز بعد دوبارہ کوشش کریں</item>
+    </plurals>
+    <plurals name="keyguard_face_failed_attempts_countdown">
+        <item quantity="one">چہرے سے غیر مقفل کرنا ابھی استعمال نہیں ہو سکتا۔ ‫‏%d‬ سیکنڈ بعد دوبارہ کوشش کریں۔</item>
+        <item quantity="other">چہرے سے غیر مقفل کرنا ابھی استعمال نہیں ہو سکتا۔ ‫‏%d‬ سیکنڈز بعد دوبارہ کوشش کریں۔</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_failed_attempts_countdown">
+        <item quantity="one">نشانِ انگلی یا چہرے سے غیر مقفل کرنا ابھی استعمال نہیں ہو سکتا۔ ‫‏%d‬ سیکنڈ بعد دوبارہ کوشش کریں۔</item>
+        <item quantity="other">نشانِ انگلی یا چہرے سے غیر مقفل کرنا ابھی استعمال نہیں ہو سکتا۔ ‫‏%d‬ سیکنڈز بعد دوبارہ کوشش کریں۔</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_failed_attempts_countdown">
+        <item quantity="one">نشانِ انگلی سے غیر مقفل کرنا ابھی استعمال نہیں ہو سکتا۔ ‫‏%d‬ سیکنڈ بعد دوبارہ کوشش کریں۔</item>
+        <item quantity="other">نشانِ انگلی سے غیر مقفل کرنا ابھی استعمال نہیں ہو سکتا۔ ‫‏%d‬ سیکنڈز بعد دوبارہ کوشش کریں۔</item>
+    </plurals>
+    <plurals name="keyguard_olock_too_many_failed_attempts_countdown">
+        <item quantity="one">‫‏%d سیکنڈ بعد دوبارہ کوشش کریں</item>
+        <item quantity="other">‫‏%d سیکنڈز بعد دوبارہ کوشش کریں</item>
+    </plurals>
+    <plurals name="keyguard_password_failed_attempts_countdown">
+        <item quantity="one">فون مقفل کر دیا گیا ہے۔ ‫‏%d‬ سیکنڈ بعد دوبارہ کوشش کریں۔</item>
+        <item quantity="other">فون مقفل کر دیا گیا ہے۔ ‫‏%d‬ سیکنڈز بعد دوبارہ کوشش کریں۔</item>
+    </plurals>
+    <plurals name="new_notification_count">
+        <item quantity="one">‫‏%d‬ اطلاع</item>
+        <item quantity="other">‫‏%d‬ اطلاعات</item>
+    </plurals>
+    <plurals name="notification_child_count">
+        <item quantity="one">‫‏%d‬ اطلاع</item>
+        <item quantity="other">‫‏%d‬ اطلاعات</item>
+    </plurals>
+    <plurals name="notification_count_content">
+        <item quantity="one">آپ کو سسٹم نقل سے %1$d نئی اطلاع ملی ہے۔ اسے دیکھنے کے لیے نقل پر سوئچ کریں۔</item>
+        <item quantity="other">آپ کو سسٹم نقل سے %1$d نئی اطلاعات ملی ہیں۔ انہیں دیکھنے کے لیے نقل پر سوئچ کریں۔</item>
+    </plurals>
+    <plurals name="notification_count_content_from_main">
+        <item quantity="one">آپ کو بنیادی سسٹم سے %1$d نئی اطلاع ملی ہے۔ اسے دیکھنے کے لیے بنیادی سسٹم پر سوئچ کریں۔</item>
+        <item quantity="other">آپ کو بنیادی سسٹم سے %1$d نئی اطلاعات ملی ہیں۔ انہیں دیکھنے کے لیے بنیادی سسٹم پر سوئچ کریں۔</item>
+    </plurals>
+    <plurals name="notification_hidden_content">
+        <item quantity="one">‫‏%d‬ اطلاع</item>
+        <item quantity="other">‫‏%d‬ اطلاعات</item>
+    </plurals>
+    <plurals name="oplus_qs_more_button_fgs_adaptation">
+        <item quantity="one">%d فعال سروس</item>
+        <item quantity="other">%d فعال سروسز</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_notify_des">
+        <item quantity="one">آپ کا ڈیوائس %d سیکنڈ میں سپر پاور سیونگ موڈ میں چلا جائے گا۔ صرف کئی ایپس استعمال کی جا سکتی ہیں، اور آپ مینوئل طریقے سے موڈ سے باہر نہیں نکل سکتے۔ ڈیوائس کے %%2 چارج ہونے کے بعد یہ خود بخود باہر ہو جائے گا۔</item>
+        <item quantity="other">آپ کا ڈیوائس %d سیکنڈ میں سپر پاور سیونگ موڈ میں چلا جائے گا۔ صرف کئی ایپس استعمال کی جا سکتی ہیں، اور آپ مینوئل طریقے سے موڈ سے باہر نہیں نکل سکتے۔ ڈیوائس کے %%2 چارج ہونے کے بعد یہ خود بخود باہر ہو جائے گا۔</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_unlock_des">
+        <item quantity="one">آپ کا ڈیوائس %d سیکنڈ میں سپر پاور سیونگ موڈ میں چلا جائے گا۔ صرف کئی ایپس استعمال کی جا سکتی ہیں، اور آپ مینوئل طریقے سے موڈ سے باہر نہیں نکل سکتے۔ ڈیوائس کے %%2 چارج ہونے کے بعد یہ خود بخود باہر ہو جائے گا۔</item>
+        <item quantity="other">آپ کا ڈیوائس %d سیکنڈ میں سپر پاور سیونگ موڈ میں چلا جائے گا۔ صرف کئی ایپس استعمال کی جا سکتی ہیں، اور آپ مینوئل طریقے سے موڈ سے باہر نہیں نکل سکتے۔ ڈیوائس کے %%2 چارج ہونے کے بعد یہ خود بخود باہر ہو جائے گا۔</item>
+    </plurals>
+    <plurals name="qs_detail_hotspot_ap_device">
+        <item quantity="one">‫‏%s‬ ڈیوائس منسلک ہے</item>
+        <item quantity="other">‫‏%s‬ ڈیوائسز منسلک ہیں</item>
+    </plurals>
+    <plurals name="qs_hotspot_secondary_label_platform_devices">
+        <item quantity="one">‫‏%d‬ ڈیوائس</item>
+        <item quantity="other">‫‏%d‬ ڈیوائسز</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d نئی اطلاع</item>
+        <item quantity="other">%d نئے اعلانات</item>
+    </plurals>
+</resources>

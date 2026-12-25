@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <TextView
+        android:textAppearance="?attr/couiTextBodyS"
+        android:textColor="?attr/couiColorLabelSecondary"
+        android:ellipsize="marquee"
+        android:gravity="center_vertical"
+        android:id="@+id/zen_mode_duration"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="OPlusSans 3.0"
+        android:textDirection="locale"
+        android:paddingStart="20dp"
+        android:paddingEnd="@dimen/qs_detail_items_tile_padding_end"
+        android:textFontWeight="500"/>
+</LinearLayout>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Página %1$d de %2$d</item>
+        <item quantity="other">Página %1$d de %2$d</item>
+    </plurals>
+    <plurals name="flashback_support_app_unit">
+        <item quantity="one">%d aplicación</item>
+        <item quantity="other">%d aplicaciones</item>
+    </plurals>
+    <plurals name="keyguard_countdown_password_times">
+        <item quantity="one">Vuelva a intentarlo en %d segundo</item>
+        <item quantity="other">Vuelva a intentarlo en %d segundos</item>
+    </plurals>
+    <plurals name="keyguard_face_failed_attempts_countdown">
+        <item quantity="one">El desbloqueo con la cara no se puede usar ahora. Vuelva a intentarlo en %d segundo.</item>
+        <item quantity="other">El desbloqueo con la cara no se puede usar ahora. Vuelva a intentarlo en %d segundos.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_failed_attempts_countdown">
+        <item quantity="one">El desbloqueo con huella digital o con la cara no se puede usar ahora. Vuelva a intentarlo en %d segundo.</item>
+        <item quantity="other">El desbloqueo con huella digital o con la cara no se puede usar ahora. Vuelva a intentarlo en %d segundos.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_failed_attempts_countdown">
+        <item quantity="one">El desbloqueo con huella digital no se puede usar ahora. Vuelva a intentarlo en %d segundo.</item>
+        <item quantity="other">El desbloqueo con huella digital no se puede usar ahora. Vuelva a intentarlo en %d segundos.</item>
+    </plurals>
+    <plurals name="keyguard_olock_too_many_failed_attempts_countdown">
+        <item quantity="one">Vuelva a intentarlo en %d segundo</item>
+        <item quantity="other">Vuelva a intentarlo en %d segundos</item>
+    </plurals>
+    <plurals name="keyguard_password_failed_attempts_countdown">
+        <item quantity="one">Teléfono bloqueado. Vuelva a intentarlo en %d segundo.</item>
+        <item quantity="other">Teléfono bloqueado. Vuelva a intentarlo en %d segundos.</item>
+    </plurals>
+    <plurals name="new_notification_count">
+        <item quantity="one">%d notificación</item>
+        <item quantity="other">%d notificaciones</item>
+    </plurals>
+    <plurals name="notification_child_count">
+        <item quantity="one">%d notificación</item>
+        <item quantity="other">%d notificaciones</item>
+    </plurals>
+    <plurals name="notification_count_content">
+        <item quantity="one">Tiene %1$d notificación nueva del sistema clonado. Cambiar al sistema clonado para verla.</item>
+        <item quantity="other">Tiene %1$d notificaciones nuevas del sistema clonado. Cambiar al sistema clonado para verlas.</item>
+    </plurals>
+    <plurals name="notification_count_content_from_main">
+        <item quantity="one">Tiene %1$d notificación nueva del sistema principal. Cambiar al sistema principal para verla.</item>
+        <item quantity="other">Tiene %1$d notificaciones nuevas del sistema principal. Cambiar al sistema principal para verlas.</item>
+    </plurals>
+    <plurals name="notification_hidden_content">
+        <item quantity="one">%d notificación</item>
+        <item quantity="other">%d notificaciones</item>
+    </plurals>
+    <plurals name="oplus_qs_more_button_fgs_adaptation">
+        <item quantity="one">%d servicio activo</item>
+        <item quantity="other">%d servicios activos</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_notify_des">
+        <item quantity="one">El dispositivo entrará en Modo de superahorro de energía en %d segundo. Solo se pueden usar algunas aplicaciones y no es posible salir del modo manualmente. Se saldrá automáticamente después de que el dispositivo se cargue al 2 %%.</item>
+        <item quantity="other">El dispositivo entrará en Modo de superahorro de energía en %d segundos. Solo se pueden usar algunas aplicaciones y no es posible salir del modo manualmente. Se saldrá automáticamente después de que el dispositivo se cargue al 2 %%.</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_unlock_des">
+        <item quantity="one">El dispositivo entrará en Modo de superahorro de energía en %d segundo. Solo se pueden usar algunas aplicaciones y no es posible salir del modo manualmente. Se saldrá automáticamente después de que el dispositivo se cargue al 2 %%.</item>
+        <item quantity="other">El dispositivo entrará en Modo de superahorro de energía en %d segundos. Solo se pueden usar algunas aplicaciones y no es posible salir del modo manualmente. Se saldrá automáticamente después de que el dispositivo se cargue al 2 %%.</item>
+    </plurals>
+    <plurals name="qs_detail_hotspot_ap_device">
+        <item quantity="one">%s dispositivo conectado</item>
+        <item quantity="other">%s dispositivos conectados</item>
+    </plurals>
+    <plurals name="qs_hotspot_secondary_label_platform_devices">
+        <item quantity="one">%d dispositivo</item>
+        <item quantity="other">%d dispositivos</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d notificación nueva</item>
+        <item quantity="other">%d notificaciones nuevas</item>
+    </plurals>
+</resources>

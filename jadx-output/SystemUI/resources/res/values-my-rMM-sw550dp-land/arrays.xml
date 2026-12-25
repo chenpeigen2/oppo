@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="qs_oplus_clock_size">
+        <item>13</item>
+        <item>11</item>
+        <item>10</item>
+        <item>9</item>
+        <item>7</item>
+    </array>
+</resources>

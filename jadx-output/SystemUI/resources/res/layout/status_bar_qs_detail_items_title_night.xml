@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minHeight="@dimen/qs_detail_title_item_height"
+    android:paddingStart="@dimen/qs_detail_items_tile_padding_start"
+    android:paddingEnd="@dimen/qs_detail_items_tile_padding_end">
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <TextView
+            android:textAppearance="?attr/couiTextButtonS"
+            android:textColor="?attr/couiColorLabelSecondary"
+            android:ellipsize="none"
+            android:gravity="center_vertical"
+            android:id="@+id/detail_items_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:singleLine="false"
+            android:includeFontPadding="false"
+            android:layout_weight="1"
+            android:fontFamily="OPlusSans 3.0"
+            android:textDirection="locale"
+            android:textFontWeight="500"/>
+        <TextView
+            android:textAppearance="?attr/couiTextButtonS"
+            android:textColor="@color/qs_separate_detail_buttons_color"
+            android:gravity="start|center_vertical"
+            android:id="@+id/detail_items_refresh"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/qs_detail_refresh"
+            android:includeFontPadding="false"
+            android:fontFamily="OPlusSans 3.0"
+            android:textFontWeight="500"/>
+        <com.coui.appcompat.progressbar.COUILottieLoadingView
+            android:id="@+id/detail_items_refresh_progress"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@null"
+            style="@style/Widget.COUI.COUILottieLoadingView.Dark"/>
+    </LinearLayout>
+</LinearLayout>

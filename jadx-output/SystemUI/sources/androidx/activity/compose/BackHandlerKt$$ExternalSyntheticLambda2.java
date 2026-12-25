@@ -1,0 +1,24 @@
+package androidx.activity.compose;
+
+import androidx.activity.compose.internal.BackHandlerDispatcherCompat;
+import java.lang.invoke.VarHandle;
+import kotlin.jvm.functions.Function1;
+
+/* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+/* loaded from: classes5.dex */
+public final /* synthetic */ class BackHandlerKt$$ExternalSyntheticLambda2 implements Function1 {
+    public /* synthetic */ BackHandlerDispatcherCompat f$0;
+    public /* synthetic */ ComposeBackHandler f$1;
+
+    @Override // kotlin.jvm.functions.Function1
+    public final Object invoke(Object obj) {
+        BackHandlerDispatcherCompat backHandlerDispatcherCompat = this.f$0;
+        ComposeBackHandler composeBackHandler = this.f$1;
+        backHandlerDispatcherCompat.addHandler(composeBackHandler);
+        BackHandlerKt$BackHandler$lambda$4$0$$inlined$onDispose$1 backHandlerKt$BackHandler$lambda$4$0$$inlined$onDispose$1 = new BackHandlerKt$BackHandler$lambda$4$0$$inlined$onDispose$1();
+        backHandlerKt$BackHandler$lambda$4$0$$inlined$onDispose$1.$dispatcher$inlined = backHandlerDispatcherCompat;
+        backHandlerKt$BackHandler$lambda$4$0$$inlined$onDispose$1.$handler$inlined = composeBackHandler;
+        VarHandle.storeStoreFence();
+        return backHandlerKt$BackHandler$lambda$4$0$$inlined$onDispose$1;
+    }
+}

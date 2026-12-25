@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AlertTheme" parent="@style/AlertBaseTheme">
+        <item name="android:forceDarkAllowed">true</item>
+        <item name="android:isLightTheme">true</item>
+        <item name="layoutBackgroundTint">@color/coui_alert_dialog_background_tint</item>
+    </style>
+    <style name="BaseActivityDialog" parent="@style/Theme.COUI">
+        <item name="android:forceDarkAllowed">true</item>
+        <item name="android:isLightTheme">true</item>
+        <item name="enableFollowSystemForceDarkRank">true</item>
+    </style>
+    <style name="Bouncer.UserSwitcher.Spinner.Item" parent="@style/Bouncer.UserSwitcher.Spinner">
+        <item name="android:textSize">@dimen/bouncer_user_switcher_item_text_size</item>
+        <item name="android:textColor">@color/bouncer_user_switcher_item_text</item>
+    </style>
+    <style name="EditTextActivity" parent="@android:style/Theme.DeviceDefault.DayNight">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:navigationBarColor">?android:attr/colorBackgroundFloating</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+    <style name="EditTextActivityButton" parent="@android:style/Widget.DeviceDefault.Button.Colored">
+        <item name="android:textColor">?android:attr/textColorPrimaryInverse</item>
+    </style>
+    <style name="LongScreenshotActivity" parent="@android:style/Theme.DeviceDefault.DayNight">
+        <item name="android:textColorSecondary">?android:attr/textColorPrimaryInverse</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:navigationBarColor">?android:attr/colorBackgroundFloating</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+    <style name="OplusPackageUpdateActivityTheme" parent="@style/Theme.COUI.Main">
+        <item name="android:windowBackground">?attr/couiColorBackground</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:statusBarColor">?attr/couiColorBackground</item>
+        <item name="android:navigationBarColor">?attr/couiColorBackground</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:forceDarkAllowed">true</item>
+        <item name="android:isLightTheme">true</item>
+        <item name="enableFollowSystemForceDarkRank">true</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+    <style name="OplusPackageUpdateLottieLoadingView" parent="@style/Widget.COUI.COUILottieLoadingView.Large.Dark">
+    </style>
+    <style name="Oplus_Theme_BiometricDialog" parent="@style/Theme.COUI.Blue">
+        <item name="android:colorAccent">?attr/couiColorPrimary</item>
+        <item name="android:colorBackgroundFloating">#444444</item>
+        <item name="COUICardLockScreenPwdInputStyleEdit">@style/Widget.COUI.LockScreeenPwdInputEdit</item>
+        <item name="COUICardLockScreenPwdInputStyleEditDesktop">@style/Widget.COUI.LockScreeenPwdInputEdit.Desktop</item>
+    </style>
+    <style name="Oplus_Theme_SubBiometricDialog" parent="@style/Theme.COUI.Green">
+        <item name="android:colorAccent">?attr/couiColorPrimary</item>
+        <item name="android:colorBackgroundFloating">#444444</item>
+    </style>
+    <style name="ReachabilityEduHandLayout" parent="@style/Theme.AppCompat">
+        <item name="android:textAppearance">@android:style/TextAppearance.Holo.Light.Medium.Inverse</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/materialColorOnSurface</item>
+        <item name="android:background">@android:color/transparent</item>
+        <item name="android:focusable">false</item>
+        <item name="android:focusableInTouchMode">false</item>
+        <item name="android:lineSpacingExtra">-1sp</item>
+        <item name="android:textAlignment">4</item>
+    </style>
+    <style name="SudDynamicColorTheme.DayNight" parent="@style/SudDynamicColorTheme">
+    </style>
+    <style name="SudFullDynamicColorTheme.DayNight" parent="@style/SudFullDynamicColorTheme">
+    </style>
+    <style name="SudThemeGlif.DayNight" parent="@style/SudThemeGlif">
+    </style>
+    <style name="SudThemeGlifExpressive.DayNight" parent="@style/SudThemeGlifExpressive">
+    </style>
+    <style name="SudThemeGlifV2.DayNight" parent="@style/SudThemeGlifV2">
+    </style>
+    <style name="SudThemeGlifV3.DayNight" parent="@style/SudThemeGlifV3">
+    </style>
+    <style name="SudThemeGlifV4.DayNight" parent="@style/SudThemeGlifV4">
+    </style>
+    <style name="SudThemeMaterial.DayNight" parent="@style/SudThemeMaterial">
+    </style>
+    <style name="SudThemeModalGlifExpressive.DayNight" parent="@style/SudThemeModalGlifExpressive">
+    </style>
+    <style name="Theme.AppCompat.DayNight" parent="@style/Theme.AppCompat">
+    </style>
+    <style name="Theme.AppCompat.DayNight.DarkActionBar" parent="@style/Theme.AppCompat">
+    </style>
+    <style name="Theme.AppCompat.DayNight.Dialog" parent="@style/Theme.AppCompat.Dialog">
+    </style>
+    <style name="Theme.AppCompat.DayNight.Dialog.Alert" parent="@style/Theme.AppCompat.Dialog.Alert">
+    </style>
+    <style name="Theme.AppCompat.DayNight.Dialog.MinWidth" parent="@style/Theme.AppCompat.Dialog.MinWidth">
+    </style>
+    <style name="Theme.AppCompat.DayNight.DialogWhenLarge" parent="@style/Theme.AppCompat.DialogWhenLarge">
+    </style>
+    <style name="Theme.AppCompat.DayNight.NoActionBar" parent="@style/Theme.AppCompat.NoActionBar">
+    </style>
+    <style name="Theme.AppNoTitleTheme" parent="@style/Theme.COUI.Main">
+        <item name="android:windowBackground">?attr/couiColorBackgroundWithCard</item>
+        <item name="android:statusBarColor">?attr/couiColorBackgroundWithCard</item>
+        <item name="android:navigationBarColor">?attr/couiColorBackgroundWithCard</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">3</item>
+        <item name="android:forceDarkAllowed">true</item>
+        <item name="android:isLightTheme">true</item>
+        <item name="enableFollowSystemForceDarkRank">true</item>
+        <item name="viewInflaterClass">com.coui.appcompat.theme.COUIComponentsViewInflater</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+    <style name="Theme.COUI.Dialog.Alert.MediaType" parent="@style/Theme.COUI.Dialog.Alert">
+        <item name="android:forceDarkAllowed">true</item>
+        <item name="android:isLightTheme">true</item>
+        <item name="layoutBackgroundTint">@color/coui_alert_dialog_background_tint</item>
+    </style>
+    <style name="Theme.ControlsManagement" parent="@android:style/Theme.DeviceDefault.NoActionBar">
+        <item name="android:colorBackground">@android:color/black</item>
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:windowIsTranslucent">false</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:windowContentTransitions">false</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+        <item name="android:windowActivityTransitions">true</item>
+        <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>
+        <item name="wallpaperTextColor">@android:color/tab_indicator_text_v4</item>
+    </style>
+    <style name="Theme.Material3.DayNight" parent="@style/Theme.Material3.Dark">
+    </style>
+    <style name="Theme.Material3.DayNight.NoActionBar" parent="@style/Theme.Material3.Dark.NoActionBar">
+    </style>
+    <style name="Theme.Material3.DynamicColors.DayNight" parent="@style/Theme.Material3.DynamicColors.Dark">
+    </style>
+    <style name="Theme.Material3.DynamicColors.DayNight.NoActionBar" parent="@style/Theme.Material3.DynamicColors.Dark.NoActionBar">
+    </style>
+    <style name="Theme.MaterialComponents.DayNight.Dialog" parent="@style/Theme.MaterialComponents.Dialog">
+    </style>
+    <style name="Theme.PeopleTileConfigActivity" parent="@style/Theme.SystemUI">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>
+    </style>
+    <style name="Theme.SystemUI.DayNightDialog" parent="@android:style/Theme.DeviceDefault.Dialog">
+    </style>
+    <style name="Theme.SystemUI.Dialog.Alert" parent="@android:style/Theme.DeviceDefault.Dialog.Alert">
+    </style>
+    <style name="Theme.SystemUI.Dialog.GlobalActions" parent="@android:style/Theme.DeviceDefault.NoActionBar.Fullscreen">
+        <item name="android:windowIsFloating">true</item>
+    </style>
+    <style name="ThemeOverlay.AppCompat.DayNight" parent="@style/ThemeOverlay.AppCompat.Dark">
+    </style>
+</resources>

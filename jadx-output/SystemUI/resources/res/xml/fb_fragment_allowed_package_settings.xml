@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:title="@string/flashback_support_app_title">
+    <androidx.preference.Preference
+        android:layout="@layout/flashback_preference_header"
+        android:selectable="false"
+        app:allowDividerAbove="false"
+        app:allowDividerBelow="false"/>
+    <com.oplus.flashback.settings.base.BaseSupportPreferenceCategory
+        android:key="flashback_support_apps_category"
+        app:allowDividerAbove="false"
+        app:allowDividerBelow="false"/>
+    <Preference
+        android:layout="@layout/coui_pager_footer_preference"
+        android:selectable="false"
+        android:summary="@string/flashback_support_apps_details"/>
+</androidx.preference.PreferenceScreen>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:drawable="@drawable/vd_cell">
+    <target
+        android:name="top_arrow_path"
+        android:animation="@drawable/_ic_cell_off__0_res_0x7f08040c"/>
+    <target
+        android:name="bottom_arrow_path"
+        android:animation="@drawable/_ic_cell_off__1_res_0x7f08040d"/>
+    <target
+        android:name="slash_path"
+        android:animation="@drawable/_ic_cell_off__2_res_0x7f08040e"/>
+</animated-vector>

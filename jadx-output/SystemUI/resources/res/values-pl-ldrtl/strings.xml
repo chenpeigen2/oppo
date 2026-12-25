@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dual_shade_educational_tooltip_notifs">Przesuń palcem z prawego górnego rogu ekranu, aby otworzyć powiadomienia</string>
+    <string name="dual_shade_educational_tooltip_qs">Przesuń palcem z lewego górnego rogu ekranu, aby otworzyć Szybkie ustawienia</string>
+</resources>

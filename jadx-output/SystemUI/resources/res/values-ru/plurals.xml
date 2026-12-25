@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="one">%d день назад</item>
+        <item quantity="few">%d дня назад</item>
+        <item quantity="many">%d дней назад</item>
+        <item quantity="other">%d дня назад</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="one">%d минуту назад</item>
+        <item quantity="few">%d минуты назад</item>
+        <item quantity="many">%d минут назад</item>
+        <item quantity="other">%d минуты назад</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="one">%d год назад</item>
+        <item quantity="few">%d года назад</item>
+        <item quantity="many">%d лет назад</item>
+        <item quantity="other">%d года назад</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Стр. %1$d из %2$d</item>
+        <item quantity="few">Стр. %1$d из %2$d</item>
+        <item quantity="many">Стр. %1$d из %2$d</item>
+        <item quantity="other">Стр. %1$d из %2$d</item>
+    </plurals>
+    <plurals name="flashback_support_app_unit">
+        <item quantity="one">%d приложение</item>
+        <item quantity="few">%d приложения</item>
+        <item quantity="many">%d приложений</item>
+        <item quantity="other">%d приложений</item>
+    </plurals>
+    <plurals name="keyguard_countdown_password_times">
+        <item quantity="one">Повторите попытку через %d с</item>
+        <item quantity="few">Повторите попытку через %d с</item>
+        <item quantity="many">Повторите попытку через %d с</item>
+        <item quantity="other">Повторите попытку через %d с</item>
+    </plurals>
+    <plurals name="keyguard_face_failed_attempts_countdown">
+        <item quantity="one">В настоящий момент невозможно использовать разблокировку распознаванием лица. Повторите попытку через %d секунду.</item>
+        <item quantity="few">В настоящий момент невозможно использовать разблокировку распознаванием лица. Повторите попытку через %d секунды.</item>
+        <item quantity="many">В настоящий момент невозможно использовать разблокировку распознаванием лица. Повторите попытку через %d секунд.</item>
+        <item quantity="other">В настоящий момент невозможно использовать разблокировку распознаванием лица. Повторите попытку через %d секунды.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_failed_attempts_countdown">
+        <item quantity="one">В настоящий момент невозможно использовать разблокировку отпечатком пальца или распознаванием лица. Повторите попытку через %d секунду.</item>
+        <item quantity="few">В настоящий момент невозможно использовать разблокировку отпечатком пальца или распознаванием лица. Повторите попытку через %d секунды.</item>
+        <item quantity="many">В настоящий момент невозможно использовать разблокировку отпечатком пальца или распознаванием лица. Повторите попытку через %d секунд.</item>
+        <item quantity="other">В настоящий момент невозможно использовать разблокировку отпечатком пальца или распознаванием лица. Повторите попытку через %d секунды.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_palm_failed_attempts_countdown">
+        <item quantity="one">Разблокировка распознаванием лица, а также по отпечатку пальца и ладони выключена. Повторите попытку через %d секунду.</item>
+        <item quantity="few">Разблокировка распознаванием лица, а также по отпечатку пальца и ладони выключена. Повторите попытку через %d секунды.</item>
+        <item quantity="many">Разблокировка распознаванием лица, а также по отпечатку пальца и ладони выключена. Повторите попытку через %d секунд.</item>
+        <item quantity="other">Разблокировка распознаванием лица, а также по отпечатку пальца и ладони выключена. Повторите попытку через %d секунд.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_failed_attempts_countdown">
+        <item quantity="one">В настоящий момент невозможно использовать разблокировку по отпечатку пальца. Повторите попытку через %d секунду.</item>
+        <item quantity="few">В настоящий момент невозможно использовать разблокировку по отпечатку пальца. Повторите попытку через %d секунды.</item>
+        <item quantity="many">В настоящий момент невозможно использовать разблокировку по отпечатку пальца. Повторите попытку через %d секунд.</item>
+        <item quantity="other">В настоящий момент невозможно использовать разблокировку по отпечатку пальца. Повторите попытку через %d секунды.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_palm_failed_attempts_countdown">
+        <item quantity="one">Разблокировка по отпечатку пальца и ладони выключена. Повторите попытку через %d секунду.</item>
+        <item quantity="few">Разблокировка по отпечатку пальца и ладони выключена. Повторите попытку через %d секунды.</item>
+        <item quantity="many">Разблокировка по отпечатку пальца и ладони выключена. Повторите попытку через %d секунд.</item>
+        <item quantity="other">Разблокировка по отпечатку пальца и ладони выключена. Повторите попытку через %d секунд.</item>
+    </plurals>
+    <plurals name="keyguard_olock_too_many_failed_attempts_countdown">
+        <item quantity="one">Повторите попытку через %d с</item>
+        <item quantity="few">Повторите попытку через %d с</item>
+        <item quantity="many">Повторите попытку через %d с</item>
+        <item quantity="other">Повторите попытку через %d с</item>
+    </plurals>
+    <plurals name="keyguard_password_failed_attempts_countdown">
+        <item quantity="one">Телефон заблокирован. Повторите попытку через %d секунду.</item>
+        <item quantity="few">Телефон заблокирован. Повторите попытку через %d секунды.</item>
+        <item quantity="many">Телефон заблокирован. Повторите попытку через %d секунд.</item>
+        <item quantity="other">Телефон заблокирован. Повторите попытку через %d секунды.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d новое уведомление</item>
+        <item quantity="few">%d новых уведомления</item>
+        <item quantity="many">%d новых уведомлений</item>
+        <item quantity="other">%d нового уведомления</item>
+    </plurals>
+    <plurals name="new_notification_count">
+        <item quantity="one">%d уведомление</item>
+        <item quantity="few">%d уведомления</item>
+        <item quantity="many">%d уведомлений</item>
+        <item quantity="other">%d уведомлений</item>
+    </plurals>
+    <plurals name="notification_child_count">
+        <item quantity="one">%d уведомление</item>
+        <item quantity="few">%d уведомления</item>
+        <item quantity="many">%d уведомлений</item>
+        <item quantity="other">%d уведомлений</item>
+    </plurals>
+    <plurals name="notification_count_content">
+        <item quantity="one">У вас %1$d новое уведомление клона системы. Чтобы прочесть его, перейдите к клону.</item>
+        <item quantity="few">У вас %1$d новых уведомления клона системы. Чтобы прочитать их, перейдите к клону.</item>
+        <item quantity="many">У вас %1$d новых уведомления клона системы. Чтобы прочитать их, перейдите к клону.</item>
+        <item quantity="other">У вас %1$d новых уведомления(-й) клона системы. Чтобы прочесть их, перейдите к клону.</item>
+    </plurals>
+    <plurals name="notification_count_content_from_main">
+        <item quantity="one">У вас %1$d новое уведомление основной системы. Чтобы прочесть его, перейдите к основной системе.</item>
+        <item quantity="few">У вас %1$d новых уведомления основной системы. Чтобы прочитать их, перейдите к основной системе.</item>
+        <item quantity="many">У вас %1$d новых уведомления основной системы. Чтобы прочитать их, перейдите к основной системе.</item>
+        <item quantity="other">У вас %1$d новых уведомления(-й) основной системы. Чтобы прочесть их, перейдите к основной системе.</item>
+    </plurals>
+    <plurals name="notification_hidden_content">
+        <item quantity="one">%d уведомление</item>
+        <item quantity="few">%d уведомления</item>
+        <item quantity="many">%d уведомлений</item>
+        <item quantity="other">%d уведомлений</item>
+    </plurals>
+    <plurals name="oplus_qs_more_button_fgs_adaptation">
+        <item quantity="one">%d активный сервис</item>
+        <item quantity="few">Активных сервисов: %d</item>
+        <item quantity="many">Активных сервисов: %d</item>
+        <item quantity="other">Активных сервисов: %d</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_notify_des">
+        <item quantity="one">Устройство перейдет в режим суперэнергосбережения через %d секунду. Вам доступны только несколько приложений, и выйти из режима вручную невозможно. Режим выключится автоматически после того, как устройство зарядится до 2 %%.</item>
+        <item quantity="few">Устройство перейдет в режим суперэнергосбережения через %d с. Вам доступны только несколько приложений, и выйти из режима вручную невозможно. Режим выключится автоматически после того, как устройство зарядится до 2 %%.</item>
+        <item quantity="many">Устройство перейдет в режим суперэнергосбережения через %d с. Вам доступны только несколько приложений, и выйти из режима вручную невозможно. Режим выключится автоматически после того, как устройство зарядится до 2 %%.</item>
+        <item quantity="other">Устройство перейдет в режим суперэнергосбережения через %d с. Вам доступны только несколько приложений, и выйти из режима вручную невозможно. Режим выключится автоматически после того, как устройство зарядится до 2 %%.</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_unlock_des">
+        <item quantity="one">Устройство перейдет в режим суперэнергосбережения через %d секунду. Вам доступны только несколько приложений, и выйти из режима вручную невозможно. Режим выключится автоматически после того, как устройство зарядится до 2 %%.</item>
+        <item quantity="few">Устройство перейдет в режим суперэнергосбережения через %d с. Вам доступны только несколько приложений, и выйти из режима вручную невозможно. Режим выключится автоматически после того, как устройство зарядится до 2 %%.</item>
+        <item quantity="many">Устройство перейдет в режим суперэнергосбережения через %d с. Вам доступны только несколько приложений, и выйти из режима вручную невозможно. Режим выключится автоматически после того, как устройство зарядится до 2 %%.</item>
+        <item quantity="other">Устройство перейдет в режим суперэнергосбережения через %d с. Вам доступны только несколько приложений, и выйти из режима вручную невозможно. Режим выключится автоматически после того, как устройство зарядится до 2 %%.</item>
+    </plurals>
+    <plurals name="qs_detail_hotspot_ap_device">
+        <item quantity="one">%s устройство подключено</item>
+        <item quantity="few">Подключено %s устройства</item>
+        <item quantity="many">Подключено %s устройств</item>
+        <item quantity="other">Подключено устройств: %s</item>
+    </plurals>
+    <plurals name="qs_hotspot_secondary_label_platform_devices">
+        <item quantity="one">%d устройство</item>
+        <item quantity="few">%d устройства</item>
+        <item quantity="many">%d устройств</item>
+        <item quantity="other">%d устройств</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d новое уведомление</item>
+        <item quantity="few">Новых уведомлений: %d</item>
+        <item quantity="many">Новых уведомлений: %d</item>
+        <item quantity="other">Новых уведомлений: %d</item>
+    </plurals>
+</resources>

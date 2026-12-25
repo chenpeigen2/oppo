@@ -1,0 +1,145 @@
+package com.android.systemui.wallpapers;
+
+import android.app.WallpaperColors;
+import android.graphics.Bitmap;
+import android.graphics.Rect;
+import android.graphics.RectF;
+import android.os.Trace;
+import android.util.ArraySet;
+import android.util.Log;
+import android.util.LruCache;
+import android.util.MathUtils;
+import com.android.systemui.util.Assert;
+import com.android.systemui.wallpapers.ImageWallpaper;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Set;
+import java.util.concurrent.Executor;
+
+/* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+/* loaded from: classes3.dex */
+public final class ImageWallpaperColorExtractor {
+    public static final RectF LOCAL_COLOR_BOUNDS = new RectF(0.0f, 0.0f, 1.0f, 1.0f);
+    static final int MINI_BITMAP_MAX_AREA = 12544;
+    public int mBitmapHeight;
+    public int mBitmapWidth;
+    public ImageWallpaper.CanvasEngine.AnonymousClass2 mColorExtractorCallback;
+    public int mDisplayHeight;
+    public int mDisplayWidth;
+    public Object mLock;
+    public Executor mLongExecutor;
+    public Bitmap mMiniBitmap;
+    public int mPages;
+    public List mPendingDimAmountCalculation;
+    public List mPendingRegions;
+    public Set mProcessedRegions;
+    public LruCache mRecentCalculatedWallpaperColors;
+    public boolean mRecomputeColors;
+    public WallpaperColors mWallpaperColors;
+    public float mWallpaperDimAmount;
+
+    /* renamed from: $r8$lambda$cU4E-eRRZNrEtJaj9KVZDMgri-M, reason: not valid java name */
+    public static void m6965$r8$lambda$cU4EeRRZNrEtJaj9KVZDMgriM(ImageWallpaperColorExtractor imageWallpaperColorExtractor) {
+        synchronized (imageWallpaperColorExtractor.mLock) {
+            try {
+                if (imageWallpaperColorExtractor.mRecomputeColors) {
+                    return;
+                }
+                imageWallpaperColorExtractor.mRecomputeColors = true;
+                imageWallpaperColorExtractor.recomputeColorsInternal();
+            } catch (Throwable th) {
+                throw th;
+            }
+        }
+    }
+
+    public Bitmap createMiniBitmap(Bitmap bitmap, int i, int i2) {
+        return Bitmap.createScaledBitmap(bitmap, i, i2, false);
+    }
+
+    public WallpaperColors getLocalWallpaperColors(Rect rect) {
+        Assert.isNotMainThread();
+        return WallpaperColors.fromBitmap(Bitmap.createBitmap(this.mMiniBitmap, rect.left, rect.top, rect.width(), rect.height()));
+    }
+
+    public WallpaperColors getWallpaperColors(Bitmap bitmap, float f) {
+        return WallpaperColors.fromBitmap(bitmap, f);
+    }
+
+    public final boolean isActive() {
+        return ((ArraySet) this.mProcessedRegions).size() + ((ArrayList) this.mPendingRegions).size() > 0;
+    }
+
+    public final void processLocalColorsInternal() {
+        RectF rectF;
+        Bitmap bitmap = this.mMiniBitmap;
+        if (bitmap == null || bitmap.isRecycled() || this.mDisplayWidth < 0 || this.mDisplayHeight < 0 || this.mPages < 0) {
+            return;
+        }
+        Trace.beginSection("ImageWallpaperColorExtractor#processColorsInternal");
+        ArrayList arrayList = new ArrayList();
+        for (int i = 0; i < ((ArrayList) this.mPendingRegions).size(); i++) {
+            RectF rectF2 = (RectF) ((ArrayList) this.mPendingRegions).get(i);
+            float f = 1.0f / this.mPages;
+            float f2 = (rectF2.left % f) / f;
+            float f3 = (rectF2.right % f) / f;
+            int iFloor = (int) Math.floor(rectF2.centerX() / f);
+            WallpaperColors localWallpaperColors = null;
+            if (this.mDisplayWidth <= 0 || this.mDisplayHeight <= 0) {
+                Log.e("ImageWallpaperColorExtractor", "Trying to extract colors with invalid display dimensions");
+                rectF = null;
+            } else {
+                rectF = new RectF();
+                rectF.bottom = rectF2.bottom;
+                rectF.top = rectF2.top;
+                float fMin = this.mDisplayWidth * Math.min(this.mBitmapHeight / this.mDisplayHeight, 1.0f);
+                int i2 = this.mBitmapWidth;
+                float fMin2 = Math.min(1.0f, i2 > 0 ? fMin / i2 : 1.0f);
+                float f4 = iFloor * ((1.0f - fMin2) / (this.mPages - 1));
+                rectF.left = MathUtils.constrain((f2 * fMin2) + f4, 0.0f, 1.0f);
+                float fConstrain = MathUtils.constrain((f3 * fMin2) + f4, 0.0f, 1.0f);
+                rectF.right = fConstrain;
+                if (rectF.left > fConstrain) {
+                    rectF.left = 0.0f;
+                    rectF.right = 1.0f;
+                }
+            }
+            if (rectF != null && LOCAL_COLOR_BOUNDS.contains(rectF)) {
+                Rect rect = new Rect((int) Math.floor(rectF.left * this.mMiniBitmap.getWidth()), (int) Math.floor(rectF.top * this.mMiniBitmap.getHeight()), (int) Math.ceil(rectF.right * this.mMiniBitmap.getWidth()), (int) Math.ceil(rectF.bottom * this.mMiniBitmap.getHeight()));
+                if (!rect.isEmpty()) {
+                    localWallpaperColors = getLocalWallpaperColors(rect);
+                }
+            }
+            ((ArraySet) this.mProcessedRegions).add(rectF2);
+            arrayList.add(localWallpaperColors);
+        }
+        ArrayList arrayList2 = new ArrayList(this.mPendingRegions);
+        this.mPendingRegions.clear();
+        Trace.endSection();
+        try {
+            this.mColorExtractorCallback.this$1.notifyLocalColorsChanged(arrayList2, arrayList);
+        } catch (RuntimeException e) {
+            boolean z = ImageWallpaper.DEBUG;
+            Log.e("ImageWallpaper", e.getMessage(), e);
+        }
+    }
+
+    public final void recomputeColorsInternal() {
+        if (this.mMiniBitmap == null) {
+            return;
+        }
+        WallpaperColors wallpaperColors = (WallpaperColors) this.mRecentCalculatedWallpaperColors.get(Float.valueOf(this.mWallpaperDimAmount));
+        this.mWallpaperColors = wallpaperColors;
+        if (wallpaperColors == null) {
+            this.mWallpaperColors = getWallpaperColors(this.mMiniBitmap, this.mWallpaperDimAmount);
+            this.mRecentCalculatedWallpaperColors.put(Float.valueOf(this.mWallpaperDimAmount), this.mWallpaperColors);
+        }
+        for (Float f : this.mPendingDimAmountCalculation) {
+            if (this.mRecentCalculatedWallpaperColors.get(f) == null) {
+                this.mRecentCalculatedWallpaperColors.put(f, getWallpaperColors(this.mMiniBitmap, f.floatValue()));
+            }
+        }
+        this.mPendingDimAmountCalculation.clear();
+        this.mColorExtractorCallback.this$1.notifyColorsChanged();
+    }
+}

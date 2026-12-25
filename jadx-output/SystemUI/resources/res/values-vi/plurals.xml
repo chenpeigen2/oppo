@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="one">%d ngày trước</item>
+        <item quantity="other">%d ngày trước</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="one">%d phút trước</item>
+        <item quantity="other">%d phút trước</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="one">%d năm trước</item>
+        <item quantity="other">%d năm trước</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Trang %1$d/%2$d</item>
+        <item quantity="other">Trang %1$d/%2$d</item>
+    </plurals>
+    <plurals name="flashback_support_app_unit">
+        <item quantity="one">%d ứng dụng</item>
+        <item quantity="other">%d ứng dụng</item>
+    </plurals>
+    <plurals name="keyguard_countdown_password_times">
+        <item quantity="one">Hãy thử lại sau %d giây</item>
+        <item quantity="other">Hãy thử lại sau %d giây</item>
+    </plurals>
+    <plurals name="keyguard_face_failed_attempts_countdown">
+        <item quantity="one">Hiện không thể sử dụng tính năng mở khóa bằng khuôn mặt. Hãy thử lại sau %d giây.</item>
+        <item quantity="other">Hiện không thể sử dụng tính năng mở khóa bằng khuôn mặt. Hãy thử lại sau %d giây.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_failed_attempts_countdown">
+        <item quantity="one">Hiện không thể sử dụng tính năng mở khóa bằng vân tay hoặc khuôn mặt. Hãy thử lại sau %d giây.</item>
+        <item quantity="other">Hiện không thể sử dụng tính năng mở khóa bằng vân tay hoặc khuôn mặt. Hãy thử lại sau %d giây.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_palm_failed_attempts_countdown">
+        <item quantity="one">Đã tắt tính năng mở khóa bằng vân tay, khuôn mặt và đường chỉ tay. Hãy thử lại sau %d giây.</item>
+        <item quantity="other">Đã tắt tính năng mở khóa bằng vân tay, khuôn mặt và đường chỉ tay. Hãy thử lại sau %d giây.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_failed_attempts_countdown">
+        <item quantity="one">Hiện không thể sử dụng tính năng mở khóa bằng vân tay. Hãy thử lại sau %d giây.</item>
+        <item quantity="other">Hiện không thể sử dụng tính năng mở khóa bằng vân tay. Hãy thử lại sau %d giây.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_palm_failed_attempts_countdown">
+        <item quantity="one">Đã tắt tính năng mở khóa bằng vân tay và đường chỉ tay. Hãy thử lại sau %d giây.</item>
+        <item quantity="other">Đã tắt tính năng mở khóa bằng vân tay và đường chỉ tay. Hãy thử lại sau %d giây.</item>
+    </plurals>
+    <plurals name="keyguard_olock_too_many_failed_attempts_countdown">
+        <item quantity="one">Hãy thử lại sau %d giây</item>
+        <item quantity="other">Hãy thử lại sau %d giây</item>
+    </plurals>
+    <plurals name="keyguard_password_failed_attempts_countdown">
+        <item quantity="one">Đã khóa điện thoại. Hãy thử lại sau %d giây.</item>
+        <item quantity="other">Đã khóa điện thoại. Hãy thử lại sau %d giây.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d thông báo mới</item>
+        <item quantity="other">%d thông báo mới</item>
+    </plurals>
+    <plurals name="new_notification_count">
+        <item quantity="one">%d thông báo</item>
+        <item quantity="other">%d thông báo</item>
+    </plurals>
+    <plurals name="notification_child_count">
+        <item quantity="one">%d thông báo</item>
+        <item quantity="other">%d thông báo</item>
+    </plurals>
+    <plurals name="notification_count_content">
+        <item quantity="one">Bạn có %1$d thông báo mới từ bản sao hệ thống. Hãy chuyển sang bản sao để xem thông báo.</item>
+        <item quantity="other">Bạn có %1$d thông báo mới từ bản sao hệ thống. Hãy chuyển sang bản sao để xem thông báo.</item>
+    </plurals>
+    <plurals name="notification_count_content_from_main">
+        <item quantity="one">Bạn có %1$d thông báo mới từ hệ thống chính. Hãy chuyển sang hệ thống chính để xem thông báo.</item>
+        <item quantity="other">Bạn có %1$d thông báo mới từ hệ thống chính. Hãy chuyển sang hệ thống chính để xem thông báo.</item>
+    </plurals>
+    <plurals name="notification_hidden_content">
+        <item quantity="one">%d thông báo</item>
+        <item quantity="other">%d thông báo</item>
+    </plurals>
+    <plurals name="oplus_qs_more_button_fgs_adaptation">
+        <item quantity="one">%d dịch vụ đang hoạt động</item>
+        <item quantity="other">%d dịch vụ đang hoạt động</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_notify_des">
+        <item quantity="one">Thiết bị sẽ vào Chế độ siêu tiết kiệm pin sau %d giây. Bạn chỉ có thể dùng một số ứng dụng và không thể thoát khỏi chế độ này theo cách thủ công. Bạn sẽ tự động thoát khỏi chế độ này sau khi sạc thiết bị đến 2%%.</item>
+        <item quantity="other">Thiết bị sẽ vào Chế độ siêu tiết kiệm pin sau %d giây. Bạn chỉ có thể dùng một số ứng dụng, và không thể thoát khỏi chế độ này theo cách thủ công. Thiết bị sẽ tự động thoát khỏi chế độ này sau khi được sạc đến 2%%.</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_unlock_des">
+        <item quantity="one">Thiết bị sẽ vào Chế độ siêu tiết kiệm pin sau %d giây. Bạn chỉ có thể dùng một số ứng dụng, và không thể thoát khỏi chế độ này theo cách thủ công. Thiết bị sẽ tự động thoát khỏi chế độ này sau khi được sạc đến 2%%.</item>
+        <item quantity="other">Thiết bị sẽ vào Chế độ siêu tiết kiệm pin sau %d giây. Bạn chỉ có thể dùng một số ứng dụng, và không thể thoát khỏi chế độ này theo cách thủ công. Thiết bị sẽ tự động thoát khỏi chế độ này sau khi được sạc đến 2%%.</item>
+    </plurals>
+    <plurals name="qs_detail_hotspot_ap_device">
+        <item quantity="one">Đã kết nối %s thiết bị</item>
+        <item quantity="other">Đã kết nối %s thiết bị</item>
+    </plurals>
+    <plurals name="qs_hotspot_secondary_label_platform_devices">
+        <item quantity="one">%d thiết bị</item>
+        <item quantity="other">%d thiết bị</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d thông báo mới</item>
+        <item quantity="other">%d thông báo mới</item>
+    </plurals>
+</resources>

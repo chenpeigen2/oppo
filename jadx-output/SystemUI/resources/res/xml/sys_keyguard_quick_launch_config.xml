@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<quicklaunch-conf>
+    <version>1.0.2
+    </version>
+    <isOpen>1
+    </isOpen>
+    <app-black-list>
+        <app>
+            <pkg>com.tencent.mm
+            </pkg>
+            <activity>qf.fake.className.wechat_traffic
+            </activity>
+        </app>
+        <app>
+            <pkg>com.coloros.systemclone
+            </pkg>
+        </app>
+        <app>
+            <pkg>com.google.android.documentsui
+            </pkg>
+        </app>
+    </app-black-list>
+</quicklaunch-conf>

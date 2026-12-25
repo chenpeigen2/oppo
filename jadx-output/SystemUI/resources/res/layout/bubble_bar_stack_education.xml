@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.wm.shell.shared.bubbles.BubblePopupView xmlns:androidprv="http://schemas.android.com/apk/prv/res/android" xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center_horizontal"
+    android:layout_gravity="end|bottom"
+    android:orientation="vertical"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/bubble_popup_margin_top"
+    android:elevation="@dimen/bubble_popup_elevation"
+    android:layout_marginHorizontal="@dimen/bubble_popup_margin_horizontal">
+    <ImageView
+        android:layout_width="@dimen/bubble_popup_icon_size"
+        android:layout_height="@dimen/bubble_popup_icon_size"
+        android:src="@drawable/ic_floating_landscape"
+        android:tint="@color/materialColorOutline"
+        android:contentDescription="@null"/>
+    <TextView
+        android:textAppearance="@android:style/TextAppearance.DeviceDefault.Headline"
+        android:textColor="@color/materialColorOnSurface"
+        android:ellipsize="end"
+        android:id="@+id/education_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/bubble_popup_text_margin"
+        android:maxWidth="@dimen/bubble_popup_content_max_width"
+        android:text="@string/bubble_bar_education_stack_title"
+        android:maxLines="2"/>
+    <TextView
+        android:textAppearance="@android:style/TextAppearance.DeviceDefault"
+        android:textColor="@color/materialColorOnSurfaceVariant"
+        android:id="@+id/education_text"
+        android:paddingBottom="@dimen/bubble_popup_padding_bottom"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/bubble_popup_text_margin"
+        android:maxWidth="@dimen/bubble_popup_content_max_width"
+        android:text="@string/bubble_bar_education_stack_text"
+        android:textAlignment="center"/>
+</com.android.wm.shell.shared.bubbles.BubblePopupView>

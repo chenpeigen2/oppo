@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.wm.shell.windowdecor.WindowDecorLinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center_horizontal"
+    android:orientation="horizontal"
+    android:id="@+id/pinned_caption"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/desktop_mode_pinned_header_height">
+    <ImageButton
+        android:gravity="start"
+        android:id="@+id/settings_button"
+        android:layout_width="48dp"
+        android:layout_height="match_parent"
+        android:src="@drawable/pip_ic_settings"
+        android:scaleType="centerInside"
+        android:contentDescription="@string/pip_phone_settings"
+        android:layout_marginStart="8dp"
+        android:paddingHorizontal="10dp"
+        android:paddingVertical="8dp"/>
+    <View
+        android:id="@+id/caption_handle"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"/>
+    <ImageButton
+        android:gravity="end"
+        android:id="@+id/close_window"
+        android:layout_width="48dp"
+        android:layout_height="match_parent"
+        android:src="@drawable/desktop_mode_header_ic_close"
+        android:scaleType="centerInside"
+        android:contentDescription="@string/close_button_text"
+        android:layout_marginEnd="8dp"
+        android:paddingHorizontal="10dp"
+        android:paddingVertical="8dp"/>
+</com.android.wm.shell.windowdecor.WindowDecorLinearLayout>

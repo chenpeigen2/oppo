@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplusos.systemui.keyguard.view.OplusKeyguardTipsView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center_vertical"
+    android:layout_gravity="bottom|center_horizontal"
+    android:id="@+id/oplus_keyguard_tips_view"
+    android:visibility="gone"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/keyguard_oplus_tips_height"
+    android:layout_marginHorizontal="@dimen/keyguard_oplus_tips_view_margin_horizontal">
+    <com.oplusos.systemui.keyguard.view.KeyguardMarqueeView
+        android:id="@+id/keyguard_marquee_view"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+</com.oplusos.systemui.keyguard.view.OplusKeyguardTipsView>

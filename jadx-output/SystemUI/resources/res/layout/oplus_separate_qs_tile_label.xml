@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_gravity="center_horizontal"
+    android:id="@+id/label_and_indicator"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <TextView
+        android:textAppearance="?attr/couiTextAppearanceTag"
+        android:textSize="@dimen/qs_tile_text_size"
+        android:textColor="@color/status_bar_qs_tile_label_color"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:layout_gravity="start"
+        android:id="@+id/tile_label_text"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:includeFontPadding="false"
+        android:textDirection="locale"
+        android:hyphenationFrequency="full"/>
+    <ImageView
+        android:layout_gravity="start|center_vertical"
+        android:id="@+id/expand_indicator"
+        android:visibility="gone"
+        android:layout_width="@dimen/qs_label_compound_drawable_width"
+        android:layout_height="match_parent"
+        android:src="@drawable/status_bar_qs_dual_tile_caret"
+        android:layout_marginStart="@dimen/qs_label_indicator_padding"/>
+</LinearLayout>

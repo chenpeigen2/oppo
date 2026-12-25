@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="accessibility_floating_menu_stroke_inset">-2dp</dimen>
+    <dimen name="accessibility_floating_menu_stroke_width">1dp</dimen>
+    <dimen name="coui_lock_pattern_outer_circle_max_alpha">0.2</dimen>
+    <dimen name="coui_numeric_keyboard_dark_circle_max_alpha">0.12</dimen>
+    <dimen name="coui_shadow_elevation_level1">40dp</dimen>
+    <dimen name="coui_shadow_elevation_level2">40dp</dimen>
+    <dimen name="coui_shadow_elevation_level4">36dp</dimen>
+    <dimen name="coui_shadow_elevation_level5">60dp</dimen>
+    <dimen name="coui_shadow_light_r_level2">4000dp</dimen>
+    <dimen name="coui_shadow_light_r_level4">12000dp</dimen>
+    <dimen name="coui_shadow_light_r_level5">16000dp</dimen>
+    <dimen name="coui_shadow_light_y_level1">-1200dp</dimen>
+    <dimen name="coui_shadow_light_y_level2">-1200dp</dimen>
+    <dimen name="coui_shadow_light_y_level3a">-240dp</dimen>
+    <dimen name="coui_shadow_light_y_level4">-1500dp</dimen>
+    <dimen name="coui_shadow_light_y_level5">-800dp</dimen>
+    <dimen name="dim_background">0.6</dimen>
+    <dimen name="media_output_item_disabled_alpha">0.5</dimen>
+</resources>

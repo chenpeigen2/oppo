@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="oplus_prevent_swipe_view_size">48dp</dimen>
+    <dimen name="oplus_prevent_tips_margin_bottom">80dp</dimen>
+    <dimen name="oplus_prevent_view_circle_margin_bottom">27dp</dimen>
+    <dimen name="oplus_prevent_view_img_margin_top">100dp</dimen>
+    <dimen name="oplus_prevent_view_inner_view_margin_top">180dp</dimen>
+    <dimen name="oplus_prevent_view_title_textsize">18dp</dimen>
+    <dimen name="prevent_mode_content_text_size">20dp</dimen>
+    <dimen name="prevent_mode_tips_text_size">14dp</dimen>
+    <dimen name="prevent_swipe_threshold_vertical">131dp</dimen>
+    <dimen name="prevent_view_margin_horizontal">16dp</dimen>
+    <dimen name="prevent_view_title_max_width">202dp</dimen>
+</resources>

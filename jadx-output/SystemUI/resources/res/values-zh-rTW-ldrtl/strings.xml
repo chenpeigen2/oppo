@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dual_shade_educational_tooltip_notifs">從右上角向下滑動即可開啟通知欄</string>
+    <string name="dual_shade_educational_tooltip_qs">從左上角向下滑動即可開啟「快速設定」</string>
+</resources>

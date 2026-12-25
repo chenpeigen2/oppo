@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="sku_pad_password_kbd_qwerty_bottom_verticalGap">10.5dp</dimen>
+    <dimen name="sku_pad_password_kbd_qwerty_space_keyWidth">436dp</dimen>
+    <dimen name="sku_pad_password_kbd_qwerty_top_keyWidth">102dp</dimen>
+    <dimen name="sku_pad_password_kbd_symbols_bottom_verticalGap">10.5dp</dimen>
+    <dimen name="sku_pad_password_keyboard_change_keyWidth">156dp</dimen>
+    <dimen name="sku_pad_password_keyboard_number_keyWidth">156dp</dimen>
+    <dimen name="sku_pad_password_keyboard_qwerty_separate_first_middle_horizontalGap">426dp</dimen>
+    <dimen name="sku_pad_password_keyboard_qwerty_separate_second_middle_horizontalGap">366dp</dimen>
+    <dimen name="sku_pad_password_keyboard_qwerty_symbol_currency_width">120dp</dimen>
+    <dimen name="sku_pad_password_keyboard_qwerty_symbol_special_width">120dp</dimen>
+    <dimen name="sku_pad_password_keyboard_symbol_keyWidth">322dp</dimen>
+    <dimen name="sku_pad_security_password_numeric_change_keyWidth">172dp</dimen>
+    <dimen name="sku_pad_security_password_numeric_delete_dimen_keyWidth">172dp</dimen>
+    <dimen name="sku_pad_security_password_numeric_middle_keyWidth">238dp</dimen>
+    <dimen name="sku_pad_security_password_numeric_special_horizontalGap">180dp</dimen>
+    <dimen name="sku_pad_sym_keybord_change_symbol_keyWidth">156dp</dimen>
+    <dimen name="sku_pad_sym_keybord_delete_keyWidth">158.5dp</dimen>
+    <dimen name="sku_pad_sym_keybord_shift_keyWidth">156dp</dimen>
+    <dimen name="sku_pad_sym_keybord_symbol_delete_keyWidth">162dp</dimen>
+</resources>

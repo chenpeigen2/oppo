@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.systemui.subdisplay.security.OplusSubDisplayKeyguardFixedPinView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:id="@+id/sub_display_pin_four_view"
+    android:visibility="gone"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:security_type="4">
+    <RelativeLayout
+        android:id="@+id/click_area"
+        android:layout_width="match_parent"
+        android:layout_height="107dp"
+        android:layout_alignParentTop="true">
+        <com.oplus.systemui.subdisplay.security.AutoConfigTextView
+            android:textColor="#d9ffffff"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:id="@+id/tv_info"
+            android:layout_width="186dp"
+            android:layout_height="54dp"
+            android:layout_marginTop="48dp"
+            android:maxLines="3"
+            android:layout_alignParentTop="true"
+            android:layout_centerHorizontal="true"
+            android:autoSizeTextType="uniform"
+            android:autoSizePresetSizes="@array/autosize_text_sizes"/>
+        <com.oplus.systemui.subdisplay.security.SubPinSimpleLockInputWidget
+            android:id="@+id/pinSixSimpleLockInput"
+            android:visibility="invisible"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="67dp"
+            android:layout_alignParentTop="true"
+            android:layout_centerHorizontal="true"
+            app:couiRectanglePadding="12dp"
+            style="@style/Widget.COUI.SubCOUISimpleLock.Transparent"/>
+    </RelativeLayout>
+    <com.oplus.systemui.subdisplay.security.SubNumericKeyboardWidget
+        android:id="@+id/pinNumericKeyboard"
+        android:padding="0dp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="9.68dp"
+        android:layout_marginBottom="20dp"
+        android:layout_below="@+id/click_area"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        style="@style/Widget.COUI.COUINumericKeyboard"/>
+    <include layout="@layout/sub_kgd_security_message_widget_layout"/>
+</com.oplus.systemui.subdisplay.security.OplusSubDisplayKeyguardFixedPinView>

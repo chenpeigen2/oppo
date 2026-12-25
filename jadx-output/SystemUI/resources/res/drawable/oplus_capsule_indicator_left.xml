@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="25dp"
+    android:width="5dp"
+    android:viewportWidth="5"
+    android:viewportHeight="25">
+    <path
+        android:fillColor="@color/lockscreen_capsule_normal_color"
+        android:pathData="M-0,12.312C-0,18.396 1.577,21.955 2.618,24.173C2.911,24.798 3.656,25.067 4.281,24.774C4.906,24.481 5.175,23.736 4.882,23.111C3.923,21.067 2.5,17.888 2.5,12.312C2.5,6.736 3.914,3.843 4.882,1.781C5.175,1.156 4.906,0.412 4.281,0.119C3.656,-0.175 2.911,0.094 2.618,0.719C1.586,2.919 0,6.202 -0,12.312Z"/>
+</vector>

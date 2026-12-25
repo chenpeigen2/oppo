@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:ordering="together">
+    <objectAnimator
+        android:interpolator="@drawable/__fullscreen_caption_handle_split_strong_hint_enter__0__0_res_0x7f080169"
+        android:duration="367"
+        android:startOffset="50"
+        android:valueFrom="0"
+        android:valueTo="-10"
+        android:valueType="floatType"
+        android:propertyName="translateX"/>
+    <objectAnimator
+        android:interpolator="@drawable/__fullscreen_caption_handle_split_strong_hint_enter__0__1_res_0x7f08016a"
+        android:duration="133"
+        android:startOffset="417"
+        android:valueFrom="-10"
+        android:valueTo="-9"
+        android:valueType="floatType"
+        android:propertyName="translateX"/>
+    <objectAnimator
+        android:interpolator="@drawable/__fullscreen_caption_handle_split_strong_hint_enter__0__2_res_0x7f08016b"
+        android:duration="250"
+        android:startOffset="550"
+        android:valueFrom="-9"
+        android:valueTo="-10"
+        android:valueType="floatType"
+        android:propertyName="translateX"/>
+</set>

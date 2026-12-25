@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="qs_brightness_mirror_side_padding">24dp</dimen>
+    <dimen name="qs_customize_list_highlight_margin_top">16dp</dimen>
+    <dimen name="qs_customize_panel_bottom_recyclerview_margin_top">22.5dp</dimen>
+    <dimen name="qs_customize_panel_more_tiles_label_margin_start">35dp</dimen>
+    <dimen name="qs_customize_panel_top_part_layout_margin_start_end">2dp</dimen>
+    <dimen name="qs_customizer_tile_bottom_height">82dp</dimen>
+    <dimen name="qs_detail_big_height">566dp</dimen>
+    <dimen name="qs_detail_lanscape_width">312dp</dimen>
+    <dimen name="qs_edit_bottom_margin">0dp</dimen>
+    <dimen name="qs_edit_indicator_margin_bottom">66dp</dimen>
+    <dimen name="qs_edit_indicator_margin_top">12dp</dimen>
+    <dimen name="qs_edit_top_margin">20dp</dimen>
+    <dimen name="qs_footer_expand_clock">0dp</dimen>
+    <dimen name="qs_tile_height">95dp</dimen>
+    <dimen name="qs_tile_margin_vertical">0dp</dimen>
+</resources>

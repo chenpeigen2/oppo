@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.systemui.viewdialog.ui.view.SysUIViewDialogFrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/view_dialog_container"
+    android:visibility="gone"
+    android:fitsSystemWindows="false"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"/>

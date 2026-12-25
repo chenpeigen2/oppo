@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="battery_options">
+        <item>ရာခိုင်နှုန်းဖြင့် အမြဲပြပါ</item>
+        <item>အားသွင်းနေစဉ် ဘက်ထရီကို ရာခိုင်နှုန်းဖြင့် ပြပါ (ပုံသေ)</item>
+        <item>ဤအိုင်ကွန်ကို မပြပါနှင့်</item>
+    </array>
+    <array name="clock_options">
+        <item>နာရီများ၊ မိနစ်များနှင့် စက္ကန့်များကို ပြပါ</item>
+        <item>နာရီများနှင့် မိနစ်များကို ပြပါ (ပုံသေ)</item>
+        <item>ဤအိုင်ကွန်ကို မပြပါနှင့်</item>
+    </array>
+    <array name="nav_bar_layouts">
+        <item>ပုံမှန်</item>
+        <item>ကျစ်လျစ်</item>
+        <item>ဘယ်တွင်ထား</item>
+        <item>ညာတွင်ထား</item>
+    </array>
+    <array name="qs_oplus_clock_size">
+        <item>16</item>
+        <item>14</item>
+        <item>13</item>
+        <item>11</item>
+        <item>9</item>
+    </array>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="@dimen/oplus_qs_user_detail_selected_icon_size"
+    android:width="@dimen/oplus_qs_user_detail_selected_icon_size"
+    android:viewportWidth="18"
+    android:viewportHeight="18">
+    <path
+        android:fillColor="#00bd13"
+        android:pathData="M9,9m-8.5,0a8.5,8.5 0,1 1,17 0a8.5,8.5 0,1 1,-17 0"
+        android:strokeColor="#ffffff"
+        android:strokeWidth="1"/>
+    <path
+        android:fillColor="#ffffff"
+        android:pathData="M7.831,11.318L14.033,5L15,5.985L8.315,12.796C8.047,13.068 7.614,13.068 7.347,12.796L4,9.386L4.967,8.401L7.831,11.318Z"
+        android:fillType="evenOdd"/>
+</vector>

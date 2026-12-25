@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.systemui.statusbar.phone.netspeed.widget.NetworkSpeedView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_gravity="center_vertical"
+    android:id="@+id/network_speed"
+    android:layout_width="@dimen/status_bar_network_speed_view_width"
+    android:layout_height="match_parent"
+    android:layout_marginStart="@dimen/oplus_networkspeed_padding"
+    android:layout_marginEnd="@dimen/oplus_networkspeed_padding">
+    <TextView
+        android:textAppearance="@style/TextAppearance.StatusBar.Default.Clock"
+        android:textSize="@dimen/network_speed_number_text_size"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_gravity="center_horizontal"
+        android:id="@+id/number"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginBottom="@dimen/network_speed_number_margin_bottom"
+        android:maxLines="1"
+        android:includeFontPadding="false"
+        android:importantForAccessibility="no"/>
+    <TextView
+        android:textAppearance="@style/TextAppearance.StatusBar.Default"
+        android:textSize="@dimen/network_speed_unit_text_size"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_gravity="center_horizontal"
+        android:id="@+id/unit"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="@dimen/network_speed_unit_margin_top"
+        android:maxLines="1"
+        android:includeFontPadding="false"
+        android:importantForAccessibility="no"/>
+</com.oplus.systemui.statusbar.phone.netspeed.widget.NetworkSpeedView>

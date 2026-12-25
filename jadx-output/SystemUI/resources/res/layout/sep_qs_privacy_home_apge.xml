@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.recyclerview.widget.COUIRecyclerView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:scrollbarStyle="outsideOverlay"
+    android:id="@+id/privacy_list"
+    android:focusable="false"
+    android:scrollbars="none"
+    android:fadingEdge="none"
+    android:clipChildren="true"
+    android:clipToPadding="true"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:requiresFadingEdge="none"
+    android:importantForAccessibility="no"
+    android:nestedScrollingEnabled="false"/>

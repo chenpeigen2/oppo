@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="icon_sample_size">64dp</dimen>
+    <dimen name="sku_password_kbd_popup_window_height">73dp</dimen>
+    <dimen name="sku_password_kbd_popup_window_width">52dp</dimen>
+    <dimen name="sku_password_kbd_vertical_correction">-0.5dp</dimen>
+    <dimen name="sku_security_password_popupwindow_vertical_offset">-6dp</dimen>
+</resources>

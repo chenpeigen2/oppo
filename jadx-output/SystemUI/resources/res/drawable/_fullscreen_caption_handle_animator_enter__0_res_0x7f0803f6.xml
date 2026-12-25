@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:name="root"
+    android:height="26dp"
+    android:width="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="26">
+    <group
+        android:name="dotParent"
+        android:pivotX="50"
+        android:pivotY="13">
+        <group android:name="leftDot">
+            <path
+                android:fillColor="#000000"
+                android:pathData="M50,10.5L50,10.5A2.5,2.5 0,0 1,52.5 13L52.5,13A2.5,2.5 0,0 1,50 15.5L50,15.5A2.5,2.5 0,0 1,47.5 13L47.5,13A2.5,2.5 0,0 1,50 10.5z"/>
+        </group>
+        <group android:name="middleDot">
+            <path
+                android:fillColor="#000000"
+                android:pathData="M50,10.5L50,10.5A2.5,2.5 0,0 1,52.5 13L52.5,13A2.5,2.5 0,0 1,50 15.5L50,15.5A2.5,2.5 0,0 1,47.5 13L47.5,13A2.5,2.5 0,0 1,50 10.5z"/>
+        </group>
+        <group android:name="rightDot">
+            <path
+                android:fillColor="#000000"
+                android:pathData="M50,10.5L50,10.5A2.5,2.5 0,0 1,52.5 13L52.5,13A2.5,2.5 0,0 1,50 15.5L50,15.5A2.5,2.5 0,0 1,47.5 13L47.5,13A2.5,2.5 0,0 1,50 10.5z"/>
+        </group>
+    </group>
+</vector>

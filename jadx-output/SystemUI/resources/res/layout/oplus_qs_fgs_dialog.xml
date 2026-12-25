@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:id="@+id/qs_fgs_dialog_container"
+    android:paddingBottom="@dimen/qs_dialog_container_padding_vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="@dimen/qs_dialog_container_padding_horizontal">
+    <androidx.recyclerview.widget.COUIRecyclerView
+        android:scrollbarStyle="outsideOverlay"
+        android:id="@+id/fgs_list"
+        android:focusable="false"
+        android:scrollbars="none"
+        android:fadingEdge="none"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:requiresFadingEdge="none"
+        android:importantForAccessibility="no"/>
+</LinearLayout>

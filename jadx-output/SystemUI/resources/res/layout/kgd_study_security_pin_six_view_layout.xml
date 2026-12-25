@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.keyguard.security.view.OplusKeyguardStudyPinView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:theme="@style/Theme.COUI"
+    android:id="@+id/oplusos_kgd_study_security_pin_six_view"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:security_type="6">
+    <LinearLayout
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingTop="@dimen/kgd_security_padding_top_lock_icon_area"
+        android:paddingBottom="@dimen/kgd_security_padding_bottom"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <View
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginBottom="@dimen/kgd_security_dynamic_area_min_height"
+            android:layout_weight="1"/>
+        <include layout="@layout/kgd_security_message_widget_layout"/>
+        <com.oplus.keyguard.security.widget.PinSimpleLockInputWidget
+            android:id="@+id/colorSimpleLock"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/kgd_security_simple_lock_margin_top"
+            android:layout_marginBottom="@dimen/kgd_security_simple_lock_real_bottom_offset"
+            android:defaultFocusHighlightEnabled="false"
+            app:couiCircleNum="six"
+            app:couiRectanglePadding="12dp"
+            style="@style/Widget.COUI.COUISimpleLock.Transparent"/>
+        <com.oplus.keyguard.security.widget.NumericKeyboardWidget
+            android:id="@+id/pinColorNumericKeyboard"
+            android:layout_marginTop="@dimen/kgd_security_pin_keyboard_margin_top"
+            android:defaultFocusHighlightEnabled="false"
+            app:couiNumberOffsetY="0dp"
+            app:couiSetCustomTypeface="true"
+            style="?attr/numericKeyboardStyle"/>
+        <View
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginTop="@dimen/kgd_security_dynamic_area_min_height"
+            android:layout_weight="1"/>
+        <include layout="@layout/kgd_security_navigation_widget_layout"/>
+    </LinearLayout>
+    <include layout="@layout/kgd_security_switch_widget_layout"/>
+</com.oplus.keyguard.security.view.OplusKeyguardStudyPinView>

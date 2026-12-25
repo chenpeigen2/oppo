@@ -1,0 +1,146 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<PortraitLayout
+    id="id_portrait_layout"
+    gravity="top"
+    groupLayout="overlay"
+    height="match_parent"
+    width="match_parent"
+    styleType="portrait"
+    supportSetLauncherWallpaper="true"
+    supportSetToLockWallpaper="true">
+
+    <PortraitImageView
+        id="id_portrait_image"
+        width="match_parent"
+        height="match_parent"
+        imageName="canvas_aod.png"/>
+
+    <PortraitMaskView
+        id="portrait_mask"
+        width="match_parent"
+        height="match_parent"
+        ignoreInPreviewMode="true"/>
+
+    <GroupLayout
+        id="clock_layout"
+        gravity="left"
+        marginTop="93"
+        groupLayout="vertical"
+        isRootGradient="true"
+        paddingLeft="20"
+        height="wrap_content"
+        width="match_parent">
+
+        <DateView
+            alignment="center"
+            direction="horizontal"
+            width="wrap_content"
+            height="wrap_content"
+            textSize="48"
+            dateType="week"
+            typefacePath="normal"
+            linearGradientStart="lt"
+            linearGradientEnd="rb"
+            linearGradientColors="#FFFFFF|#FFFFFF"/>
+
+        <TimeView
+            alignment="left"
+            direction="horizontal"
+            width="wrap_content"
+            height="wrap_content"
+            textSize="54"
+            textWidget="330"
+            hourRedOne="true"
+            linearGradientStart="lt"
+            linearGradientEnd="rb"
+            linearGradientColors="#FFFFFF|#FFFFFF"
+            supportGradientColors="true"
+            supportCustomize="true"/>
+
+        <GroupLayout
+            height="wrap_content"
+            groupLayout="vertical"
+            gravity="left"
+            width="wrap_content"
+            marginTop="4">
+
+            <DateView
+                alignment="center"
+                direction="horizontal"
+                width="wrap_content"
+                height="wrap_content"
+                textSize="16"
+                dateType="month_day"
+                typefacePath="normal"
+                linearGradientStart="lt"
+                linearGradientEnd="rb"
+                linearGradientColors="#FFFFFF|#FFFFFF"
+                supportVisiableDate="true"/>
+
+            <GroupLayout
+                height="wrap_content"
+                groupLayout="horizontal"
+                gravity="center"
+                width="wrap_content">
+
+                <LunarView
+                    alignment="center"
+                    direction="horizontal"
+                    width="wrap_content"
+                    height="wrap_content"
+                    textSize="16"
+                    typefacePath="normal"
+                    linearGradientStart="lt"
+                    linearGradientEnd="rb"
+                    visibility="gone"
+                    linearGradientColors="#FFFFFF|#FFFFFF"
+                    supportVisiableLunar="true"/>
+
+                <AodMediaView
+                    alignment="center"
+                    direction="horizontal"
+                    width="wrap_content"
+                    height="wrap_content"
+                    maxWidth="200"
+                    linearGradientStart="lt"
+                    linearGradientEnd="rb"
+                    linearGradientColors="#FFFFFF|#FFFFFF"
+                    supportVisiableMedia="true"
+                    supportGradientColors="true"/>
+            </GroupLayout>
+
+            <BatteryView
+                id="portrait_battery_view"
+                width="wrap_content"
+                height="wrap_content"
+                showPercent="true"
+                typefacePath="normal"
+                direction="horizontal"
+                marginTop="40"
+                linearGradientStart="lt"
+                linearGradientEnd="rb"
+                linearGradientColors="#FFFFFF|#FFFFFF"
+                supportGradientColors="true"
+                supportVisiableBattery="true"/>
+
+        </GroupLayout>
+
+        <NotificationView
+            id="portrait_notification_view"
+            width="wrap_content"
+            height="wrap_content"
+            marginTop="10"
+            linearGradientStart="lt"
+            linearGradientEnd="rb"
+            linearGradientColors="#FFFFFF|#FFFFFF"
+            supportVisiableNotification="true"
+            supportGradientColors="true"
+            supportDirection="true"/>
+    </GroupLayout>
+
+    <LowBrightnessMaskView
+        width="match_parent"
+        height="match_parent"
+        ignoreInPreviewMode="true"/>
+</PortraitLayout>
+

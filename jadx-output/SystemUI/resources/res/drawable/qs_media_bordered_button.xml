@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple xmlns:android="http://schemas.android.com/apk/res/android" android:color="@color/media_outlined_button_background">
+    <item android:id="@android:id/background">
+        <shape android:shape="rectangle">
+            <stroke
+                android:width="@dimen/qs_media_button_stroke_width"
+                android:color="@android:color/system_outline_dark"/>
+            <solid android:color="@color/media_outlined_button_background"/>
+            <corners android:radius="24dp"/>
+            <padding
+                android:left="8dp"
+                android:top="4dp"
+                android:right="8dp"
+                android:bottom="4dp"/>
+        </shape>
+    </item>
+</ripple>

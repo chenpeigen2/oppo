@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="12dp">
+    <TextView
+        android:textSize="14sp"
+        android:textColor="@color/materialColorSecondary"
+        android:gravity="start|center_vertical"
+        android:id="@+id/preset_title"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="4dp"
+        android:fontFamily="@android:string/content_description_collapsed"
+        android:textDirection="locale"
+        android:paddingStart="16dp"/>
+    <Spinner
+        android:id="@+id/preset_spinner"
+        android:background="@drawable/hearing_devices_spinner_background"
+        android:focusable="true"
+        android:clickable="true"
+        android:longClickable="false"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:popupBackground="@drawable/hearing_devices_spinner_popup_background"
+        android:dropDownWidth="match_parent"
+        android:dropDownVerticalOffset="0.5dp"/>
+</LinearLayout>

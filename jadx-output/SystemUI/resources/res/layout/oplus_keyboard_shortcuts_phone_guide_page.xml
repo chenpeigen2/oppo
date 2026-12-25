@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:paddingTop="@dimen/keyboard_shortcuts_switch_tip_layout_margin_top"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <ScrollView
+        android:fadingEdgeLength="@dimen/keyboard_shortcuts_guide_fading_edge_length"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:requiresFadingEdge="vertical">
+        <LinearLayout
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/keyboard_shortcuts_switch_tip_layout_margin_start"
+            android:layout_marginEnd="@dimen/keyboard_shortcuts_switch_tip_layout_margin_end">
+            <ImageView
+                android:orientation="vertical"
+                android:id="@+id/keyboard_icon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/oplus_ic_keyboard_icon_phone"/>
+            <LinearLayout
+                android:gravity="center_horizontal"
+                android:orientation="vertical"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/keyboard_shortcuts_switch_text_layout_margin_top">
+                <TextView
+                    android:textSize="18sp"
+                    android:textColor="@color/shortcut_title_text_color"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:baselineAligned="false"
+                    android:text="@string/shortcut_button_and_settings"
+                    android:fontFamily="OPlusSans 3.5"
+                    android:textAlignment="center"
+                    android:textFontWeight="600"/>
+                <com.oplus.systemui.keyboardshortcuts.view.OplusTabletShortcutsContentTextView
+                    android:textSize="14sp"
+                    android:textColor="@color/shortcut_content_text_color"
+                    android:gravity="center"
+                    android:layout_gravity="center_horizontal"
+                    android:id="@+id/guide_view_content"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:fontFamily="OPlusSans 3.5"
+                    android:textAlignment="center"
+                    android:textFontWeight="400"/>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

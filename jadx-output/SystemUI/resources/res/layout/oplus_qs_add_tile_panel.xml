@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.systemui.qs.base.widget.MaxHeightAndWidthLinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:clickable="true"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <TextView
+        android:textSize="16dp"
+        android:textColor="@color/qs_add_tile_dialog_text_color"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:layout_gravity="center_horizontal"
+        android:id="@+id/add_tile_description_tv"
+        android:paddingTop="6dp"
+        android:paddingBottom="6dp"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        android:layout_marginTop="16dp"
+        android:text="@string/oplus_qs_edit_add_tile_click"
+        android:maxLines="2"
+        android:fontFamily="OPlusSans 4.0"
+        android:textDirection="locale"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        android:textFontWeight="500"/>
+    <androidx.recyclerview.widget.COUIRecyclerView
+        android:id="@+id/all_tile_rv"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+</com.oplus.systemui.qs.base.widget.MaxHeightAndWidthLinearLayout>

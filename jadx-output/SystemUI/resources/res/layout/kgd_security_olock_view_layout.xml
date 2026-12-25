@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.keyguard.security.view.OplusKeyguardOlockView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/oplusos_kgd_olock_view"
+    android:visibility="gone"
+    android:clickable="false"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/keyguard_olock_lock_icon_margin_top"
+            android:src="@drawable/olock_lock_icon"/>
+        <TextView
+            android:textSize="@dimen/keyguard_olock_title_text_size"
+            android:textColor="@color/kgd_olock_text_color"
+            android:layout_gravity="center_horizontal"
+            android:id="@+id/olock_title_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/keyguard_olock_title_from_top"
+            android:text="@string/accessibility_lock_icon"
+            android:fontFamily="OPPO Sans 4.0"
+            android:textFontWeight="500"/>
+        <TextView
+            android:textSize="@dimen/keyguard_olock_unlock_text_size"
+            android:textColor="@color/kgd_olock_text_tips_color"
+            android:gravity="center_horizontal"
+            android:layout_gravity="center_horizontal"
+            android:id="@+id/olock_tips_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/keyguard_olock_tips_from_top"
+            android:minWidth="@dimen/keyguard_olock_tips_height"
+            android:text="@string/keyguard_olock_tips_device_enter_olock"
+            android:maxLines="2"
+            android:fontFamily="OPPO Sans 4.0"
+            android:textFontWeight="400"/>
+        <Button
+            android:textSize="@dimen/keyguard_olock_unlock_text_size"
+            android:textColor="@color/kgd_security_show_pwd_btn_text_color_selector"
+            android:gravity="center"
+            android:layout_gravity="bottom|center_horizontal"
+            android:id="@+id/olock_unlock_button"
+            android:background="@drawable/olock_unlock_button_bg"
+            android:layout_width="@dimen/keyguard_olock_unlock_width"
+            android:layout_height="@dimen/keyguard_olock_unlock_height"
+            android:layout_marginTop="@dimen/keyguard_olock_unlock_from_top"
+            android:minWidth="@dimen/kgd_security_min_button_width"
+            android:text="@string/keyguard_olock_button_unlock"
+            android:singleLine="true"
+            android:textAllCaps="false"
+            android:fontFamily="OPPO Sans 4.0"
+            android:paddingStart="@dimen/kgd_security_button_radius"
+            android:paddingEnd="@dimen/kgd_security_button_radius"
+            android:textFontWeight="500"/>
+        <TextView
+            android:textSize="@dimen/keyguard_olock_appeal_text_size"
+            android:textColor="@color/kgd_olock_appeal"
+            android:gravity="center_horizontal"
+            android:layout_gravity="center_horizontal"
+            android:id="@+id/olock_appeal_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/keyguard_olock_appeal_from_top"
+            android:maxWidth="@dimen/keyguard_olock_appeal_width"
+            android:minWidth="@dimen/keyguard_olock_appeal_height"
+            android:text="@string/keyguard_olock_button_appeal"
+            android:maxLines="2"
+            android:fontFamily="OPPO Sans 4.0"
+            android:textFontWeight="400"/>
+    </LinearLayout>
+    <include layout="@layout/kgd_security_switch_widget_layout"/>
+</com.oplus.keyguard.security.view.OplusKeyguardOlockView>

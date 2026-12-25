@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="start|bottom"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/Keyguard_fp_ql_recycle_title_layout_height">
+    <TextView
+        android:textSize="@dimen/Keyguard_fp_ql_recommend_item_text_view_size"
+        android:textColor="?attr/couiColorPrimaryNeutral"
+        android:layout_gravity="start|center_vertical"
+        android:id="@+id/fp_ql_fragment_recycle_title_text_view"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:singleLine="true"
+        android:fontFamily="sans-serif-medium"
+        android:layout_marginStart="@dimen/Keyguard_fp_ql_title_margin_start_or_end"
+        android:layout_marginEnd="@dimen/Keyguard_fp_ql_title_margin_start_or_end"/>
+</LinearLayout>

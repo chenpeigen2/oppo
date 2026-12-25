@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="aod_surface_background_frame_height">4dp</dimen>
+    <dimen name="aod_surface_notification_top">62dp</dimen>
+    <dimen name="aod_surface_screen_height">165dp</dimen>
+    <dimen name="aod_surface_screen_height_standard">652dp</dimen>
+    <dimen name="aod_surface_screen_width">176dp</dimen>
+    <dimen name="aod_surface_screen_width_standard">698dp</dimen>
+    <dimen name="keyguard_oplus_tips_view_margin_horizontal">40dp</dimen>
+    <dimen name="oplus_biometric_icon_height">68dp</dimen>
+    <dimen name="oplus_biometric_icon_paddingBottom">16dp</dimen>
+    <dimen name="oplus_biometric_icon_paddingTop">28dp</dimen>
+    <dimen name="oplus_biometric_icon_width">68dp</dimen>
+    <dimen name="oplus_pattern_biometric_dialog_PatternView_marginStart">193dp</dimen>
+</resources>

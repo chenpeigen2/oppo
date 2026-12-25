@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.oplus.systemui.qs.base.seek.OplusQsVerticalSeekBar
+        android:layout_gravity="center"
+        android:id="@+id/vertical_seekbar"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:importantForAccessibility="yes"
+        android:mirrorForRtl="true"
+        android:splitTrack="false"
+        app:couiVerticalSeekBarBackGroundEnlargeScale="1"
+        app:couiVerticalSeekBarBackgroundColor="@color/qs_seekbar_background_color"
+        app:couiVerticalSeekBarBackgroundRadius="@dimen/qs_tile_corner_radius_default"
+        app:couiVerticalSeekBarBackgroundWidth="66dp"
+        app:couiVerticalSeekBarMaxHeight="0dp"
+        app:couiVerticalSeekBarProgressColor="@color/qs_seekbar_progress_color"
+        app:couiVerticalSeekBarProgressFull="true"
+        app:couiVerticalSeekBarProgressPaddingVertical="@dimen/qs_tile_corner_radius_default"
+        app:couiVerticalSeekBarShowThumb="false"/>
+</merge>

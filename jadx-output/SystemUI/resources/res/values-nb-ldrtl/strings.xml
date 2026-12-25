@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dual_shade_educational_tooltip_notifs">Sveip fra øverst til høyre for å åpne varsler</string>
+    <string name="dual_shade_educational_tooltip_qs">Sveip fra øverst til venstre for å åpne hurtiginnstillingene</string>
+</resources>

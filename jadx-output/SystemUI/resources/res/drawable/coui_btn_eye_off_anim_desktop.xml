@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:drawable="@drawable/_coui_btn_eye_off_anim_desktop__0_res_0x7f08034e">
+    <target
+        android:name="_R_G_L_2_C_0"
+        android:animation="@drawable/_coui_btn_eye_off_anim_desktop__1_res_0x7f08034f"/>
+    <target
+        android:name="_R_G_L_1_C_0"
+        android:animation="@drawable/_coui_btn_eye_off_anim_desktop__2_res_0x7f080350"/>
+    <target
+        android:name="_R_G_L_1_G"
+        android:animation="@drawable/_coui_btn_eye_off_anim_desktop__3_res_0x7f080351"/>
+    <target
+        android:name="_R_G_L_0_G_D_0_P_0"
+        android:animation="@drawable/_coui_btn_eye_off_anim_desktop__4_res_0x7f080352"/>
+    <target
+        android:name="time_group"
+        android:animation="@drawable/_coui_btn_eye_off_anim_desktop__5_res_0x7f080353"/>
+</animated-vector>

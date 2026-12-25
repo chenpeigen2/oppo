@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:drawable="@drawable/vd_autorotate">
+    <target
+        android:name="box_group"
+        android:animation="@drawable/_qs_auto_rotate_icon_on__0_res_0x7f080599"/>
+    <target
+        android:name="arrow_group_a"
+        android:animation="@drawable/_qs_auto_rotate_icon_on__1_res_0x7f08059a"/>
+    <target
+        android:name="arrow_group_b"
+        android:animation="@drawable/_qs_auto_rotate_icon_on__2_res_0x7f08059b"/>
+    <target
+        android:name="box_path_a"
+        android:animation="@drawable/_qs_auto_rotate_icon_on__3_res_0x7f08059c"/>
+    <target
+        android:name="box_path_b"
+        android:animation="@drawable/_qs_auto_rotate_icon_on__4_res_0x7f08059d"/>
+</animated-vector>

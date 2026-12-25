@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="icon_sample_size">60dp</dimen>
+    <dimen name="ux_foreground_size_end">60dp</dimen>
+    <dimen name="ux_foreground_size_start">44dp</dimen>
+    <dimen name="ux_icon_size_end">60dp</dimen>
+    <dimen name="ux_icon_size_start">44dp</dimen>
+</resources>

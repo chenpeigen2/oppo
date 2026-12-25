@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/oplus_notification_overlay"
+    android:visibility="invisible"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:forceHasOverlappingRendering="false">
+    <com.oplus.systemui.notification.row.overlay.NotificationOverlayBackgroundView
+        android:id="@+id/oplus_notification_overlay_bg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+    <FrameLayout
+        android:id="@+id/oplus_notification_overlay_text_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <com.oplus.systemui.notification.row.overlay.NotificationInfoTextView
+            android:textSize="@dimen/stacked_notification_summary_info_text_size"
+            android:textColor="@color/coui_color_label_primary"
+            android:ellipsize="end"
+            android:id="@+id/oplus_notification_overlay_text"
+            android:paddingBottom="@dimen/stacked_notification_summary_info_padding_bottom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:singleLine="true"
+            android:fontFamily="sans-serif-medium"
+            android:textAlignment="center"
+            android:paddingHorizontal="@dimen/stacked_notification_summary_info_padding_horizontal"/>
+    </FrameLayout>
+</FrameLayout>

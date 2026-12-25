@@ -1,0 +1,81 @@
+package com.android.systemui.qs;
+
+/* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+/* loaded from: classes6.dex */
+public abstract class TileStateToProtoKt {
+    /* JADX WARN: Removed duplicated region for block: B:14:0x0044  */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public static final com.android.systemui.qs.nano.QsTileState toProto(com.android.systemui.plugins.qs.QSTile.State r5) {
+        /*
+            java.lang.String r0 = r5.spec
+            boolean r0 = android.text.TextUtils.isEmpty(r0)
+            if (r0 == 0) goto La
+            r5 = 0
+            return r5
+        La:
+            com.android.systemui.qs.nano.QsTileState r0 = new com.android.systemui.qs.nano.QsTileState
+            r0.<init>()
+            java.lang.String r1 = r5.spec
+            java.lang.String r2 = "custom("
+            r3 = 0
+            boolean r1 = kotlin.text.StringsKt__StringsJVMKt.startsWith(r1, r2, r3)
+            if (r1 == 0) goto L35
+            com.android.systemui.util.nano.ComponentNameProto r1 = new com.android.systemui.util.nano.ComponentNameProto
+            r1.<init>()
+            java.lang.String r2 = r5.spec
+            android.content.ComponentName r2 = com.android.systemui.qs.external.CustomTile.getComponentFromSpec(r2)
+            java.lang.String r4 = r2.getPackageName()
+            r1.packageName = r4
+            java.lang.String r2 = r2.getClassName()
+            r1.className = r2
+            r0.setComponentName(r1)
+            goto L3a
+        L35:
+            java.lang.String r1 = r5.spec
+            r0.setSpec(r1)
+        L3a:
+            int r1 = r5.state
+            r2 = 1
+            r4 = 2
+            if (r1 == 0) goto L44
+            if (r1 == r2) goto L48
+            if (r1 == r4) goto L46
+        L44:
+            r1 = r3
+            goto L49
+        L46:
+            r1 = r4
+            goto L49
+        L48:
+            r1 = r2
+        L49:
+            r0.state = r1
+            java.lang.CharSequence r1 = r5.label
+            if (r1 == 0) goto L56
+            java.lang.String r1 = r1.toString()
+            r0.setLabel(r1)
+        L56:
+            java.lang.CharSequence r1 = r5.secondaryLabel
+            if (r1 == 0) goto L61
+            java.lang.String r1 = r1.toString()
+            r0.setSecondaryLabel(r1)
+        L61:
+            java.lang.String r5 = r5.expandedAccessibilityClassName
+            java.lang.Class<android.widget.Switch> r1 = android.widget.Switch.class
+            java.lang.String r1 = r1.getName()
+            boolean r5 = kotlin.jvm.internal.Intrinsics.areEqual(r5, r1)
+            if (r5 == 0) goto L77
+            int r5 = r0.state
+            if (r5 != r4) goto L74
+            r3 = r2
+        L74:
+            r0.setBooleanState(r3)
+        L77:
+            return r0
+        */
+        throw new UnsupportedOperationException("Method not decompiled: com.android.systemui.qs.TileStateToProtoKt.toProto(com.android.systemui.plugins.qs.QSTile$State):com.android.systemui.qs.nano.QsTileState");
+    }
+}

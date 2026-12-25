@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.systemui.qs.OplusQuickStatusBarHeader xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/header"
+    android:background="@null"
+    android:paddingTop="@dimen/quick_qs_status_bar_padding_top"
+    android:clickable="false"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/quick_qs_status_bar_height"
+    android:baselineAligned="false">
+    <LinearLayout
+        android:gravity="start|center_vertical"
+        android:layout_gravity="start|center_vertical"
+        android:orientation="horizontal"
+        android:id="@+id/qs_clock_container"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:layout_width="wrap_content"
+        android:layout_height="18dp">
+        <include
+            android:id="@+id/qs_carrier_text"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginStart="@dimen/qs_header_panel_side_padding"
+            layout="@layout/oplus_qs_carrier"/>
+    </LinearLayout>
+    <include layout="@layout/quick_qs_status_icons"/>
+</com.oplus.systemui.qs.OplusQuickStatusBarHeader>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+    <actions>
+        <item name="coloros.intent.action.PAPER_RESTORE_SCANNER"/>
+        <item name="coloros.intent.action.FORMULA_SCANNER"/>
+        <item name="coloros.intent.action.EXCEL_SCANNER"/>
+        <item name="coloros.intent.action.SCANNER_MAIN_PAGE"/>
+        <item name="market.intent.action.MAIN_OPEN"/>
+        <item name="coloros.intent.action.DOCUMENT_CONVERT"/>
+        <item name="coloros.intent.action.PIC_PDF_CONVERT"/>
+        <item name="coloros.intent.action.HQ_DOC_SCANNER"/>
+    </actions>
+    <meta
+        AppCode="20148"
+        aiunit_download_enable="true"
+        aiunit_download_group="ai_scan,doc_scan"
+        color_material_enable="true"
+        com.oplus.aiunit.auth_style="0"
+        com.oplus.ocs.aiunit.authentication_style="interOcs"
+        document_support_version="1"
+        isSupport_HQ_DocScan="true"
+        is_export="false"
+        is_integrated_version="true"
+        is_light="true"
+        is_support_unified_translate="true"
+        protocol_version_codes="209"
+        supportSpeechAssist="true"
+        support_custom_main_page="true"
+        support_deeplink="true"
+        support_document_convert="true"
+        support_scan_course="true"
+        versionCommit="aed4b18"
+        versionDate="260409"/>
+</config>

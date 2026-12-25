@@ -1,0 +1,14 @@
+package com.oplus.systemui.panelanimation.dragger;
+
+import com.android.systemui.log.LogBuffer;
+import com.android.systemui.log.LogBufferFactory;
+
+/* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+/* loaded from: classes4.dex */
+public final class OplusPanelAnimationModule {
+    public static final OplusPanelAnimationModule INSTANCE = new OplusPanelAnimationModule();
+
+    public final LogBuffer providePanelAnimationLogBuffer(LogBufferFactory logBufferFactory) {
+        return LogBufferFactory.create$default(logBufferFactory, "PanelAnimationLog", 1000, false, null, 28);
+    }
+}

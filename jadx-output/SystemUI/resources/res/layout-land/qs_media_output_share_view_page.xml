@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:importantForAccessibility="no">
+    <TextView
+        android:textSize="20sp"
+        android:textColor="?attr/couiColorLabelPrimary"
+        android:ellipsize="end"
+        android:gravity="center_horizontal"
+        android:id="@+id/qs_media_output_share_device_title"
+        android:paddingTop="22dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="66dp"
+        android:maxLines="2"
+        android:fontFamily="OPlusSans SC 3.5"
+        android:textDirection="locale"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:textFontWeight="500"/>
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+        <ImageView
+            android:layout_gravity="center_horizontal"
+            android:id="@+id/qs_media_output_share_device_icon"
+            android:layout_width="@dimen/oplus_qs_media_bt_connect_page_width"
+            android:layout_height="@dimen/oplus_qs_media_bt_connect_page_height"
+            android:layout_marginTop="10dp"
+            android:scaleType="fitCenter"
+            android:adjustViewBounds="true"/>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

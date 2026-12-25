@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:paddingTop="@dimen/dialog_tethering_padding_top"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <TextView
+        android:textAppearance="@style/couiTextAppearanceDescription"
+        android:textSize="@dimen/dialog_tethering_title_size"
+        android:textColor="?attr/couiColorSecondNeutral"
+        android:id="@+id/tethering_entitlement_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/vzw_hotspot_mhs_loading"
+        android:singleLine="true"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <com.coui.appcompat.progressbar.COUILottieLoadingView
+        android:id="@+id/pb_tethering_entitlement"
+        android:clickable="true"
+        android:layout_width="@dimen/dialog_tethering_loading_size"
+        android:layout_height="@dimen/dialog_tethering_loading_size"
+        android:layout_marginTop="@dimen/dialog_tethering_loading_margin_top"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tethering_entitlement_title"
+        style="@style/Widget.COUI.COUILottieLoadingView"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

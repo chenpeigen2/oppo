@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="2000dp"
+    android:width="2800dp"
+    android:viewportWidth="2800"
+    android:viewportHeight="2000">
+    <group>
+        <clip-path android:pathData="M0,0h2800v2000h-2800z"/>
+        <path
+            android:fillColor="#f7f8fc"
+            android:pathData="M0,0h2800v2000h-2800z"/>
+        <group>
+            <clip-path android:pathData="M0,0h2800v2000h-2800z"/>
+            <path
+                android:fillColor="@drawable/_study_space_bg__0_res_0x7f080600"
+                android:pathData="M0,0h2800v2000h-2800z"/>
+            <path
+                android:fillColor="@drawable/_study_space_bg__1_res_0x7f080601"
+                android:pathData="M107,1937.6m-338.3,0a338.3,338.3 0,1 1,676.6 0a338.3,338.3 0,1 1,-676.6 0"
+                android:strokeAlpha="0.4"
+                android:fillAlpha="0.32"/>
+            <path
+                android:fillColor="@drawable/_study_space_bg__2_res_0x7f080602"
+                android:pathData="M250.8,1821a52.8,41.4 51.1,1 0,66.3 82.2a52.8,41.4 51.1,1 0,-66.3 -82.2z"
+                android:strokeAlpha="0.3"
+                android:fillAlpha="0.3"/>
+            <path
+                android:fillColor="@drawable/_study_space_bg__3_res_0x7f080603"
+                android:pathData="M75.2,1712.4a52.6,67.2 105,1 0,129.7 34.8a52.6,67.2 105,1 0,-129.7 -34.8z"
+                android:strokeAlpha="0.4"
+                android:fillAlpha="0.4"/>
+            <path
+                android:fillColor="@drawable/_study_space_bg__4_res_0x7f080604"
+                android:pathData="M2850,27.2m156.7,584.7a605.3,605.3 120,1 1,-313.3 -1169.4a605.3,605.3 120,1 1,313.3 1169.4"
+                android:strokeAlpha="0.4"
+                android:fillAlpha="0.32"/>
+            <path
+                android:fillColor="@drawable/_study_space_bg__5_res_0x7f080605"
+                android:pathData="M2409.3,30.7a130.3,99.6 67.7,1 0,98.7 241.1a130.3,99.6 67.7,1 0,-98.7 -241.1z"
+                android:strokeAlpha="0.4"
+                android:fillAlpha="0.4"/>
+        </group>
+    </group>
+</vector>

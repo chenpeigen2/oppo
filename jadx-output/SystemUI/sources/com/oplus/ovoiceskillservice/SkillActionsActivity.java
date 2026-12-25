@@ -1,0 +1,110 @@
+package com.oplus.ovoiceskillservice;
+
+import android.app.Activity;
+import android.content.Intent;
+import android.os.Bundle;
+import android.util.Log;
+import com.oplus.ovoiceskillservice.utils.SkillActionUtils;
+import java.lang.reflect.Method;
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.Map;
+import org.json.JSONException;
+import org.json.JSONObject;
+
+/* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+/* loaded from: classes8.dex */
+public class SkillActionsActivity extends Activity {
+    private static final String TAG = "OVSS.SkillActionsActivity";
+
+    @Override // android.app.Activity
+    public void onCreate(Bundle bundle) {
+        Log.d(TAG, "onCreate");
+        super.onCreate(bundle);
+        try {
+            SkillActionUtils.load(this);
+            OVoiceSkillSDK.initialize(this, new OVoiceConnectionCallback() { // from class: com.oplus.ovoiceskillservice.SkillActionsActivity.1
+                @Override // com.oplus.ovoiceskillservice.OVoiceConnectionCallback
+                public void onServiceConnected() {
+                    Log.d(SkillActionsActivity.TAG, "onServiceConnected");
+                    try {
+                        for (String str : SkillActionUtils.getActionListenerMap().keySet()) {
+                            Map<String, Method> regActionMap = SkillActionUtils.getRegActionMap(str);
+                            if (regActionMap != null && regActionMap.size() > 0) {
+                                OVoiceSkillSDK.registerActionExecutionCallback(new ArrayList(regActionMap.keySet()), (SkillActionListenerWrapper) SkillActionUtils.getActionListener(str));
+                            }
+                        }
+                    } catch (Exception e) {
+                        Log.e(SkillActionsActivity.TAG, "onServiceConnected error", e);
+                    }
+                }
+
+                @Override // com.oplus.ovoiceskillservice.OVoiceConnectionCallback
+                public void onServiceDisconnected() {
+                    Log.d(SkillActionsActivity.TAG, "onServiceDisconnected");
+                }
+            });
+        } catch (Exception e) {
+            Log.e(TAG, "onCreate error", e);
+        }
+    }
+
+    @Override // android.app.Activity
+    public void onDestroy() {
+        Log.d(TAG, "onDestroy");
+        super.onDestroy();
+        OVoiceSkillSDK.deinitialize();
+    }
+
+    @Override // android.app.Activity
+    public void onNewIntent(Intent intent) {
+        super.onNewIntent(intent);
+        Log.d(TAG, "new intent received");
+    }
+
+    @Override // android.app.Activity
+    public void onResume() {
+        Log.d(TAG, "onResume");
+        super.onResume();
+        finish();
+    }
+
+    @Override // android.app.Activity
+    public void onStart() {
+        Log.d(TAG, "onStart");
+        super.onStart();
+        if (getIntent() == null) {
+            return;
+        }
+        try {
+            String stringExtra = getIntent().getStringExtra("ovms_uri_path");
+            Log.d(TAG, "OVMS_URI_PATH: " + stringExtra);
+            if (stringExtra == null) {
+                stringExtra = "";
+            }
+            SkillActionListenerWrapper skillActionListenerWrapper = (SkillActionListenerWrapper) SkillActionUtils.getActionListener(stringExtra);
+            String stringExtra2 = getIntent().getStringExtra("ovms_call_args");
+            if (skillActionListenerWrapper != null && stringExtra2 != null) {
+                try {
+                    JSONObject jSONObject = new JSONObject(stringExtra2);
+                    HashMap map = new HashMap();
+                    for (String str : jSONObject.keySet()) {
+                        map.put(str, jSONObject.getString(str));
+                    }
+                    skillActionListenerWrapper.setParameters(map);
+                } catch (JSONException e) {
+                    Log.e(TAG, "json parse error", e);
+                }
+            }
+            OVoiceSkillSDK.newSkillSession(getIntent(), skillActionListenerWrapper);
+        } catch (Exception unused) {
+            Log.e(TAG, "onStart error");
+        }
+    }
+
+    @Override // android.app.Activity
+    public void onStop() {
+        Log.d(TAG, "onStop");
+        super.onStop();
+    }
+}

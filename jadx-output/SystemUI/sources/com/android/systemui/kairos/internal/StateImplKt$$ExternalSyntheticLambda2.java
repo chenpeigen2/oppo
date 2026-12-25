@@ -1,0 +1,31 @@
+package com.android.systemui.kairos.internal;
+
+import com.android.systemui.kairos.MergeKt$$ExternalSyntheticOutline0;
+import com.android.systemui.kairos.internal.store.ArrayMapK;
+import com.android.systemui.kairos.internal.store.MapK;
+import com.android.systemui.kairos.internal.store.NoValue;
+import kotlin.jvm.functions.Function2;
+import kotlin.jvm.functions.Function4;
+
+/* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+/* loaded from: classes6.dex */
+public final /* synthetic */ class StateImplKt$$ExternalSyntheticLambda2 implements Function2 {
+    public /* synthetic */ Init f$0;
+    public /* synthetic */ Init f$1;
+    public /* synthetic */ Init f$2;
+    public /* synthetic */ Function4 f$3;
+
+    @Override // kotlin.jvm.functions.Function2
+    public final Object invoke(Object obj, Object obj2) {
+        Init init = this.f$0;
+        Init init2 = this.f$1;
+        Init init3 = this.f$2;
+        Function4 function4 = this.f$3;
+        EvalScope evalScope = (EvalScope) obj;
+        Object[] objArrM5846unboximpl = ((ArrayMapK) ((MapK) obj2)).m5846unboximpl();
+        Object pushEvent = ArrayMapK.m5837containsKeyimpl(0, objArrM5846unboximpl) ? ((PullNode) ArrayMapK.m5841getValueimpl(0, objArrM5846unboximpl)).getPushEvent(0, evalScope) : MergeKt$$ExternalSyntheticOutline0.m((StateImpl) init.connect(evalScope), evalScope);
+        Object obj3 = objArrM5846unboximpl[1];
+        NoValue noValue = NoValue.INSTANCE;
+        return function4.invoke(evalScope, pushEvent, obj3 != noValue ? ((PullNode) ArrayMapK.m5841getValueimpl(1, objArrM5846unboximpl)).getPushEvent(0, evalScope) : MergeKt$$ExternalSyntheticOutline0.m((StateImpl) init2.connect(evalScope), evalScope), objArrM5846unboximpl[2] != noValue ? ((PullNode) ArrayMapK.m5841getValueimpl(2, objArrM5846unboximpl)).getPushEvent(0, evalScope) : MergeKt$$ExternalSyntheticOutline0.m((StateImpl) init3.connect(evalScope), evalScope));
+    }
+}

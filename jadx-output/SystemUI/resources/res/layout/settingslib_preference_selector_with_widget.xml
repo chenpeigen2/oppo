@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.settingslib.widget.DrawableStateLinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:theme="?attr/expressiveSelectorWithWidgetPreferenceTheme"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    style="?attr/expressiveSelectorWithWidgetPreferenceRootLayoutStyle">
+    <LinearLayout
+        android:id="@android:id/widget_frame"
+        style="?attr/expressiveSelectorWithWidgetPreferenceWidgetFrameStyle"/>
+    <include layout="@layout/settingslib_expressive_preference_icon_frame"/>
+    <LinearLayout style="?attr/expressiveSelectorWithWidgetPreferenceTextContainerStyle">
+        <TextView
+            android:id="@android:id/title"
+            style="?attr/expressiveSelectorWithWidgetPreferenceTitleStyle"/>
+        <LinearLayout
+            android:id="@+id/summary_container"
+            style="?attr/expressiveSelectorWithWidgetPreferenceSummaryContainerStyle">
+            <TextView
+                android:id="@android:id/summary"
+                style="?attr/expressiveSelectorWithWidgetPreferenceSummaryStyle"/>
+            <TextView
+                android:id="@+id/appendix"
+                style="?attr/expressiveSelectorWithWidgetPreferenceAppendixStyle"/>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/selector_extra_widget_container"
+        style="?attr/expressiveSelectorWithWidgetPreferenceExtraWidgetContainerStyle">
+        <include layout="@layout/settingslib_expressive_two_target_divider"/>
+        <ImageView
+            android:id="@+id/selector_extra_widget"
+            style="?attr/expressiveSelectorWithWidgetPreferenceExtraWidgetImageStyle"/>
+    </LinearLayout>
+</com.android.settingslib.widget.DrawableStateLinearLayout>

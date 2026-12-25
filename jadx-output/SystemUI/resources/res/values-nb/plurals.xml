@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="one">For %d dag siden</item>
+        <item quantity="other">For %d dager siden</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="one">For %d min siden</item>
+        <item quantity="other">For %d min siden</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="one">For %d år siden</item>
+        <item quantity="other">For %d år siden</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Side %1$d av %2$d</item>
+        <item quantity="other">Sidene %1$d av %2$d</item>
+    </plurals>
+    <plurals name="flashback_support_app_unit">
+        <item quantity="one">%d app</item>
+        <item quantity="other">%d apper</item>
+    </plurals>
+    <plurals name="keyguard_countdown_password_times">
+        <item quantity="one">Prøv på nytt om %d sekund</item>
+        <item quantity="other">Prøv på nytt om %d sekunder</item>
+    </plurals>
+    <plurals name="keyguard_face_failed_attempts_countdown">
+        <item quantity="one">Ansiktsgjenkjenning kan ikke brukes nå. Prøv på nytt om %d sekund.</item>
+        <item quantity="other">Ansiktsgjenkjenning kan ikke brukes nå. Prøv på nytt om %d sekunder.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_failed_attempts_countdown">
+        <item quantity="one">Opplåsing med Ansiktsgjenkjenning eller fingeravtrykk kan ikke brukes nå. Prøv på nytt om %d sekund.</item>
+        <item quantity="other">Opplåsing med Ansiktsgjenkjenning eller fingeravtrykk kan ikke brukes nå. Prøv på nytt om %d sekunder.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_failed_attempts_countdown">
+        <item quantity="one">Opplåsing med fingeravtrykk kan ikke brukes nå. Prøv på nytt om %d sekund.</item>
+        <item quantity="other">Opplåsing med fingeravtrykk kan ikke brukes nå. Prøv på nytt om %d sekunder.</item>
+    </plurals>
+    <plurals name="keyguard_olock_too_many_failed_attempts_countdown">
+        <item quantity="one">Prøv igjen om %d sekund</item>
+        <item quantity="other">Prøv igjen om %d sekunder</item>
+    </plurals>
+    <plurals name="keyguard_password_failed_attempts_countdown">
+        <item quantity="one">Telefon låst. Prøv på nytt om %d sekund.</item>
+        <item quantity="other">Telefon låst. Prøv på nytt om %d sekunder.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d nytt varsel</item>
+        <item quantity="other">%d nye varsler</item>
+    </plurals>
+    <plurals name="new_notification_count">
+        <item quantity="one">%d varsel</item>
+        <item quantity="other">%d varsler</item>
+    </plurals>
+    <plurals name="notification_child_count">
+        <item quantity="one">%d varsel</item>
+        <item quantity="other">%d varsler</item>
+    </plurals>
+    <plurals name="notification_count_content">
+        <item quantity="one">Du har %1$d nytt varsel fra det klonede systemet. Bytt til det klonede systemet for å vise det.</item>
+        <item quantity="other">Du har %1$d nye varsler fra det klonede systemet. Bytt til det klonede systemet for å vise dem.</item>
+    </plurals>
+    <plurals name="notification_count_content_from_main">
+        <item quantity="one">Du har %1$d nytt varsel fra hovedsystemet. Bytt til hovedsystemet for å vise det.</item>
+        <item quantity="other">Du har %1$d nye varsler fra hovedsystemet. Bytt til hovedsystemet for å vise dem.</item>
+    </plurals>
+    <plurals name="notification_hidden_content">
+        <item quantity="one">%d varsel</item>
+        <item quantity="other">%d varsler</item>
+    </plurals>
+    <plurals name="oplus_qs_more_button_fgs_adaptation">
+        <item quantity="one">%d aktiv tjeneste</item>
+        <item quantity="other">%d aktive tjenester</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_notify_des">
+        <item quantity="one">Enheten går over i superstrømsparingsmodus om %d sekund. Bare enkelte apper kan brukes, og du kan ikke avslutte modusen manuelt. Den avsluttes automatisk etter at enheten er ladet til 2 %%.</item>
+        <item quantity="other">Enheten går over i superstrømsparingsmodus om %d sekunder. Bare enkelte apper kan brukes, og du kan ikke avslutte modusen manuelt. Den avsluttes automatisk etter at enheten er ladet til 2 %%.</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_unlock_des">
+        <item quantity="one">Enheten går over i superstrømsparingsmodus om %d sekund. Bare enkelte apper kan brukes, og du kan ikke avslutte modusen manuelt. Den avsluttes automatisk etter at enheten er ladet til 2 %%.</item>
+        <item quantity="other">Enheten går over i superstrømsparingsmodus om %d sekunder. Bare enkelte apper kan brukes, og du kan ikke avslutte modusen manuelt. Den avsluttes automatisk etter at enheten er ladet til 2 %%.</item>
+    </plurals>
+    <plurals name="qs_detail_hotspot_ap_device">
+        <item quantity="one">%s enhet er tilkoblet</item>
+        <item quantity="other">%s enheter er tilkoblet</item>
+    </plurals>
+    <plurals name="qs_hotspot_secondary_label_platform_devices">
+        <item quantity="one">%d enhet</item>
+        <item quantity="other">%d enheter</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d nytt varsel</item>
+        <item quantity="other">%d nye varsler</item>
+    </plurals>
+</resources>

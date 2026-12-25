@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="one">Před %d dnem</item>
+        <item quantity="few">Před %d dny</item>
+        <item quantity="many">Před %d dny</item>
+        <item quantity="other">Před %d dny</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="one">Před %d min</item>
+        <item quantity="few">Před %d min</item>
+        <item quantity="many">Před %d min</item>
+        <item quantity="other">Před %d min</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="one">Před %d r.</item>
+        <item quantity="few">Před %d r.</item>
+        <item quantity="many">Před %d r.</item>
+        <item quantity="other">Před %d r.</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Strana %1$d / %2$d</item>
+        <item quantity="few">Strana %1$d / %2$d</item>
+        <item quantity="many">Strana %1$d / %2$d</item>
+        <item quantity="other">Strana %1$d / %2$d</item>
+    </plurals>
+    <plurals name="flashback_support_app_unit">
+        <item quantity="one">%d aplikace</item>
+        <item quantity="few">%d aplikace</item>
+        <item quantity="many">Aplikací: %d</item>
+        <item quantity="other">Aplikací: %d</item>
+    </plurals>
+    <plurals name="keyguard_countdown_password_times">
+        <item quantity="one">Zkuste to znovu za %d s</item>
+        <item quantity="few">Zkuste to znovu za %d s</item>
+        <item quantity="many">Zkuste to znovu za %d s</item>
+        <item quantity="other">Zkuste to znovu za %d s</item>
+    </plurals>
+    <plurals name="keyguard_face_failed_attempts_countdown">
+        <item quantity="one">Odemykání pomocí tváře nyní nelze použít. Zkuste to znovu za %d s.</item>
+        <item quantity="few">Odemykání pomocí tváře nyní nelze použít. Zkuste to znovu za %d s.</item>
+        <item quantity="many">Odemykání pomocí tváře nyní nelze použít. Zkuste to znovu za %d s.</item>
+        <item quantity="other">Odemykání pomocí tváře nyní nelze použít. Zkuste to znovu za %d s.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_failed_attempts_countdown">
+        <item quantity="one">Odemykání otiskem prstu nebo pomocí tváře nyní nelze použít. Zkuste to znovu za %d s.</item>
+        <item quantity="few">Odemykání otiskem prstu nebo pomocí tváře nyní nelze použít. Zkuste to znovu za %d s.</item>
+        <item quantity="many">Odemykání otiskem prstu nebo pomocí tváře nyní nelze použít. Zkuste to znovu za %d s.</item>
+        <item quantity="other">Odemykání otiskem prstu nebo pomocí tváře nyní nelze použít. Zkuste to znovu za %d s.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_failed_attempts_countdown">
+        <item quantity="one">Odemykání otiskem prstu nyní nelze použít. Zkuste to znovu za %d s.</item>
+        <item quantity="few">Odemykání otiskem prstu nyní nelze použít. Zkuste to znovu za %d s.</item>
+        <item quantity="many">Odemykání otiskem prstu nyní nelze použít. Zkuste to znovu za %d s.</item>
+        <item quantity="other">Odemykání otiskem prstu nyní nelze použít. Zkuste to znovu za %d s.</item>
+    </plurals>
+    <plurals name="keyguard_olock_too_many_failed_attempts_countdown">
+        <item quantity="one">Zkuste to znovu za %d sekundu</item>
+        <item quantity="few">Zkuste to znovu za %d sekund</item>
+        <item quantity="many">Zkuste to znovu za %d sekund</item>
+        <item quantity="other">Zkuste to znovu za %d sekund</item>
+    </plurals>
+    <plurals name="keyguard_password_failed_attempts_countdown">
+        <item quantity="one">Telefon je uzamčen. Zkuste to znovu za %d s.</item>
+        <item quantity="few">Telefon je uzamčen. Zkuste to znovu za %d s.</item>
+        <item quantity="many">Telefon je uzamčen. Zkuste to znovu za %d s.</item>
+        <item quantity="other">Telefon je uzamčen. Zkuste to znovu za %d s.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d nové oznámení</item>
+        <item quantity="few">%d nová oznámení</item>
+        <item quantity="many">%d nového oznámení</item>
+        <item quantity="other">%d nových oznámení</item>
+    </plurals>
+    <plurals name="new_notification_count">
+        <item quantity="one">%d oznámení</item>
+        <item quantity="few">%d oznámení</item>
+        <item quantity="many">%d oznámení</item>
+        <item quantity="other">%d oznámení</item>
+    </plurals>
+    <plurals name="notification_child_count">
+        <item quantity="one">%d oznámení</item>
+        <item quantity="few">%d oznámení</item>
+        <item quantity="many">%d oznámení</item>
+        <item quantity="other">%d oznámení</item>
+    </plurals>
+    <plurals name="notification_count_content">
+        <item quantity="one">Máte %1$d nové oznámení z klonu systému. Zobrazíte jej přepnutím do klonu.</item>
+        <item quantity="few">Máte %1$d nová oznámení od klonu systému. Zobrazíte je přepnutím na klon.</item>
+        <item quantity="many">Máte %1$d nových oznámení od klonu systému. Zobrazíte je přepnutím na klon.</item>
+        <item quantity="other">Máte nová oznámení z klonu systému. Počet: %1$d\n Zobrazíte je přepnutím do klonu.</item>
+    </plurals>
+    <plurals name="notification_count_content_from_main">
+        <item quantity="one">Máte %1$d nové oznámení z hlavního systému. Zobrazíte jej přepnutím do hlavního systému.</item>
+        <item quantity="few">Máte %1$d nová oznámení od hlavního systému. Zobrazíte je přepnutím na hlavní systém.</item>
+        <item quantity="many">Máte %1$d nových oznámení od hlavního systému. Zobrazíte je přepnutím na hlavní systém.</item>
+        <item quantity="other">Máte nová oznámení z hlavního systému. Počet: %1$d\n Zobrazíte je přepnutím do hlavního systému.</item>
+    </plurals>
+    <plurals name="notification_hidden_content">
+        <item quantity="one">%d oznámení</item>
+        <item quantity="few">%d oznámení</item>
+        <item quantity="many">%d oznámení</item>
+        <item quantity="other">%d oznámení</item>
+    </plurals>
+    <plurals name="oplus_qs_more_button_fgs_adaptation">
+        <item quantity="one">%d aktivní služba</item>
+        <item quantity="few">%d aktivní služby</item>
+        <item quantity="many">%d aktivních služeb</item>
+        <item quantity="other">%d aktivních služeb</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_notify_des">
+        <item quantity="one">Za %d sekundu zařízení přejde do super úsporného režimu. Lze používat pouze několik aplikací. Tento režim nelze ukončit ručně. Ukončí se automaticky po nabití zařízení na 2 %%.</item>
+        <item quantity="few">Za %d sekundy zařízení přejde do super úsporného režimu. Lze používat pouze několik aplikací. Tento režim nelze ukončit ručně. Ukončí se automaticky po nabití zařízení na 2 %%.</item>
+        <item quantity="many">Za %d sekund zařízení přejde do super úsporného režimu. Lze používat pouze několik aplikací. Tento režim nelze ukončit ručně. Ukončí se automaticky po nabití zařízení na 2 %%.</item>
+        <item quantity="other">Zařízení přejde do super úsporného režimu za %d s. Lze používat pouze několik aplikací. Tento režim nelze ukončit ručně. Ukončí se automaticky po nabití zařízení na 2 %%.</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_unlock_des">
+        <item quantity="one">Za %d sekundu zařízení přejde do super úsporného režimu. Lze používat pouze několik aplikací. Tento režim nelze ukončit ručně. Ukončí se automaticky po nabití zařízení na 2 %%.</item>
+        <item quantity="few">Za %d sekundy zařízení přejde do super úsporného režimu. Lze používat pouze několik aplikací. Tento režim nelze ukončit ručně. Ukončí se automaticky po nabití zařízení na 2 %%.</item>
+        <item quantity="many">Za %d sekund zařízení přejde do super úsporného režimu. Lze používat pouze několik aplikací. Tento režim nelze ukončit ručně. Ukončí se automaticky po nabití zařízení na 2 %%.</item>
+        <item quantity="other">Zařízení přejde do super úsporného režimu za %d s. Lze používat pouze několik aplikací. Tento režim nelze ukončit ručně. Ukončí se automaticky po nabití zařízení na 2 %%.</item>
+    </plurals>
+    <plurals name="qs_detail_hotspot_ap_device">
+        <item quantity="one">%s připojené zařízení</item>
+        <item quantity="few">Připojena %s zařízení</item>
+        <item quantity="many">Připojeno %s zařízení</item>
+        <item quantity="other">Připojeno více zařízení (%s)</item>
+    </plurals>
+    <plurals name="qs_hotspot_secondary_label_platform_devices">
+        <item quantity="one">%d zařízení</item>
+        <item quantity="few">%d zařízení</item>
+        <item quantity="many">%d zařízení</item>
+        <item quantity="other">%d zařízení</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d nové oznámení</item>
+        <item quantity="few">%d nová oznámení</item>
+        <item quantity="many">%d nových oznámení</item>
+        <item quantity="other">Nových oznámení: %d</item>
+    </plurals>
+</resources>

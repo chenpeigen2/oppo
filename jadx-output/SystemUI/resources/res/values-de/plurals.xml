@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="one">Vor %d Tag</item>
+        <item quantity="other">Vor %d Tagen</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="one">Vor %d Min.</item>
+        <item quantity="other">Vor %d Min.</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="one">Vor %d Jahr</item>
+        <item quantity="other">Vor %d Jahren</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Seite %1$d von %2$d</item>
+        <item quantity="other">Seite %1$d von %2$d</item>
+    </plurals>
+    <plurals name="flashback_support_app_unit">
+        <item quantity="one">%d App</item>
+        <item quantity="other">%d Apps</item>
+    </plurals>
+    <plurals name="keyguard_countdown_password_times">
+        <item quantity="one">Versuchen Sie es in %d Sekunde erneut</item>
+        <item quantity="other">Versuchen Sie es in %d Sekunden erneut</item>
+    </plurals>
+    <plurals name="keyguard_face_failed_attempts_countdown">
+        <item quantity="one">Die Gesichtsentsperrung kann jetzt nicht mehr verwendet werden. Versuchen Sie es erneut in %d Sekunde.</item>
+        <item quantity="other">Die Gesichtsentsperrung kann jetzt nicht mehr verwendet werden. Versuchen Sie es in %d Sekunden erneut.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_failed_attempts_countdown">
+        <item quantity="one">Fingerabdruck oder Gesichtsentsperrung können jetzt nicht mehr verwendet werden. Versuchen Sie es erneut in %d Sekunde.</item>
+        <item quantity="other">Fingerabdruck oder Gesichtsentsperrung können jetzt nicht mehr verwendet werden. Versuchen Sie es in %d Sekunden erneut.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_failed_attempts_countdown">
+        <item quantity="one">Die Fingerabdruck-Entsperrung kann jetzt nicht mehr verwendet werden. Versuchen Sie es erneut in %d Sekunde.</item>
+        <item quantity="other">Die Fingerabdruck-Entsperrung kann jetzt nicht mehr verwendet werden. Versuchen Sie es in %d Sekunden erneut.</item>
+    </plurals>
+    <plurals name="keyguard_olock_too_many_failed_attempts_countdown">
+        <item quantity="one">Versuchen Sie es in %d Sekunde erneut</item>
+        <item quantity="other">Versuchen Sie es in %d Sekunden erneut</item>
+    </plurals>
+    <plurals name="keyguard_password_failed_attempts_countdown">
+        <item quantity="one">Telefon gesperrt. Versuchen Sie es erneut in %d Sekunde.</item>
+        <item quantity="other">Telefon gesperrt. Versuchen Sie es in %d Sekunden erneut.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d neue Benachrichtigung</item>
+        <item quantity="other">%d neue Benachrichtigungen</item>
+    </plurals>
+    <plurals name="new_notification_count">
+        <item quantity="one">%d Benachrichtigung</item>
+        <item quantity="other">%d Benachrichtigungen</item>
+    </plurals>
+    <plurals name="notification_child_count">
+        <item quantity="one">%d Benachrichtigung</item>
+        <item quantity="other">%d Benachrichtigungen</item>
+    </plurals>
+    <plurals name="notification_count_content">
+        <item quantity="one">Sie haben %1$d neue Benachrichtigung vom Systemklon. Wechseln Sie zum Klon, um sie anzuzeigen.</item>
+        <item quantity="other">Sie haben %1$d neue Benachrichtigungen vom Systemklon. Wechseln Sie zum Klon, um sie anzuzeigen.</item>
+    </plurals>
+    <plurals name="notification_count_content_from_main">
+        <item quantity="one">Sie haben %1$d neue Benachrichtigung vom Hauptsystem. Wechseln Sie zum Hauptsystem, um sie anzuzeigen.</item>
+        <item quantity="other">Sie haben %1$d neue Benachrichtigungen vom Hauptsystem. Wechseln Sie zum Hauptsystem, um sie anzuzeigen.</item>
+    </plurals>
+    <plurals name="notification_hidden_content">
+        <item quantity="one">%d Benachrichtigung</item>
+        <item quantity="other">%d Benachrichtigungen</item>
+    </plurals>
+    <plurals name="oplus_qs_more_button_fgs_adaptation">
+        <item quantity="one">%d aktiver Dienst</item>
+        <item quantity="other">%d aktive Dienste</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_notify_des">
+        <item quantity="one">Ihr Gerät wechselt in %d Sekunde in den Super-Energiesparmodus. Es sind nur einige Apps nutzbar und Sie können den Modus nicht manuell beenden. Er wird automatisch beendet, sobald das Gerät auf 2 %% aufgeladen ist.</item>
+        <item quantity="other">Ihr Gerät wechselt in %d Sekunden in den Super-Energiesparmodus. Es sind nur einige Apps nutzbar und Sie können den Modus nicht manuell beenden. Er wird automatisch beendet, sobald das Gerät auf 2 %% aufgeladen ist.</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_unlock_des">
+        <item quantity="one">Ihr Gerät wechselt in %d Sekunde in den Super-Energiesparmodus. Es sind nur einige Apps nutzbar und Sie können den Modus nicht manuell beenden. Er wird automatisch beendet, sobald das Gerät auf 2 %% aufgeladen ist.</item>
+        <item quantity="other">Ihr Gerät wechselt in %d Sekunden in den Super-Energiesparmodus. Es sind nur einige Apps nutzbar und Sie können den Modus nicht manuell beenden. Er wird automatisch beendet, sobald das Gerät auf 2 %% aufgeladen ist.</item>
+    </plurals>
+    <plurals name="qs_detail_hotspot_ap_device">
+        <item quantity="one">%s Gerät verbunden</item>
+        <item quantity="other">%s Geräte verbunden</item>
+    </plurals>
+    <plurals name="qs_hotspot_secondary_label_platform_devices">
+        <item quantity="one">%d Gerät</item>
+        <item quantity="other">%d Geräte</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d neue Benachrichtigung</item>
+        <item quantity="other">%d neue Benachrichtigungen</item>
+    </plurals>
+</resources>

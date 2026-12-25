@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center"
+    android:id="@+id/oplus_capsule_top_right_badge_pill"
+    android:background="@drawable/expand_button_pill_bg"
+    android:layout_width="@dimen/capsule_badge_icon_size"
+    android:layout_height="@dimen/capsule_badge_icon_size"
+    android:maxHeight="@dimen/capsule_badge_icon_size"
+    android:minWidth="@dimen/capsule_badge_icon_size">
+    <TextView
+        android:textAppearance="@android:style/TextAppearance.Holo.Light.Widget"
+        android:textSize="10dp"
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:id="@+id/oplus_top_right_badge_number"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:maxHeight="@dimen/capsule_badge_icon_size"
+        android:includeFontPadding="false"
+        android:paddingStart="3dp"
+        android:paddingEnd="3dp"/>
+</FrameLayout>

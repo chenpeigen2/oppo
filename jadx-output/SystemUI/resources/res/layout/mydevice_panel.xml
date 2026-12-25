@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.systemui.qs.mydevice.MyDevicePanel xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/mydevice_panel"
+    android:background="@color/transparent"
+    android:visibility="visible"
+    android:clipChildren="true"
+    android:clipToPadding="true"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="@dimen/qs_mydevices_margin_start"
+    android:layout_marginEnd="@dimen/qs_mydevices_margin_end"/>

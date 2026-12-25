@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dual_shade_educational_tooltip_notifs">(M)‏‮Swipe‬‏ ‏‮from‬‏ ‏‮the‬‏ ‏‮top‬‏ ‏‮right‬‏ ‏‮to‬‏ ‏‮open‬‏ ‏‮notifications‬‏</string>
+    <string name="dual_shade_educational_tooltip_qs">(M)‏‮Swipe‬‏ ‏‮from‬‏ ‏‮the‬‏ ‏‮top‬‏ ‏‮left‬‏ ‏‮to‬‏ ‏‮open‬‏ ‏‮Quick‬‏ ‏‮Settings‬‏</string>
+</resources>

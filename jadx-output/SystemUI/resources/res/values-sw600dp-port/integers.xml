@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="power_menu_lite_max_rows">3</integer>
+    <integer name="quick_settings_infinite_grid_num_columns">6</integer>
+    <integer name="quick_settings_max_rows">2</integer>
+    <integer name="quick_settings_paginated_grid_num_rows">3</integer>
+</resources>

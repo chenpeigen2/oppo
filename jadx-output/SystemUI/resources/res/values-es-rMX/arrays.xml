@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="battery_options">
+        <item>Siempre mostrar en porcentaje</item>
+        <item>Mostrar porcentaje de nivel de batería mientras se está cargando (por omisión)</item>
+        <item>No mostrar este icono</item>
+    </array>
+    <array name="clock_options">
+        <item>Mostrar horas, minutos y segundos</item>
+        <item>Mostrar horas y minutos (por omisión)</item>
+        <item>No mostrar este icono</item>
+    </array>
+    <array name="nav_bar_layouts">
+        <item>Normal</item>
+        <item>Compacto</item>
+        <item>Mantenerse a la izquierda</item>
+        <item>Mantenerse a la derecha</item>
+    </array>
+</resources>

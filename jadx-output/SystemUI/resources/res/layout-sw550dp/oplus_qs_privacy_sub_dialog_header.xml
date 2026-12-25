@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center"
+    android:layout_gravity="center"
+    android:orientation="vertical"
+    android:id="@+id/sub_dialog_header"
+    android:paddingTop="@dimen/qs_privacy_sub_dialog_header_padding_top"
+    android:paddingBottom="@dimen/qs_privacy_sub_dialog_header_padding_bottom"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:maxHeight="@dimen/qs_privacy_sub_dialog_header_max_height"
+    android:paddingHorizontal="@dimen/qs_privacy_sub_dialog_item_padding_horizontal">
+    <ImageView
+        android:gravity="center"
+        android:id="@+id/app_icon"
+        android:visibility="visible"
+        android:clickable="false"
+        android:clipToPadding="false"
+        android:layout_width="@dimen/qs_privacy_sub_dialog_app_icon_size"
+        android:layout_height="@dimen/qs_privacy_sub_dialog_app_icon_size"
+        android:scaleType="centerCrop"
+        android:importantForAccessibility="no"/>
+    <TextView
+        android:textAppearance="?attr/couiTextHeadlineM"
+        android:textSize="18dp"
+        android:textColor="?attr/couiColorLabelPrimary"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:id="@+id/app_name"
+        android:focusable="true"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:maxLines="2"
+        android:includeFontPadding="false"
+        android:importantForAccessibility="yes"
+        android:fontFamily="OPPO Sans 4.0"
+        android:textDirection="locale"
+        android:textFontWeight="550"/>
+</LinearLayout>

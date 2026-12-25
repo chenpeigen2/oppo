@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.systemui.keyguard.wallpaper.pictorial.slider.KeyguardSliderLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/keyguard_slider_layout"
+    android:background="@android:color/transparent"
+    android:fadingEdge="none"
+    android:clipChildren="true"
+    android:clipToPadding="false"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:overScrollMode="never"
+    android:importantForAccessibility="no"
+    android:layoutDirection="ltr"
+    android:defaultFocusHighlightEnabled="false"/>

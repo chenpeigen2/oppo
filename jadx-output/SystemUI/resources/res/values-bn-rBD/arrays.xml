@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="battery_options">
+        <item>সবসময় শতাংশে দেখান</item>
+        <item>চার্জ হবার সময় ব্যাটারির পাওয়ারের শতাংশ দেখান (ডিফল্ট)</item>
+        <item>এই আইকনটি প্রদর্শন করবেন না</item>
+    </array>
+    <array name="clock_options">
+        <item>ঘন্টা, মিনিট এবং সেকেন্ড প্রদর্শন করুন</item>
+        <item>ঘণ্টা এবং মিনিট প্রদর্শন করুন (ডিফল্ট)</item>
+        <item>এই আইকনটি প্রদর্শন করবেন না</item>
+    </array>
+    <array name="nav_bar_layouts">
+        <item>সাধারণ</item>
+        <item>কম্প্যাক্ট</item>
+        <item>বায়ে রাখুন</item>
+        <item>ডানে রাখুন</item>
+    </array>
+</resources>

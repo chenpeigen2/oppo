@@ -1,0 +1,65 @@
+package androidx.compose.material3.internal;
+
+import androidx.compose.ui.AbsoluteAlignment;
+import androidx.compose.ui.Alignment;
+import androidx.compose.ui.unit.IntRect;
+import androidx.compose.ui.unit.LayoutDirection;
+
+/* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+/* loaded from: classes5.dex */
+public final class MenuPosition {
+    public static final MenuPosition INSTANCE = new MenuPosition();
+
+    /* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+    public interface Horizontal {
+        /* renamed from: position-95KtPRI */
+        int mo1907position95KtPRI(IntRect intRect, long j, int i, LayoutDirection layoutDirection);
+    }
+
+    /* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+    public interface Vertical {
+        /* renamed from: position-JVtK1S4 */
+        int mo1908positionJVtK1S4(IntRect intRect, long j, int i);
+    }
+
+    public final Vertical bottomToAnchorTop(int i) {
+        Alignment.Companion companion = Alignment.Companion;
+        return new AnchorAlignmentOffsetPosition$Vertical(companion.getBottom(), companion.getTop(), i);
+    }
+
+    public final Vertical bottomToWindowBottom(int i) {
+        return new WindowAlignmentMarginPosition$Vertical(Alignment.Companion.getBottom(), i);
+    }
+
+    public final Vertical centerToAnchorTop(int i) {
+        Alignment.Companion companion = Alignment.Companion;
+        return new AnchorAlignmentOffsetPosition$Vertical(companion.getCenterVertically(), companion.getTop(), i);
+    }
+
+    public final Horizontal endToAnchorEnd(int i) {
+        Alignment.Companion companion = Alignment.Companion;
+        return new AnchorAlignmentOffsetPosition$Horizontal(companion.getEnd(), companion.getEnd(), i);
+    }
+
+    public final Horizontal leftToWindowLeft(int i) {
+        return new WindowAlignmentMarginPosition$Horizontal(AbsoluteAlignment.INSTANCE.getLeft(), i);
+    }
+
+    public final Horizontal rightToWindowRight(int i) {
+        return new WindowAlignmentMarginPosition$Horizontal(AbsoluteAlignment.INSTANCE.getRight(), i);
+    }
+
+    public final Horizontal startToAnchorStart(int i) {
+        Alignment.Companion companion = Alignment.Companion;
+        return new AnchorAlignmentOffsetPosition$Horizontal(companion.getStart(), companion.getStart(), i);
+    }
+
+    public final Vertical topToAnchorBottom(int i) {
+        Alignment.Companion companion = Alignment.Companion;
+        return new AnchorAlignmentOffsetPosition$Vertical(companion.getTop(), companion.getBottom(), i);
+    }
+
+    public final Vertical topToWindowTop(int i) {
+        return new WindowAlignmentMarginPosition$Vertical(Alignment.Companion.getTop(), i);
+    }
+}

@@ -1,0 +1,40 @@
+{
+  "invokeCaps": [
+    {
+      "id": "1000993",
+      "key": "com.android.systemui.open_fingerprint_quick_start_page",
+      "name": "跳转至指纹速启页面",
+      "version": "1.0.2",
+      "versionCode": "1000002",
+      "tags": [
+        "特色功能",
+        "指纹速启"
+      ],
+      "description": "指纹速启属于页面类设置项，主要功能是用以在用户设定指纹后，在手指长按指纹区域时可以出现快捷启用的功能，此时滑动手指到对应位置，并可直接只用对应的功能。跳转至指纹速启页面是指纹速启设置项的一个具体操作指令，主要用于查看指纹速启设置页面内容，比如设置跳转应用列表，比如指纹速启开关设置。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.oplus.systemui.speechassistaccess",
+            "type": "CALL",
+            "method": "jump_fp_quick_launch",
+            "permission": "com.oplus.permission.safe.ASSISTANT",
+            "response": [
+              {
+                "key": "apiproxy_biz_text",
+                "type": "string",
+                "value": "好的，已帮你打开指纹速启页面。"
+              },
+              {
+                "key": "apiproxy_biz_tts",
+                "type": "string",
+                "value": "好的，已帮你打开指纹速启页面。"
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

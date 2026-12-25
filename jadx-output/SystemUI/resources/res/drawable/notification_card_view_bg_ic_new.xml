@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:antialias="true">
+    <solid android:color="@color/card_background_color_no_blur"/>
+    <corners android:radius="39dp"/>
+    <smoothG2-weight android:gradientRadius="3"/>
+</shape>

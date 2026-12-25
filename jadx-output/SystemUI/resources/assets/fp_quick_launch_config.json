@@ -1,0 +1,18 @@
+{
+  "identifier": {
+    "url": "com.android.systemui.536877756",
+    "id": "536877756",
+    "type": "apk",
+    "name": "跳转至指纹速启页面",
+    "version": "1.0.2",
+    "versionCode": 1000002,
+    "description": "我是一个APK软件包，提供不可见的服务。包含希望查看并设置指纹速启相关内容的能力，适用于语音类的入口。"
+  },
+  "intent": {},
+  "runtime": {
+    "type": "background"
+  },
+  "meta-data": {
+    "capabilities": "ums/jump_fp_quick_launch.json"
+  }
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="battery_percent_in_text_size">8dp</dimen>
+    <dimen name="coui_appbar_title_expanded_margin_top">56dp</dimen>
+    <dimen name="network_speed_number_margin_bottom">6.34dp</dimen>
+    <dimen name="network_speed_number_text_size">6dp</dimen>
+    <dimen name="qs_footer_date_expand_translation_y">40dp</dimen>
+    <dimen name="red_horizontal_single_clock_colon_size">45dp</dimen>
+    <dimen name="red_horizontal_single_clock_hour_size">45dp</dimen>
+    <dimen name="red_horizontal_single_clock_minute_size">45dp</dimen>
+    <dimen name="red_horizontal_single_clock_time_container_margin">0dp</dimen>
+</resources>

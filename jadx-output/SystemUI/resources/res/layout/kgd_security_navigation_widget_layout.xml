@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/kgd_normal_navigation_widget"
+    android:tag="coui_password_unlock_footer_reveal"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/kgd_security_button_height"
+    android:layout_marginStart="@dimen/kgd_security_navigation_margin_start"
+    android:layout_marginEnd="@dimen/kgd_security_navigation_margin_start">
+    <com.android.keyguard.EmergencyButton
+        android:textSize="@dimen/kgd_security_navigation_text_size"
+        android:textColor="?attr/kgd_security_button_text_color"
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:id="@+id/kgd_security_emergency_button"
+        android:background="@drawable/navigation_emergency_button_bg"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/kgd_security_button_height"
+        android:minWidth="@dimen/kgd_security_min_button_width"
+        android:text="@string/kg_emergency_call_label"
+        android:textAllCaps="false"
+        android:textDirection="locale"
+        android:paddingStart="@dimen/kgd_security_navigation_button_padding"
+        android:paddingEnd="@dimen/kgd_security_navigation_button_padding"
+        style="?android:attr/borderlessButtonStyle"/>
+</FrameLayout>

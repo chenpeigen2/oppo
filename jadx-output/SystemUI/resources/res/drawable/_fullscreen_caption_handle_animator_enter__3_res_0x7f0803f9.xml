@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:ordering="together">
+    <objectAnimator
+        android:interpolator="@drawable/__fullscreen_caption_handle_animator_enter__3__0_res_0x7f080165"
+        android:duration="400"
+        android:startOffset="0"
+        android:valueFrom="0"
+        android:valueTo="-10"
+        android:valueType="floatType"
+        android:propertyName="translateX"/>
+    <objectAnimator
+        android:interpolator="@drawable/__fullscreen_caption_handle_animator_enter__3__1_res_0x7f080166"
+        android:duration="633"
+        android:startOffset="400"
+        android:valueFrom="-10"
+        android:valueTo="-9"
+        android:valueType="floatType"
+        android:propertyName="translateX"/>
+</set>

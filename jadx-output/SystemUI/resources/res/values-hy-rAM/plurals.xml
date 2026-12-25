@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Էջ %1$d՝ %2$d-ից</item>
+        <item quantity="other">Էջ %1$d՝ %2$d-ից</item>
+    </plurals>
+    <plurals name="flashback_support_app_unit">
+        <item quantity="one">%d հավելված</item>
+        <item quantity="other">%d հավելված</item>
+    </plurals>
+    <plurals name="keyguard_countdown_password_times">
+        <item quantity="one">Փորձեք կրկին %d վայրկյանից</item>
+        <item quantity="other">Փորձեք կրկին %d վայրկյանից</item>
+    </plurals>
+    <plurals name="keyguard_face_failed_attempts_countdown">
+        <item quantity="one">Դեմքով ապակողպումը այս պահին չի կարող օգտագործվել։ Փորձեք կրկին %d վայրկյանից։</item>
+        <item quantity="other">Դեմքով ապակողպումը այս պահին չի կարող օգտագործվել։ Փորձեք կրկին %d վայրկյանից։</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_failed_attempts_countdown">
+        <item quantity="one">Մատնահետքով կամ դեմքով ապակողպումը այս պահին չի կարող օգտագործվել։ Փորձեք կրկին %d վայրկյանից։</item>
+        <item quantity="other">Մատնահետքով կամ դեմքով ապակողպումը այս պահին չի կարող օգտագործվել։ Փորձեք կրկին %d վայրկյանից։</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_failed_attempts_countdown">
+        <item quantity="one">Մատնահետքով ապակողպումը այս պահին չի կարող օգտագործվել։ Փորձեք կրկին %d վայրկյանից։</item>
+        <item quantity="other">Մատնահետքով ապակողպումը այս պահին չի կարող օգտագործվել։ Փորձեք կրկին %d վայրկյանից։</item>
+    </plurals>
+    <plurals name="keyguard_olock_too_many_failed_attempts_countdown">
+        <item quantity="one">Փորձեք կրկին %d վայրկյանից</item>
+        <item quantity="other">Փորձեք կրկին %d վայրկյանից</item>
+    </plurals>
+    <plurals name="new_notification_count">
+        <item quantity="one">%d ծանուցում</item>
+        <item quantity="other">%d ծանուցում</item>
+    </plurals>
+    <plurals name="notification_child_count">
+        <item quantity="one">%d ծանուցում</item>
+        <item quantity="other">%d ծանուցում</item>
+    </plurals>
+    <plurals name="notification_count_content">
+        <item quantity="one">Դուք ունեք %1$d նոր ծանուցում համակարգի կլոնից։ Բացեք կլոնը՝ այն տեսնելու համար։</item>
+        <item quantity="other">Դուք ունեք %1$d նոր ծանուցում համակարգի կլոնից։ Անցեք համակարգի կլոն՝ դրանք տեսնելու համար։</item>
+    </plurals>
+    <plurals name="notification_count_content_from_main">
+        <item quantity="one">Դուք ունեք %1$d նոր ծանուցում հիմնական համակարգից։ Բացեք հիմնական համակարգը՝ այն տեսնելու համար։</item>
+        <item quantity="other">Դուք ունեք %1$d նոր ծանուցում հիմնական համակարգից։ Անցեք հիմնական համակարգ՝ դրանք տեսնելու համար։</item>
+    </plurals>
+    <plurals name="notification_hidden_content">
+        <item quantity="one">%d ծանուցում</item>
+        <item quantity="other">%d ծանուցում</item>
+    </plurals>
+    <plurals name="oplus_qs_more_button_fgs_adaptation">
+        <item quantity="one">%d ակտիվ ծառայություն</item>
+        <item quantity="other">%d ակտիվ ծառայություն</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_notify_des">
+        <item quantity="one">Ձեր սարքն Էներգիայի գերտնտեսման ռեժիմ կմտնի %d վայրկյանից։ Հնարավոր է օգտագործել միայն մի քանի հավելված, և Դուք չեք կարող ձեռքով դուրս գալ ռեժիմից։ Այն ավտոմատ կերպով դուրս կգա, երբ սարքը լիցքավորվի մինչև 2%%։</item>
+        <item quantity="other">Ձեր սարքն Էներգիայի գերտնտեսման ռեժիմ կմտնի %d վայրկյանից։ Հնարավոր է օգտագործել միայն մի քանի հավելված, և Դուք չեք կարող ձեռքով դուրս գալ ռեժիմից։ Այն ավտոմատ կերպով դուրս կգա, երբ սարքը լիցքավորվի մինչև 2%%։</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_unlock_des">
+        <item quantity="one">Ձեր սարքն Էներգիայի գերտնտեսման ռեժիմ կմտնի %d վայրկյանից։ Հնարավոր է օգտագործել միայն մի քանի հավելված, և Դուք չեք կարող ձեռքով դուրս գալ ռեժիմից։ Այն ավտոմատ կերպով դուրս կգա, երբ սարքը լիցքավորվի մինչև 2%%։</item>
+        <item quantity="other">Ձեր սարքն Էներգիայի գերտնտեսման ռեժիմ կմտնի %d վայրկյանից։ Հնարավոր է օգտագործել միայն մի քանի հավելված, և Դուք չեք կարող ձեռքով դուրս գալ ռեժիմից։ Այն ավտոմատ կերպով դուրս կգա, երբ սարքը լիցքավորվի մինչև 2%%։</item>
+    </plurals>
+    <plurals name="qs_detail_hotspot_ap_device">
+        <item quantity="one">միացված է %s սարք</item>
+        <item quantity="other">միացված է %s սարք</item>
+    </plurals>
+    <plurals name="qs_hotspot_secondary_label_platform_devices">
+        <item quantity="one">%d սարք</item>
+        <item quantity="other">%d սարք</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d նոր ծանուցում</item>
+        <item quantity="other">%d նոր ծանուցում</item>
+    </plurals>
+</resources>

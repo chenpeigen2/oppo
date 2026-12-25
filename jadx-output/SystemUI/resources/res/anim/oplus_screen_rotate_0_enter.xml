@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android" android:shareInterpolator="false">
+    <alpha
+        android:interpolator="@interpolator/oplus_screen_rotation_alpha_interpolator"
+        android:duration="@integer/oplus_screen_rotation_alpha_duration_short"
+        android:fillBefore="true"
+        android:fillAfter="true"
+        android:fromAlpha="1"
+        android:toAlpha="1"
+        android:fillEnabled="true"/>
+</set>

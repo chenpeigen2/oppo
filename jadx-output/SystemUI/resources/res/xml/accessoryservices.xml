@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<profiles>
+    <provider
+        connectionType="BT|BLE|WIFI"
+        impl="com.oplus.synergynotificationsdk.icdf.IcdfNotificationManagerProvider"
+        limit="ANY"
+        name="notification_manager"
+        timeout="10"
+        urn="icdf.IcdfNotificationManager:1.0">
+        <channel
+            id="104"
+            priority="high"
+            reliability="disable"/>
+    </provider>
+</profiles>

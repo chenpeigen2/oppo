@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dual_shade_educational_tooltip_notifs">Σύρετε από επάνω δεξιά, για να ανοίξετε τις ειδοποιήσεις</string>
+    <string name="dual_shade_educational_tooltip_qs">Σύρετε από επάνω αριστερά, για να ανοίξετε τις Γρήγορες ρυθμίσεις</string>
+</resources>

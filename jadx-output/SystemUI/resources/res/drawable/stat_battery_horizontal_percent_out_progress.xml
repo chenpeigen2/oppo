@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@android:id/progress"
+        android:top="@dimen/status_bar_battery_horizontal_progress_top"
+        android:bottom="@dimen/status_bar_battery_horizontal_progress_bottom"
+        android:start="@dimen/status_bar_battery_horizontal_progress_start"
+        android:end="@dimen/status_bar_battery_horizontal_progress_end">
+        <scale
+            android:drawable="@drawable/stat_battery_horizontal_percent_out_progress_bg"
+            android:scaleWidth="100%"/>
+    </item>
+</layer-list>

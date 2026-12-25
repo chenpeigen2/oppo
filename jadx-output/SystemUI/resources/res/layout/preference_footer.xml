@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:theme="?attr/expressiveFooterPreferenceTheme"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    style="?attr/expressiveFooterPreferenceRootLayoutStyle">
+    <LinearLayout
+        android:id="@+id/icon_frame"
+        style="?attr/expressiveFooterPreferenceIconFrameStyle">
+        <ImageView
+            android:id="@android:id/icon"
+            style="?attr/expressiveFooterPreferenceIconStyle"/>
+    </LinearLayout>
+    <LinearLayout style="?attr/expressiveFooterPreferenceLinearLayoutStyle">
+        <TextView
+            android:id="@android:id/title"
+            style="?attr/expressiveFooterPreferenceTitleStyle"/>
+        <com.android.settingslib.widget.LinkTextView
+            android:id="@+id/settingslib_learn_more"
+            style="?attr/expressiveFooterPreferenceLearnMoreStyle"/>
+    </LinearLayout>
+</LinearLayout>

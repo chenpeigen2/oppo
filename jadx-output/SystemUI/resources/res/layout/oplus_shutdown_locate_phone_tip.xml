@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:id="@+id/locate_phone_tip_layout"
+    android:background="@drawable/oplus_shutdown_tip_background"
+    android:clickable="true"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:elevation="3dp"
+    android:paddingHorizontal="16dp"
+    android:paddingVertical="8dp">
+    <ImageView
+        android:id="@+id/iv_locate_icon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/oplus_shutdown_locate_phone_icon"
+        android:scaleType="fitCenter"
+        android:layout_marginEnd="8dp"/>
+    <TextView
+        android:textAppearance="@style/couiTextBodyXS"
+        android:textSize="12dp"
+        android:textColor="@color/coui_color_secondary_neutral_dark"
+        android:gravity="start"
+        android:id="@+id/tv_locate_tip"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/oplus_finder_active"/>
+</LinearLayout>

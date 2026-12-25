@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="battery_options">
+        <item>Sentiasa paparkan dalam peratusan</item>
+        <item>Paparkan peratusan kuasa bateri semasa mengecas (lalai)</item>
+        <item>Jangan paparkan ikon ini</item>
+    </array>
+    <array name="clock_options">
+        <item>Paparkan jam, minit dan saat</item>
+        <item>Paparkan jam dan minit (lalai)</item>
+        <item>Jangan paparkan ikon ini</item>
+    </array>
+    <array name="nav_bar_layouts">
+        <item>Biasa</item>
+        <item>Kompak</item>
+        <item>Ikut kiri</item>
+        <item>Ikut kanan</item>
+    </array>
+</resources>

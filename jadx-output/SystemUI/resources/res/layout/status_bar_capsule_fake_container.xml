@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/capsule_fake_container"
+    android:focusable="false"
+    android:focusableInTouchMode="false"
+    android:visibility="invisible"
+    android:clickable="false"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/status_bar_height"
+    android:alpha="0"/>

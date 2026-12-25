@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.systemui.qs.widget.OplusSecondCarrierText xmlns:android="http://schemas.android.com/apk/res/android"
+    android:textSize="@dimen/status_bar_operator_name_text_size"
+    android:ellipsize="marquee"
+    android:gravity="start|center_vertical"
+    android:layout_gravity="start|center_vertical"
+    android:clickable="false"
+    android:layout_width="wrap_content"
+    android:layout_height="match_parent"
+    android:singleLine="true"
+    android:marqueeRepeatLimit="1"
+    android:fontFamily="OPPO Sans 4.0 SC"
+    android:textDirection="firstStrong"
+    android:textAlignment="viewStart"
+    android:textFontWeight="600"/>

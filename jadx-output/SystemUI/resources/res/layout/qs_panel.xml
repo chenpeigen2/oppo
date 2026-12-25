@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.systemui.qs.OplusQSContainerImpl xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/quick_settings_container"
+    android:background="@android:color/transparent"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <View
+        android:id="@+id/quick_settings_background"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginHorizontal="@dimen/qs_background_side_margin"/>
+    <include layout="@layout/qs_panel_fake_container"/>
+    <include layout="@layout/quick_status_bar_expanded_header"/>
+    <include layout="@layout/status_bar_qs_footer_impl"/>
+    <include layout="@layout/oplus_qs_tile_media_container"/>
+    <com.oplus.systemui.qs.OplusQSPanelContainer
+        android:id="@+id/expanded_qs_scroll_view"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:importantForAccessibility="no"
+        android:elevation="4dp">
+        <com.android.systemui.qs.deprecated.QuickQSPanel
+            android:id="@+id/quick_qs_panel"
+            android:focusable="true"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:importantForAccessibility="yes"
+            android:paddingHorizontal="@dimen/qs_header_panel_side_padding"/>
+        <com.android.systemui.qs.deprecated.QSPanel
+            android:id="@+id/quick_settings_panel"
+            android:background="@android:color/transparent"
+            android:focusable="true"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:accessibilityTraversalBefore="@android:id/edit"/>
+    </com.oplus.systemui.qs.OplusQSPanelContainer>
+    <include layout="@layout/status_bar_qs_bottom_impl"/>
+    <ViewStub
+        android:id="@+id/mydevice_panel_stub"
+        android:layout="@layout/mydevice_panel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/qs_mydevices_margin_start"
+        android:layout_marginEnd="@dimen/qs_mydevices_margin_end"/>
+    <include
+        android:id="@+id/qs_customize"
+        android:visibility="gone"
+        layout="@layout/qs_customize_panel"/>
+</com.oplus.systemui.qs.OplusQSContainerImpl>

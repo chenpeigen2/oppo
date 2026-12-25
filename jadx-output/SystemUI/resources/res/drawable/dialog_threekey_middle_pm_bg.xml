@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <solid android:color="@color/op_pm_qs_container_bg"/>
+            <corners
+                android:topLeftRadius="@dimen/op_threekey_dialog_radius"
+                android:topRightRadius="@dimen/op_threekey_dialog_radius"
+                android:bottomLeftRadius="@dimen/op_threekey_dialog_radius"
+                android:bottomRightRadius="@dimen/op_threekey_dialog_radius"/>
+            <stroke
+                android:width="6px"
+                android:color="@color/op_stroke"/>
+        </shape>
+    </item>
+</layer-list>

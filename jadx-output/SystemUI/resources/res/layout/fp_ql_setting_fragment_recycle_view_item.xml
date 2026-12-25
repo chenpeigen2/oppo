@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.systemui.biometrics.finger.udfps.fpquicklaunch.setting.view.FpQLItemTextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:textSize="@dimen/Keyguard_fp_ql_item_text_view_size"
+    android:gravity="center_horizontal"
+    android:id="@+id/fp_ql_fragment_item_View"
+    android:layout_width="@dimen/Keyguard_fp_ql_fragment_item_view_width"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/Keyguard_fp_ql_item_margin_top"
+    android:layout_marginBottom="@dimen/Keyguard_fp_ql_item_margin_bottom"
+    android:layout_marginStart="@dimen/Keyguard_fp_ql_item_margin_start"
+    android:layout_marginEnd="@dimen/Keyguard_fp_ql_item_margin_end"
+    android:forceDarkAllowed="false"/>

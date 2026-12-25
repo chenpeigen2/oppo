@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="dual_clock_symbol_padding_top">-3dp</dimen>
+    <dimen name="single_clock_symbol_padding_top">-7dp</dimen>
+</resources>

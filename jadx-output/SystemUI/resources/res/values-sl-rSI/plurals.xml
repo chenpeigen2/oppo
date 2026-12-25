@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Stran %1$d od %2$d</item>
+        <item quantity="two">Stran %1$d od %2$d</item>
+        <item quantity="few">Stran %1$d od %2$d</item>
+        <item quantity="other">Stran %1$d od %2$d</item>
+    </plurals>
+    <plurals name="flashback_support_app_unit">
+        <item quantity="one">%d aplikacija</item>
+        <item quantity="two">%d aplikaciji</item>
+        <item quantity="few">%d aplikacije</item>
+        <item quantity="other">%d aplikacij</item>
+    </plurals>
+    <plurals name="keyguard_countdown_password_times">
+        <item quantity="one">Poskusite znova čez %d sekundo</item>
+        <item quantity="two">Poskusite znova čez %d sekundi</item>
+        <item quantity="few">Poskusite znova čez %d sekunde</item>
+        <item quantity="other">Poskusite znova čez %d sekund</item>
+    </plurals>
+    <plurals name="keyguard_face_failed_attempts_countdown">
+        <item quantity="one">Odklepanja z obrazom trenutno ni mogoče uporabiti. Poskusite znova čez %d sekundo.</item>
+        <item quantity="two">Odklepanja z obrazom trenutno ni mogoče uporabiti. Poskusite znova čez %d sekundi.</item>
+        <item quantity="few">Odklepanja z obrazom trenutno ni mogoče uporabiti. Poskusite znova čez %d sekunde.</item>
+        <item quantity="other">Odklepanja z obrazom trenutno ni mogoče uporabiti. Poskusite znova čez %d sekund.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_face_failed_attempts_countdown">
+        <item quantity="one">Odklepanja s prstnim odtisom ali z obrazom trenutno ni mogoče uporabiti. Poskusite znova čez %d sekundo.</item>
+        <item quantity="two">Odklepanja s prstnim odtisom ali z obrazom trenutno ni mogoče uporabiti. Poskusite znova čez %d sekundi.</item>
+        <item quantity="few">Odklepanja s prstnim odtisom ali z obrazom trenutno ni mogoče uporabiti. Poskusite znova čez %d sekunde.</item>
+        <item quantity="other">Odklepanja s prstnim odtisom ali z obrazom trenutno ni mogoče uporabiti. Poskusite znova čez %d sekund.</item>
+    </plurals>
+    <plurals name="keyguard_fingerprint_failed_attempts_countdown">
+        <item quantity="one">Odklepanja s prstnim odtisom trenutno ni mogoče uporabiti. Poskusite znova čez %d sekundo.</item>
+        <item quantity="two">Odklepanja s prstnim odtisom trenutno ni mogoče uporabiti. Poskusite znova čez %d sekundi.</item>
+        <item quantity="few">Odklepanja s prstnim odtisom trenutno ni mogoče uporabiti. Poskusite znova čez %d sekunde.</item>
+        <item quantity="other">Odklepanja s prstnim odtisom trenutno ni mogoče uporabiti. Poskusite znova čez %d sekund.</item>
+    </plurals>
+    <plurals name="keyguard_olock_too_many_failed_attempts_countdown">
+        <item quantity="one">Poskusite znova čez toliko sekund: %d</item>
+        <item quantity="two">Poskusite znova čez toliko sekund: %d</item>
+        <item quantity="few">Poskusite znova čez toliko sekund: %d</item>
+        <item quantity="other">Poskusite znova čez toliko sekund: %d</item>
+    </plurals>
+    <plurals name="keyguard_password_failed_attempts_countdown">
+        <item quantity="one">Telefon je zaklenjen. Poskusite znova čez %d sekundo.</item>
+        <item quantity="two">Telefon je zaklenjen. Poskusite znova čez %d sekundi.</item>
+        <item quantity="few">Telefon je zaklenjen. Poskusite znova čez %d sekunde.</item>
+        <item quantity="other">Telefon je zaklenjen. Poskusite znova čez %d sekund.</item>
+    </plurals>
+    <plurals name="new_notification_count">
+        <item quantity="one">%d obvestilo</item>
+        <item quantity="two">%d obvestili</item>
+        <item quantity="few">%d obvestila</item>
+        <item quantity="other">%d obvestil</item>
+    </plurals>
+    <plurals name="notification_child_count">
+        <item quantity="one">%d obvestilo</item>
+        <item quantity="two">%d obvestili</item>
+        <item quantity="few">%d obvestila</item>
+        <item quantity="other">%d obvestil</item>
+    </plurals>
+    <plurals name="notification_count_content">
+        <item quantity="one">Imate %1$d novo obvestilo dvojnika sistema. Preklopite na dvojnik, da si ga ogledate.</item>
+        <item quantity="two">Imate %1$d novi obvestili dvojnika sistema. Preklopite na dvojnik, da si ju ogledate.</item>
+        <item quantity="few">Imate %1$d nova obvestila dvojnika sistema. Preklopite na dvojnik, da si jih ogledate.</item>
+        <item quantity="other">Imate nova obvestila (%1$d) dvojnika sistema. Preklopite na dvojnik, da si jih ogledate.</item>
+    </plurals>
+    <plurals name="notification_count_content_from_main">
+        <item quantity="one">Imate %1$d novo obvestilo glavnega sistema. Preklopite na glavni sistem, da si ga ogledate.</item>
+        <item quantity="two">Imate %1$d novi obvestili glavnega sistema. Preklopite na glavni sistem, da si ju ogledate.</item>
+        <item quantity="few">Imate %1$d nova obvestila glavnega sistema. Preklopite na glavni sistem, da si jih ogledate.</item>
+        <item quantity="other">Imate nova obvestila (%1$d) glavnega sistema. Preklopite na glavni sistem, da si jih ogledate.</item>
+    </plurals>
+    <plurals name="notification_hidden_content">
+        <item quantity="one">%d obvestilo</item>
+        <item quantity="two">%d obvestili</item>
+        <item quantity="few">%d obvestila</item>
+        <item quantity="other">%d obvestil</item>
+    </plurals>
+    <plurals name="oplus_qs_more_button_fgs_adaptation">
+        <item quantity="one">%d dejavna storitev</item>
+        <item quantity="two">%d dejavni storitvi</item>
+        <item quantity="few">%d dejavne storitve</item>
+        <item quantity="other">%d dejavnih storitev</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_notify_des">
+        <item quantity="one">Vaša naprava bo čez %d sekundo preklopila v način za učinkovito varčevanje z energijo. Uporabljate lahko le nekatere aplikacije in tega načina ne morete ročno končati. Samodejno se bo končal, ko se naprava napolni do 2 %%.</item>
+        <item quantity="two">Naprava bo čez %d sekundi preklopila v način za učinkovito varčevanje z energijo. Uporabljate lahko le nekatere aplikacije in tega načina ne morete ročno končati. Samodejno se bo končal, ko se naprava napolni do 2 %%.</item>
+        <item quantity="few">Naprava bo čez %d sekunde preklopila v način za učinkovito varčevanje z energijo. Uporabljate lahko le nekatere aplikacije in tega načina ne morete ročno končati. Samodejno se bo končal, ko se naprava napolni do 2 %%.</item>
+        <item quantity="other">Naprava bo čez %d sekund preklopila v način za učinkovito varčevanje z energijo. Uporabljate lahko le nekatere aplikacije in tega načina ne morete ročno končati. Samodejno se bo končal, ko se naprava napolni do 2 %%.</item>
+    </plurals>
+    <plurals name="oplus_super_save_enter_unlock_des">
+        <item quantity="one">Vaša naprava bo čez %d sekundo preklopila v način za učinkovito varčevanje z energijo. Uporabljate lahko le nekatere aplikacije in tega načina ne morete ročno končati. Samodejno se bo končal, ko se naprava napolni do 2 %%.</item>
+        <item quantity="two">Naprava bo čez %d sekundi preklopila v način za učinkovito varčevanje z energijo. Uporabljate lahko le nekatere aplikacije in tega načina ne morete ročno končati. Samodejno se bo končal, ko se naprava napolni do 2 %%.</item>
+        <item quantity="few">Naprava bo čez %d sekunde preklopila v način za učinkovito varčevanje z energijo. Uporabljate lahko le nekatere aplikacije in tega načina ne morete ročno končati. Samodejno se bo končal, ko se naprava napolni do 2 %%.</item>
+        <item quantity="other">Naprava bo čez %d sekund preklopila v način za učinkovito varčevanje z energijo. Uporabljate lahko le nekatere aplikacije in tega načina ne morete ročno končati. Samodejno se bo končal, ko se naprava napolni do 2 %%.</item>
+    </plurals>
+    <plurals name="qs_detail_hotspot_ap_device">
+        <item quantity="one">Povezava je vzpostavljena z %s napravo</item>
+        <item quantity="two">Povezava je vzpostavljena z %s napravama</item>
+        <item quantity="few">Povezava je vzpostavljena s %s napravami</item>
+        <item quantity="other">Povezava je vzpostavljena s toliko napravami: %s</item>
+    </plurals>
+    <plurals name="qs_hotspot_secondary_label_platform_devices">
+        <item quantity="one">%d naprava</item>
+        <item quantity="two">%d napravi</item>
+        <item quantity="few">%d naprave</item>
+        <item quantity="other">%d naprav</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d novo obvestilo</item>
+        <item quantity="two">%d novi obvestili</item>
+        <item quantity="few">%d nova obvestila</item>
+        <item quantity="other">Št. novih obvestil: %d</item>
+    </plurals>
+</resources>

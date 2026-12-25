@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:textSize="12sp"
+    android:textStyle="bold"
+    android:textColor="@color/shortcuts_key_text_color"
+    android:gravity="center"
+    android:background="@drawable/ksh_key_item_background"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:minWidth="34dp"
+    android:minHeight="30dp"
+    android:singleLine="true"
+    android:textAllCaps="true"
+    android:fontFamily="OPPO Sans 4.0"
+    android:paddingStart="@dimen/ksh_item_padding_left"
+    android:paddingEnd="@dimen/ksh_item_padding_left"
+    android:layout_marginStart="@dimen/ksh_item_hima_margin_start"
+    android:textFontWeight="500"/>

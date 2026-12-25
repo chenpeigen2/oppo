@@ -1,0 +1,45 @@
+package kotlinx.coroutines.flow;
+
+import android.support.v4.content.FileProvider$$ExternalSyntheticOutline0;
+import kotlin.ResultKt;
+import kotlin.Unit;
+import kotlin.coroutines.Continuation;
+import kotlin.coroutines.intrinsics.IntrinsicsKt__IntrinsicsKt;
+import kotlin.coroutines.jvm.internal.SuspendLambda;
+import kotlin.jvm.functions.Function1;
+import kotlin.time.Duration;
+import kotlinx.coroutines.TimeoutCancellationException;
+
+/* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+/* loaded from: classes8.dex */
+final class FlowKt__DelayKt$timeoutInternal$1$1$2 extends SuspendLambda implements Function1 {
+    final /* synthetic */ long $timeout;
+    int label;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public FlowKt__DelayKt$timeoutInternal$1$1$2(long j, Continuation continuation) {
+        super(1, continuation);
+        this.$timeout = j;
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Continuation create(Continuation continuation) {
+        return new FlowKt__DelayKt$timeoutInternal$1$1$2(this.$timeout, continuation);
+    }
+
+    @Override // kotlin.jvm.functions.Function1
+    public final Object invoke(Object obj) {
+        ((FlowKt__DelayKt$timeoutInternal$1$1$2) create((Continuation) obj)).invokeSuspend(Unit.INSTANCE);
+        throw null;
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Object invokeSuspend(Object obj) {
+        IntrinsicsKt__IntrinsicsKt.getCOROUTINE_SUSPENDED();
+        if (this.label != 0) {
+            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+        }
+        ResultKt.throwOnFailure(obj);
+        throw new TimeoutCancellationException(FileProvider$$ExternalSyntheticOutline0.m("Timed out waiting for ", Duration.m11105toStringimpl(this.$timeout)));
+    }
+}

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:id="@+id/flashlight_dialog_text_layer"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:importantForAccessibility="no">
+    <TextView
+        android:textSize="@dimen/qs_flashlight_message_text_size"
+        android:textColor="@color/coui_color_primary_neutral"
+        android:gravity="center_horizontal"
+        android:id="@+id/flashlight_torch_text"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/qs_flashlight_high_temperature"
+        android:fontFamily="OPlusSans 4.0"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:lineHeight="18dp"
+        android:textFontWeight="400"/>
+    <TextView
+        android:textSize="@dimen/qs_flashlight_text_size"
+        android:textColor="@color/coui_color_primary_neutral"
+        android:gravity="center_horizontal"
+        android:id="@+id/flashlight_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/qs_flashlight_off"
+        android:importantForAccessibility="no"
+        android:fontFamily="OPlusSans 4.0"
+        android:lineHeight="22dp"
+        android:textFontWeight="500"/>
+</LinearLayout>

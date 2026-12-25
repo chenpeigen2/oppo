@@ -1,0 +1,1350 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="animator_pos">
+        <item>6</item>
+        <item>0</item>
+        <item>-21</item>
+        <item>1</item>
+        <item>-9</item>
+        <item>0</item>
+        <item>0</item>
+        <item>-21</item>
+        <item>1</item>
+        <item>-9</item>
+        <item>0</item>
+    </array>
+    <array name="animator_time">
+        <item>360</item>
+        <item>200</item>
+        <item>200</item>
+        <item>80</item>
+        <item>80</item>
+        <item>520</item>
+        <item>200</item>
+        <item>200</item>
+        <item>80</item>
+        <item>80</item>
+    </array>
+    <array name="aod_default_view_size">
+        <item>my-MM</item>
+        <item>my-ZG</item>
+        <item>ar-EG</item>
+        <item>fa-IR</item>
+    </array>
+    <array name="aod_global_off_horizontal_drawable">
+        <item>@drawable/aod_clock_drawable_horizontal_0</item>
+        <item>@drawable/aod_clock_drawable_horizontal_1</item>
+        <item>@drawable/aod_clock_drawable_horizontal_2</item>
+        <item>@drawable/aod_clock_drawable_horizontal_3</item>
+        <item>@drawable/aod_clock_drawable_horizontal_4</item>
+        <item>@drawable/aod_clock_drawable_horizontal_5</item>
+        <item>@drawable/aod_clock_drawable_horizontal_6</item>
+        <item>@drawable/aod_clock_drawable_horizontal_7</item>
+        <item>@drawable/aod_clock_drawable_horizontal_8</item>
+        <item>@drawable/aod_clock_drawable_horizontal_9</item>
+    </array>
+    <array name="aod_global_off_vertical_drawable">
+        <item>@drawable/aod_clock_drawable_vertical_0</item>
+        <item>@drawable/aod_clock_drawable_vertical_1</item>
+        <item>@drawable/aod_clock_drawable_vertical_2</item>
+        <item>@drawable/aod_clock_drawable_vertical_3</item>
+        <item>@drawable/aod_clock_drawable_vertical_4</item>
+        <item>@drawable/aod_clock_drawable_vertical_5</item>
+        <item>@drawable/aod_clock_drawable_vertical_6</item>
+        <item>@drawable/aod_clock_drawable_vertical_7</item>
+        <item>@drawable/aod_clock_drawable_vertical_8</item>
+        <item>@drawable/aod_clock_drawable_vertical_9</item>
+    </array>
+    <array name="aod_show_packages">
+        <item>com.tencent.mobileqq</item>
+        <item>com.tencent.mm</item>
+        <item>com.android.mms</item>
+        <item>com.android.contacts</item>
+    </array>
+    <array name="aod_surface_styles">
+        <item />
+        <item>@drawable/aod_surface_color_null</item>
+        <item>@string/aod_surface_set_color_null</item>
+        <item>@drawable/op_aod_surface_setting_none</item>
+        <item>@array/color_curved_display_pic_names_none</item>
+        <item>blue</item>
+        <item>@drawable/aod_surface_color_blue</item>
+        <item>@string/op_aod_surface_set_color_blue</item>
+        <item>@drawable/op_aod_surface_setting_blue</item>
+        <item>@array/color_curved_display_pic_names_blue</item>
+        <item>red</item>
+        <item>@drawable/aod_surface_color_red</item>
+        <item>@string/op_aod_surface_set_color_red</item>
+        <item>@drawable/op_aod_surface_setting_red</item>
+        <item>@array/color_curved_display_pic_names_red</item>
+        <item>gold</item>
+        <item>@drawable/aod_surface_color_yellow</item>
+        <item>@string/op_aod_surface_set_color_gold</item>
+        <item>@drawable/op_aod_surface_setting_gold</item>
+        <item>@array/color_curved_display_pic_names_gold</item>
+    </array>
+    <array name="autosize_text_sizes">
+        <item>12dp</item>
+        <item>14dp</item>
+        <item>16dp</item>
+    </array>
+    <array name="avatar_image_descriptions">
+    </array>
+    <array name="avatar_images">
+    </array>
+    <array name="background_style1">
+        <item>@drawable/rounded_ripple</item>
+    </array>
+    <array name="background_style2">
+        <item>@drawable/left_rounded_ripple</item>
+        <item>@drawable/right_rounded_ripple</item>
+    </array>
+    <array name="background_style3">
+        <item>@drawable/left_rounded_ripple</item>
+        <item>@drawable/square_ripple</item>
+        <item>@drawable/right_rounded_ripple</item>
+    </array>
+    <array name="background_style4">
+        <item>@drawable/left_rounded_ripple</item>
+        <item>@drawable/square_ripple</item>
+        <item>@drawable/square_ripple</item>
+        <item>@drawable/right_rounded_ripple</item>
+    </array>
+    <array name="battery_charge_type">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+    </array>
+    <array name="battery_circle_charge_icon">
+        <item>@drawable/stat_battery_circle_normal_charge</item>
+        <item>@drawable/stat_battery_circle_fast_charge</item>
+        <item>@drawable/stat_battery_circle_normal_charge</item>
+        <item>@drawable/stat_battery_circle_fast_charge</item>
+    </array>
+    <array name="battery_horizontal_charge_icon">
+        <item>@drawable/stat_battery_horizontal_out_normal_charge</item>
+        <item>@drawable/stat_battery_horizontal_out_fast_charge</item>
+        <item>@drawable/stat_battery_horizontal_out_wireless_normal_charge</item>
+        <item>@drawable/stat_battery_horizontal_out_wireless_fast_charge</item>
+    </array>
+    <array name="battery_horizontal_charge_icon_bg">
+        <item>@drawable/stat_battery_horizontal_out_normal_charge_bg</item>
+        <item>@drawable/stat_battery_horizontal_out_fast_charge_bg</item>
+        <item>@drawable/stat_battery_horizontal_out_wireless_normal_charge_bg</item>
+        <item>@drawable/stat_battery_horizontal_out_wireless_fast_charge_bg</item>
+    </array>
+    <array name="battery_options">
+        <item>Always show percentage</item>
+        <item>Show percentage when charging (default)</item>
+        <item>Don\'t show this icon</item>
+    </array>
+    <array name="battery_vertical_charge_icon">
+        <item>@drawable/stat_battery_vertical_normal_charge</item>
+        <item>@drawable/stat_battery_vertical_fast_charge</item>
+        <item>@drawable/stat_battery_vertical_normal_charge</item>
+        <item>@drawable/stat_battery_vertical_fast_charge</item>
+    </array>
+    <array name="batterymeter_color_levels">
+        <item>20</item>
+        <item>100</item>
+    </array>
+    <array name="batterymeter_color_values">
+        <item>?android:attr/colorError</item>
+        <item>@android:color/white</item>
+    </array>
+    <array name="bluetooth_audio_active_device_summaries">
+        <item />
+        <item>, active</item>
+        <item>, active (media)</item>
+        <item>, active (phone)</item>
+    </array>
+    <array name="bt_icon_bg_colors">
+        <item>@color/bt_color_bg_1</item>
+        <item>@color/bt_color_bg_2</item>
+        <item>@color/bt_color_bg_3</item>
+        <item>@color/bt_color_bg_4</item>
+        <item>@color/bt_color_bg_5</item>
+        <item>@color/bt_color_bg_6</item>
+        <item>@color/bt_color_bg_7</item>
+    </array>
+    <array name="bt_icon_fg_colors">
+        <item>@color/bt_color_icon_1</item>
+        <item>@color/bt_color_icon_2</item>
+        <item>@color/bt_color_icon_3</item>
+        <item>@color/bt_color_icon_4</item>
+        <item>@color/bt_color_icon_5</item>
+        <item>@color/bt_color_icon_6</item>
+        <item>@color/bt_color_icon_7</item>
+    </array>
+    <array name="buffer_size_names">
+        <item>@string/eight_thousand_kb</item>
+        <item>@string/sixteen_thousand_kb</item>
+        <item>@string/thirtytwo_thousand_kb</item>
+        <item>@string/sixtyfive_thousand_kb</item>
+    </array>
+    <array name="buffer_size_values">
+        <item>8192</item>
+        <item>@string/default_buffer_size</item>
+        <item>32768</item>
+        <item>65536</item>
+    </array>
+    <array name="carrierId_2032_iconOverrides">
+        <item>5G_PLUS</item>
+        <item>@drawable/ic_5g_plus_mobiledata_default</item>
+    </array>
+    <array name="carrier_2032_5g_plus">
+        <item>2032</item>
+        <item>@string/data_connection_5g_plus_carrier_2032</item>
+    </array>
+    <array name="clock_options">
+        <item>Show hours, minutes, and seconds</item>
+        <item>Show hours and minutes (default)</item>
+        <item>Don\'t show this icon</item>
+    </array>
+    <array name="color_curved_display_pic_names_blue">
+        <item>@drawable/aod_notification_light_blue_left</item>
+        <item>@drawable/aod_notification_light_blue_right</item>
+    </array>
+    <array name="color_curved_display_pic_names_gold">
+        <item>@drawable/aod_notification_light_gold_left</item>
+        <item>@drawable/aod_notification_light_gold_right</item>
+    </array>
+    <array name="color_curved_display_pic_names_none">
+        <item>@drawable/aod_notification_light_none_left</item>
+        <item>@drawable/aod_notification_light_none_right</item>
+    </array>
+    <array name="color_curved_display_pic_names_red">
+        <item>@drawable/aod_notification_light_red_left</item>
+        <item>@drawable/aod_notification_light_red_right</item>
+    </array>
+    <array name="config_additionalSystemUIServiceComponents">
+    </array>
+    <array name="config_appToWebFirstRunPromptExemptPackages">
+    </array>
+    <array name="config_appsSupportMultiInstancesSplit">
+    </array>
+    <array name="config_cameraLaunchGestureVibePattern">
+        <item>0</item>
+        <item>400</item>
+    </array>
+    <array name="config_collapsed_statusbar_icon_blocklist">
+        <item>@string/status_bar_volte</item>
+        <item>@string/status_bar_vowifi</item>
+    </array>
+    <array name="config_communalWidgetAllowlist">
+    </array>
+    <array name="config_controlsPreferredPackages">
+        <item>com.google.android.apps.chromecast.app</item>
+    </array>
+    <array name="config_customMadeSystemUIService">
+        <item>com.oplus.systemui.opthreekey.dagger.OpThreekeyUI</item>
+    </array>
+    <array name="config_cutoutDrawableId">
+        <item>oplus_rc_cutout</item>
+        <item>oplus_rc_cutout</item>
+    </array>
+    <array name="config_doze_brightness_sensor_to_brightness">
+        <item>-1</item>
+        <item>2</item>
+        <item>5</item>
+        <item>27</item>
+        <item>28</item>
+    </array>
+    <array name="config_doze_brightness_sensor_to_scrim_opacity">
+        <item>-1</item>
+        <item>0</item>
+        <item>0</item>
+        <item>0</item>
+        <item>0</item>
+    </array>
+    <array name="config_doze_brightness_sensor_to_wallpaper_scrim_opacity">
+        <item>-1</item>
+        <item>0</item>
+        <item>0</item>
+        <item>0</item>
+        <item>0</item>
+    </array>
+    <array name="config_face_acquire_device_entry_ignorelist">
+    </array>
+    <array name="config_face_auth_props">
+    </array>
+    <array name="config_face_auth_wake_up_triggers">
+        <item>1</item>
+        <item>4</item>
+        <item>6</item>
+        <item>7</item>
+        <item>9</item>
+        <item>12</item>
+        <item>15</item>
+        <item>16</item>
+        <item>17</item>
+    </array>
+    <array name="config_face_help_msgs_defer_until_timeout">
+    </array>
+    <array name="config_face_help_msgs_ignore">
+        <item>20</item>
+        <item>23</item>
+        <item>24</item>
+    </array>
+    <array name="config_face_help_msgs_when_fingerprint_enrolled">
+        <item>3</item>
+        <item>10</item>
+        <item>25</item>
+        <item>26</item>
+    </array>
+    <array name="config_face_help_msgs_when_fingerprint_enrolled_unfolded">
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+        <item>25</item>
+        <item>26</item>
+    </array>
+    <array name="config_fingerprint_listen_on_occluding_activity_packages">
+    </array>
+    <array name="config_inner_face_auth_props">
+    </array>
+    <array name="config_keyguardQuickAffordanceDefaults">
+        <item>bottom_start:pictorial</item>
+        <item>bottom_end:camera</item>
+    </array>
+    <array name="config_keyguardQuickAffordanceKey">
+        <item>pictorial</item>
+        <item>flashlight</item>
+        <item>none</item>
+    </array>
+    <array name="config_keyguardQuickAffordanceOTADefaults">
+        <item>bottom_start:pictorial</item>
+        <item>bottom_end:camera</item>
+    </array>
+    <array name="config_keyguardQuickAffordanceSlots">
+        <item>bottom_start:1</item>
+        <item>bottom_end:1</item>
+    </array>
+    <array name="config_keyguard_statusbar_icon_blocklist">
+        <item>@string/status_bar_secure_pay</item>
+        <item>@string/status_bar_scenario_assistant</item>
+        <item>@string/status_bar_volte</item>
+        <item>@string/status_bar_vowifi</item>
+    </array>
+    <array name="config_notification_snooze_times">
+        <item>15</item>
+        <item>30</item>
+        <item>60</item>
+        <item>120</item>
+    </array>
+    <array name="config_override_carrier_5g_plus">
+        <item>@array/carrier_2032_5g_plus</item>
+    </array>
+    <array name="config_panoramic_aod_brightness_nit">
+        <item>6</item>
+        <item>42</item>
+        <item>53</item>
+        <item>61</item>
+        <item>64</item>
+        <item>68</item>
+        <item>76</item>
+        <item>82</item>
+        <item>90</item>
+        <item>97</item>
+        <item>104</item>
+        <item>112</item>
+        <item>119</item>
+        <item>127</item>
+        <item>131</item>
+        <item>140</item>
+        <item>144</item>
+        <item>152</item>
+        <item>158</item>
+        <item>166</item>
+        <item>171</item>
+        <item>209</item>
+        <item>249</item>
+        <item>294</item>
+        <item>305</item>
+        <item>323</item>
+    </array>
+    <array name="config_pluginAllowlist">
+        <item>com.android.systemui</item>
+        <item>com.oplus.systemui.plugins</item>
+    </array>
+    <array name="config_qs_statusbar_icon_blocklist">
+        <item>@string/status_bar_secure_pay</item>
+        <item>@string/status_bar_dynamic_info</item>
+        <item>@string/status_bar_location</item>
+        <item>@string/status_bar_scenario_assistant</item>
+    </array>
+    <array name="config_quickSettingsAutoAdd">
+        <item>accessibility_font_scaling_has_been_changed:font_scaling</item>
+        <item>wind_down_first_time_setup:custom(com.google.android.apps.wellbeing/.screen.ui.GrayscaleTileService)</item>
+        <item>focus_mode_first_time_setup:custom(com.google.android.apps.wellbeing/.focusmode.quicksettings.FocusModeTileService)</item>
+    </array>
+    <array name="config_quickSettingsHearingDevicesRelatedToolIcon">
+    </array>
+    <array name="config_quickSettingsHearingDevicesRelatedToolName">
+    </array>
+    <array name="config_roundedCornerBottomLeftDrawableId">
+        <item>oplus_rc_fold_bottom_left</item>
+        <item>oplus_rc_bottom_left</item>
+    </array>
+    <array name="config_roundedCornerBottomRightDrawableId">
+        <item>oplus_rc_fold_bottom_right</item>
+        <item>oplus_rc_bottom_right</item>
+    </array>
+    <array name="config_roundedCornerTopLeftDrawableId">
+        <item>oplus_rc_fold_top_left</item>
+        <item>oplus_rc_top_left</item>
+    </array>
+    <array name="config_roundedCornerTopRightDrawableId">
+        <item>oplus_rc_fold_top_right</item>
+        <item>oplus_rc_top_right</item>
+    </array>
+    <array name="config_satellite_ready_blocklist">
+        <item>@string/status_bar_network_speed</item>
+        <item>@string/status_bar_nosim_all</item>
+        <item>@string/status_bar_nosim_one</item>
+        <item>@string/status_bar_nosim_two</item>
+        <item>@string/status_bar_mobile</item>
+        <item>@string/status_bar_airplane_slot</item>
+    </array>
+    <array name="config_statusBarIcons">
+        <item>@string/status_bar_logging</item>
+        <item>@string/status_bar_hotspot</item>
+        <item>@string/status_bar_data_saver</item>
+        <item>@string/status_bar_cast</item>
+        <item>@string/status_bar_connected_display</item>
+        <item>@string/status_bar_vpn</item>
+        <item>@string/status_bar_nfc</item>
+        <item>@string/status_bar_headset</item>
+        <item>@string/status_bar_high_performance</item>
+        <item>@string/status_bar_alarm_clock</item>
+        <item>@string/status_bar_volume</item>
+        <item>@string/status_bar_bluetooth</item>
+        <item>@string/status_bar_sos</item>
+        <item>@string/status_bar_location</item>
+        <item>@string/status_bar_microphone</item>
+        <item>@string/status_bar_camera</item>
+        <item>@string/status_bar_rotate</item>
+        <item>@string/status_bar_ime</item>
+        <item>@string/status_bar_sync_failing</item>
+        <item>@string/status_bar_sync_active</item>
+        <item>@string/status_bar_tty</item>
+        <item>@string/status_bar_speakerphone</item>
+        <item>@string/status_bar_cdma_eri</item>
+        <item>@string/status_bar_data_connection</item>
+        <item>@string/status_bar_phone_evdo_signal</item>
+        <item>@string/status_bar_phone_signal</item>
+        <item>@string/status_bar_secure</item>
+        <item>@string/status_bar_managed_profile</item>
+        <item>@string/status_bar_mute</item>
+        <item>@string/status_bar_ethernet_slot</item>
+        <item>@string/status_bar_network_speed</item>
+        <item>@string/status_bar_vowifi</item>
+        <item>@string/status_bar_volte</item>
+        <item>@string/status_bar_zen</item>
+        <item>@string/status_bar_oem_satellite</item>
+        <item>@string/status_bar_scenario_assistant</item>
+        <item>@string/status_bar_stacked_mobile</item>
+        <item>@string/status_bar_mobile</item>
+        <item>@string/status_bar_nosim_all</item>
+        <item>@string/status_bar_nosim_one</item>
+        <item>@string/status_bar_nosim_two</item>
+        <item>@string/status_bar_wifi</item>
+        <item>@string/status_bar_dynamic_info</item>
+        <item>@string/status_bar_secure_pay</item>
+        <item>@string/status_bar_privacy_call</item>
+        <item>@string/status_bar_stealth_mode</item>
+        <item>@string/status_bar_airplane_slot</item>
+        <item>@string/status_bar_satellite_slot</item>
+        <item>@string/status_bar_battery</item>
+    </array>
+    <array name="config_statusBarIconsToExclude">
+        <item>?unknown_ref: 1040aef</item>
+        <item>?unknown_ref: 1040ae2</item>
+    </array>
+    <array name="config_systemUIServiceComponentsPerUser">
+        <item>com.android.systemui.util.NotificationChannels</item>
+    </array>
+    <array name="config_tabletqstileblacklist">
+    </array>
+    <array name="config_useActivityLogoForBiometricPrompt">
+    </array>
+    <array name="contents_auto_navi_take_taxi">
+        <item>正在呼叫</item>
+        <item>司机正在赶来</item>
+        <item>司机预计</item>
+        <item>司机已到达上车点</item>
+        <item>行程已开始</item>
+        <item>已到达目的地</item>
+    </array>
+    <array name="coui_number_keyboard_letters">
+        <item />
+        <item>@string/abc</item>
+        <item>@string/def</item>
+        <item>@string/ghi</item>
+        <item>@string/jkl</item>
+        <item>@string/mno</item>
+        <item>@string/pqrs</item>
+        <item>@string/tuv</item>
+        <item>@string/wxyz</item>
+        <item />
+        <item />
+        <item />
+    </array>
+    <array name="coui_theme_arrays_default_patch">
+        <item>@style/COUIOverlay.Theme.Green.Default</item>
+        <item>@style/COUIOverlay.Theme.Red.Default</item>
+        <item>@style/COUIOverlay.Theme.Yellow.Default</item>
+        <item>@style/COUIOverlay.Theme.Blue.Default</item>
+        <item>@style/COUIOverlay.Theme.Orange.Default</item>
+        <item>@style/COUIOverlay.Theme.SkyBlue.Default</item>
+    </array>
+    <array name="coui_theme_arrays_fifth">
+        <item>@style/COUIOverlay.Theme.Green.Fifth</item>
+        <item>@style/COUIOverlay.Theme.Red.Fifth</item>
+        <item>@style/COUIOverlay.Theme.Yellow.Fifth</item>
+        <item>@style/COUIOverlay.Theme.Blue.Fifth</item>
+        <item>@style/COUIOverlay.Theme.Orange.Fifth</item>
+        <item>@style/COUIOverlay.Theme.SkyBlue.Fifth</item>
+    </array>
+    <array name="coui_theme_arrays_first">
+        <item>@style/COUIOverlay.Theme.Green.First</item>
+        <item>@style/COUIOverlay.Theme.Red.First</item>
+        <item>@style/COUIOverlay.Theme.Yellow.First</item>
+        <item>@style/COUIOverlay.Theme.Blue.First</item>
+        <item>@style/COUIOverlay.Theme.Orange.First</item>
+        <item>@style/COUIOverlay.Theme.SkyBlue.First</item>
+    </array>
+    <array name="coui_theme_arrays_fourth">
+        <item>@style/COUIOverlay.Theme.Green.Fourth</item>
+        <item>@style/COUIOverlay.Theme.Red.Fourth</item>
+        <item>@style/COUIOverlay.Theme.Yellow.Fourth</item>
+        <item>@style/COUIOverlay.Theme.Blue.Fourth</item>
+        <item>@style/COUIOverlay.Theme.Orange.Fourth</item>
+        <item>@style/COUIOverlay.Theme.SkyBlue.Fourth</item>
+    </array>
+    <array name="coui_theme_arrays_ids">
+        <item>@array/coui_theme_arrays_first</item>
+        <item>@array/coui_theme_arrays_second</item>
+        <item>@array/coui_theme_arrays_third</item>
+        <item>@array/coui_theme_arrays_fourth</item>
+        <item>@array/coui_theme_arrays_fifth</item>
+    </array>
+    <array name="coui_theme_arrays_second">
+        <item>@style/COUIOverlay.Theme.Green.Second</item>
+        <item>@style/COUIOverlay.Theme.Red.Second</item>
+        <item>@style/COUIOverlay.Theme.Yellow.Second</item>
+        <item>@style/COUIOverlay.Theme.Blue.Second</item>
+        <item>@style/COUIOverlay.Theme.Orange.Second</item>
+        <item>@style/COUIOverlay.Theme.SkyBlue.Second</item>
+    </array>
+    <array name="coui_theme_arrays_single">
+        <item>@style/COUIOverlay.Theme.Single.First</item>
+        <item>@style/COUIOverlay.Theme.Single.Second</item>
+        <item>@style/COUIOverlay.Theme.Single.Third</item>
+        <item>@style/COUIOverlay.Theme.Single.Fourth</item>
+        <item>@style/COUIOverlay.Theme.Single.Fifth</item>
+        <item>@style/COUIOverlay.Theme.Single.Sixth</item>
+        <item>@style/COUIOverlay.Theme.Single.Seventh</item>
+        <item>@style/COUIOverlay.Theme.Single.Eighth</item>
+        <item>@style/COUIOverlay.Theme.Single.Ninth</item>
+        <item>@style/COUIOverlay.Theme.Single.Tenth</item>
+    </array>
+    <array name="coui_theme_arrays_third">
+        <item>@style/COUIOverlay.Theme.Green.Third</item>
+        <item>@style/COUIOverlay.Theme.Red.Third</item>
+        <item>@style/COUIOverlay.Theme.Yellow.Third</item>
+        <item>@style/COUIOverlay.Theme.Blue.Third</item>
+        <item>@style/COUIOverlay.Theme.Orange.Third</item>
+        <item>@style/COUIOverlay.Theme.SkyBlue.Third</item>
+    </array>
+    <array name="danmaku_whitelist">
+        <item>com.tencent.mm</item>
+        <item>com.tencent.mobileqq</item>
+        <item>com.android.mms</item>
+        <item>com.whatsapp</item>
+        <item>org.telegram.messenger</item>
+        <item>com.facebook.orca</item>
+        <item>com.facebook.mlite</item>
+        <item>com.google.android.apps.messaging</item>
+        <item>jp.naver.line.android</item>
+        <item>com.snapchat.android</item>
+        <item>com.whatsapp.w4b</item>
+        <item>com.discord</item>
+        <item>com.zing.zalo</item>
+        <item>com.instagram.android</item>
+    </array>
+    <array name="desktop_windowing_app_handle_education_allowlist_apps">
+    </array>
+    <array name="desktop_windowing_app_to_web_education_allowlist_apps">
+    </array>
+    <array name="doze_brightness_sensor_name_posture_mapping">
+    </array>
+    <array name="doze_single_tap_uses_prox_posture_mapping">
+        <item>1</item>
+        <item>1</item>
+        <item>1</item>
+        <item>1</item>
+    </array>
+    <array name="entryvalues_font_size">
+        <item>0.85</item>
+        <item>1.0</item>
+        <item>1.15</item>
+        <item>1.30</item>
+        <item>1.50</item>
+        <item>1.80</item>
+        <item>2.0</item>
+    </array>
+    <array name="font_size_entry">
+        <item>0.9</item>
+        <item>1.0</item>
+        <item>1.15</item>
+        <item>1.35</item>
+        <item>1.60</item>
+    </array>
+    <array name="fp_ql_default_app">
+        <item>com.coloros.ocrscanner/qf.fake.className.fp_ql_setting_scan_object/3</item>
+        <item>com.eg.android.AlipayGphone/qf.fake.className.alipay_pay/3</item>
+        <item>com.coloros.note/com.nearme.note.main.MainActivity/1</item>
+        <item>com.eg.android.AlipayGphone/qf.fake.className.fp_ql_setting_alipay_traffic/3</item>
+        <item>com.heytap.speechassist/com.heytap.speechassist.launcher.SpeechAssistMainActivity/1</item>
+    </array>
+    <array name="fp_ql_default_app_exp">
+        <item>com.coloros.ocrscanner/qf.fake.className.fp_ql_setting_scan_object/3</item>
+        <item>com.android.settings/com.android.settings.Settings/2/manifest-shortcut-search</item>
+        <item>com.coloros.weather2/com.oplus.weather.main.view.WeatherMainActivity/1</item>
+        <item>com.coloros.calculator/com.android.calculator2.Calculator/1</item>
+        <item>com.coloros.phonemanager/com.oplus.phonemanager.FakeActivity/2/com.oplus.phonemanager.pin_shortcut</item>
+    </array>
+    <array name="fp_ql_default_app_exp_ocr_unsupport">
+        <item>com.oplus.calendar/com.android.calendar.AllInOneActivity/2/create_event</item>
+        <item>com.android.settings/com.android.settings.Settings/2/manifest-shortcut-search</item>
+        <item>com.coloros.weather2/com.oplus.weather.main.view.WeatherMainActivity/1</item>
+        <item>com.coloros.calculator/com.android.calculator2.Calculator/1</item>
+        <item>com.coloros.phonemanager/com.oplus.phonemanager.FakeActivity/2/com.oplus.phonemanager.pin_shortcut</item>
+    </array>
+    <array name="fp_ql_default_app_exp_oneplus">
+        <item>com.coloros.ocrscanner/qf.fake.className.fp_ql_setting_scan_object/3</item>
+        <item>com.android.settings/com.android.settings.Settings/2/manifest-shortcut-search</item>
+        <item>net.oneplus.weather/com.oplus.weather.main.view.WeatherMainActivity/1</item>
+        <item>com.oneplus.calculator/com.android.calculator2.Calculator/1</item>
+        <item>com.oplus.phonemanager/com.oplus.phonemanager.FakeActivity/2/com.oplus.phonemanager.pin_shortcut</item>
+    </array>
+    <array name="fp_ql_default_app_exp_oneplus_ocr_unsupport">
+        <item>com.google.android.calendar/com.android.calendar.AllInOneActivity/2/launcher_shortcuts_shortcut_new_event</item>
+        <item>com.android.settings/com.android.settings.Settings/2/manifest-shortcut-search</item>
+        <item>net.oneplus.weather/com.oplus.weather.main.view.WeatherMainActivity/1</item>
+        <item>com.oneplus.calculator/com.android.calculator2.Calculator/1</item>
+        <item>com.oplus.phonemanager/com.oplus.phonemanager.FakeActivity/2/com.oplus.phonemanager.pin_shortcut</item>
+    </array>
+    <array name="fp_ql_default_app_light">
+        <item>com.coloros.soundrecorder/com.soundrecorder.browsefile.BrowseFile/1</item>
+        <item>com.eg.android.AlipayGphone/qf.fake.className.alipay_pay/3</item>
+        <item>com.heytap.speechassist/com.heytap.speechassist.launcher.SpeechAssistMainActivity/1</item>
+        <item>com.eg.android.AlipayGphone/qf.fake.className.fp_ql_setting_alipay_traffic/3</item>
+        <item>com.coloros.note/com.nearme.note.main.MainActivity/2/new_note</item>
+    </array>
+    <array name="fp_ql_default_recommend_app">
+        <item>com.heytap.speechassist</item>
+        <item>com.coloros.shortcuts</item>
+        <item>com.coloros.note</item>
+        <item>com.oneplus.note</item>
+        <item>com.tencent.mm</item>
+        <item>com.eg.android.AlipayGphone</item>
+    </array>
+    <array name="fp_ql_default_recommend_app_exp">
+        <item>com.google.android.calendar</item>
+        <item>com.google.android.apps.maps</item>
+        <item>com.coloros.calculator</item>
+        <item>com.snapchat.android</item>
+    </array>
+    <array name="heads_up_game_space_whitelist">
+        <item>com.android.calendar</item>
+        <item>com.google.android.calendar</item>
+        <item>com.android.incallui</item>
+        <item>com.coloros.alarmclock</item>
+        <item>com.oneplus.deskclock</item>
+        <item>com.oplus.cosa</item>
+        <item>com.oplus.games</item>
+        <item>com.oplus.screenshot</item>
+        <item>com.google.android.dialer</item>
+    </array>
+    <array name="hearing_device_input_routing_options">
+        <item>Hearing aid microphone</item>
+        <item>This phone\'s microphone</item>
+    </array>
+    <array name="hsu_allow_list_qs_tiles">
+    </array>
+    <array name="is_not_screen_cast_display_name">
+        <item>ActivityPreloadDisplay</item>
+        <item>Mirage_keepalive_display</item>
+    </array>
+    <array name="kgd_chinese_animal_year">
+        <item>鼠年</item>
+        <item>牛年</item>
+        <item>虎年</item>
+        <item>兔年</item>
+        <item>龙年</item>
+        <item>蛇年</item>
+        <item>马年</item>
+        <item>羊年</item>
+        <item>猴年</item>
+        <item>鸡年</item>
+        <item>狗年</item>
+        <item>猪年</item>
+    </array>
+    <array name="kgd_chinese_day_number">
+        <item>初一</item>
+        <item>初二</item>
+        <item>初三</item>
+        <item>初四</item>
+        <item>初五</item>
+        <item>初六</item>
+        <item>初七</item>
+        <item>初八</item>
+        <item>初九</item>
+        <item>初十</item>
+        <item>十一</item>
+        <item>十二</item>
+        <item>十三</item>
+        <item>十四</item>
+        <item>十五</item>
+        <item>十六</item>
+        <item>十七</item>
+        <item>十八</item>
+        <item>十九</item>
+        <item>二十</item>
+        <item>廿一</item>
+        <item>廿二</item>
+        <item>廿三</item>
+        <item>廿四</item>
+        <item>廿五</item>
+        <item>廿六</item>
+        <item>廿七</item>
+        <item>廿八</item>
+        <item>廿九</item>
+        <item>三十</item>
+    </array>
+    <array name="kgd_chinese_dizhi">
+        <item>子</item>
+        <item>丑</item>
+        <item>寅</item>
+        <item>卯</item>
+        <item>辰</item>
+        <item>巳</item>
+        <item>午</item>
+        <item>未</item>
+        <item>申</item>
+        <item>酉</item>
+        <item>戌</item>
+        <item>亥</item>
+    </array>
+    <array name="kgd_chinese_leap_month">
+        <item>闰</item>
+        <item>月</item>
+    </array>
+    <array name="kgd_chinese_month_number">
+        <item>月</item>
+        <item>正</item>
+        <item>二</item>
+        <item>三</item>
+        <item>四</item>
+        <item>五</item>
+        <item>六</item>
+        <item>七</item>
+        <item>八</item>
+        <item>九</item>
+        <item>十</item>
+        <item>十一</item>
+        <item>腊</item>
+    </array>
+    <array name="kgd_chinese_tiangan">
+        <item>甲</item>
+        <item>乙</item>
+        <item>丙</item>
+        <item>丁</item>
+        <item>戊</item>
+        <item>己</item>
+        <item>庚</item>
+        <item>辛</item>
+        <item>壬</item>
+        <item>癸</item>
+    </array>
+    <array name="layout_animated_icon_customization">
+        <item>.primary:@sud_system_primary_light</item>
+    </array>
+    <array name="lockscreen_num_pad_klondike">
+        <item>+</item>
+        <item />
+        <item>ABC</item>
+        <item>DEF</item>
+        <item>GHI</item>
+        <item>JKL</item>
+        <item>MNO</item>
+        <item>PQRS</item>
+        <item>TUV</item>
+        <item>WXYZ</item>
+    </array>
+    <array name="long_trace_duration_names">
+        <item>@string/ten_minutes</item>
+        <item>@string/thirty_minutes</item>
+        <item>@string/one_hour</item>
+        <item>@string/eight_hours</item>
+        <item>@string/twelve_hours</item>
+        <item>@string/twentyfour_hours</item>
+    </array>
+    <array name="long_trace_duration_values">
+        <item>10</item>
+        <item>@string/default_long_trace_duration</item>
+        <item>60</item>
+        <item>480</item>
+        <item>720</item>
+        <item>1440</item>
+    </array>
+    <array name="long_trace_size_names">
+        <item>@string/two_hundred_mb</item>
+        <item>@string/one_gb</item>
+        <item>@string/five_gb</item>
+        <item>@string/ten_gb</item>
+        <item>@string/twenty_gb</item>
+    </array>
+    <array name="long_trace_size_values">
+        <item>200</item>
+        <item>1024</item>
+        <item>5120</item>
+        <item>@string/default_long_trace_size</item>
+        <item>20480</item>
+    </array>
+    <array name="lottie_file_name_array">
+        <item>qs_three_stage_normal_open_lottie.json</item>
+        <item>qs_three_stage_vibrate_lottie.json</item>
+        <item>qs_three_stage_silent_open_lottie.json</item>
+    </array>
+    <array name="low_power_banner_notification_list">
+        <item>com.autonavi.minimap</item>
+        <item>com.tencent.map</item>
+        <item>com.baidu.BaiduMap</item>
+        <item>com.ss.android.ugc.aweme</item>
+        <item>com.smile.gifmaker</item>
+        <item>com.ss.android.article.video</item>
+        <item>com.ss.android.ugc.live</item>
+        <item>com.kuaishou.nebula</item>
+        <item>com.ss.android.ugc.aweme.lite</item>
+        <item>com.duowan.mobile</item>
+        <item>com.kugou.fanxing</item>
+        <item>com.ss.android.ugc.aweme</item>
+        <item>com.duowan.kiwi</item>
+        <item>com.meelive.ingkee</item>
+        <item>com.huajiao</item>
+        <item>com.tencent.now</item>
+        <item>tv.xiaoka.live</item>
+        <item>com.tencent.mm</item>
+        <item>com.tencent.mobileqq</item>
+        <item>com.hpplay.happycast</item>
+        <item>com.apowersoft.mirror</item>
+        <item>com.creative.fastscreen.phone</item>
+    </array>
+    <array name="media_padding_special_packages">
+        <item>com.apple.android.music</item>
+        <item>com.amazon.mp3</item>
+        <item>in.krosbits.musicolet</item>
+        <item>com.kk.xx.music</item>
+    </array>
+    <array name="media_projection_permission_white_list">
+        <item>com.oplus.screenrecorder</item>
+        <item>com.android.dlna.service</item>
+        <item>com.coloros.translate.engine</item>
+        <item>com.coloros.colordirectservice</item>
+        <item>com.heytap.cast</item>
+        <item>com.oplus.logkit</item>
+    </array>
+    <array name="microphone_whitelist">
+        <item>com.oplus.ovoicemanager.wakeup</item>
+    </array>
+    <array name="move_to_first_notification_whitelist">
+        <item>com.tencent.mm</item>
+        <item>com.tencent.mobileqq</item>
+        <item>com.android.mms</item>
+        <item>com.android.incallui</item>
+    </array>
+    <array name="multi_media_app_blacklist">
+        <item>com.heytap.market</item>
+        <item>com.oplus.gtmode</item>
+        <item>com.oplus.battery</item>
+        <item>vStudio.Android.Camera360</item>
+        <item>com.oppo.daydreamvideo</item>
+    </array>
+    <array name="nav_bar_button_values">
+        <item>clipboard</item>
+        <item>key</item>
+        <item>menu_ime</item>
+        <item>space</item>
+    </array>
+    <array name="nav_bar_buttons">
+        <item>Clipboard</item>
+        <item>Keycode</item>
+        <item>Rotate confirm, keyboard switcher</item>
+        <item>None</item>
+    </array>
+    <array name="nav_bar_layouts">
+        <item>Normal</item>
+        <item>Compact</item>
+        <item>Left-leaning</item>
+        <item>Right-leaning</item>
+    </array>
+    <array name="nav_bar_layouts_values">
+        <item>default</item>
+        <item>left;back,home,recent;right</item>
+        <item>left,back,home,recent,right;space;space</item>
+        <item>space;space;left,back,home,recent,right</item>
+    </array>
+    <array name="no_popmenu_package_list">
+        <item>com.os.callservice</item>
+    </array>
+    <array name="notification_top_default_list">
+        <item>com.tencent.mm</item>
+    </array>
+    <array name="ongoing_dismiss_list">
+        <item>com.android.incallui</item>
+        <item>com.android.printspooler</item>
+        <item>com.oplus.screenrecorder</item>
+        <item>com.oplus.cast</item>
+        <item>com.oplus.linker</item>
+        <item>com.oplus.padconnect</item>
+        <item>com.oplus.owork</item>
+        <item>com.oplus.ocar</item>
+        <item>com.coloros.soundrecorder</item>
+        <item>com.oneplus.soundrecorder</item>
+        <item>com.coloros.backuprestore</item>
+        <item>com.heytap.mcs</item>
+        <item>com.android.phone</item>
+        <item>com.coloros.lockassistant</item>
+        <item>com.oplus.olc</item>
+        <item>com.oppo.daydreamvideo</item>
+        <item>com.realme.smartdrive</item>
+    </array>
+    <array name="op_bitmoji_video_whitelist">
+    </array>
+    <array name="pin_to_top_white_list">
+        <item>com.oppo.daydreamvideo|9999</item>
+    </array>
+    <array name="pinyin_map_dict">
+        <item>禅定/CHAN/DING</item>
+    </array>
+    <array name="popup_menu_close_channel_dialog_summaries">
+        <item>@string/notification_popup_menu_tips_close_channel_summary</item>
+        <item>@string/notification_popup_menu_tips_close_notification</item>
+    </array>
+    <array name="popup_menu_close_channel_dialog_title">
+        <item>@string/notification_popup_menu_tips_close_channel_title</item>
+        <item>@string/notification_popup_menu_tips_close_all_title</item>
+    </array>
+    <array name="power_saving_mode_warning_items">
+        <item>@string/power_saving_mode_warning_decrease_brightness</item>
+        <item>@string/power_saving_mode_warning_reduce_automatic_lockscreen_time</item>
+        <item>@string/power_saving_mode_warning_pausing_background_auto_sync</item>
+        <item>@string/power_saving_mode_warning_reduce_screen_resolution</item>
+        <item>@string/power_saving_mode_warning_reduce_screen_refresh_rate</item>
+        <item>@string/power_saving_mode_warning_use_dark_mode</item>
+        <item>@string/power_saving_mode_warning_disable_five_g</item>
+    </array>
+    <array name="proximity_sensor_posture_mapping">
+    </array>
+    <array name="proximity_sensor_secondary_posture_mapping">
+    </array>
+    <array name="qs_default">
+        <item>12</item>
+        <item>12</item>
+        <item>12</item>
+        <item>12</item>
+        <item>12</item>
+    </array>
+    <array name="qs_footer_carrier">
+        <item>10</item>
+        <item>10</item>
+        <item>10</item>
+        <item>10</item>
+        <item>8</item>
+    </array>
+    <array name="qs_footer_date">
+        <item>16</item>
+        <item>16</item>
+        <item>16</item>
+        <item>15</item>
+        <item>14</item>
+    </array>
+    <array name="qs_hl_tile_text_size">
+        <item>14</item>
+        <item>14</item>
+        <item>15</item>
+        <item>13</item>
+        <item>11</item>
+    </array>
+    <array name="qs_oplus_clock_size">
+        <item>16</item>
+        <item>16</item>
+        <item>16</item>
+        <item>14</item>
+        <item>12</item>
+    </array>
+    <array name="qs_oplus_date_size">
+        <item>12</item>
+        <item>12</item>
+        <item>12</item>
+        <item>10</item>
+        <item>8</item>
+    </array>
+    <array name="qs_oplus_security_size">
+        <item>12</item>
+        <item>12</item>
+        <item>12</item>
+        <item>10</item>
+        <item>8</item>
+    </array>
+    <array name="qs_oplus_weather_size">
+        <item>11</item>
+        <item>11</item>
+        <item>11</item>
+        <item>10</item>
+        <item>9</item>
+    </array>
+    <array name="quick_settings_large_tiles_default_split">
+        <item>wifi</item>
+        <item>bt</item>
+        <item>cell</item>
+        <item>cast</item>
+        <item>dnd</item>
+        <item>wallet</item>
+    </array>
+    <array name="quick_settings_tiles_custom_canTips">
+        <item>custom(com.oplus.eyeprotect/.services.EyeProtectTileService)</item>
+        <item>custom(com.oplus.devicesettings/.FanTileService)</item>
+        <item>custom(com.coloros.oshare/com.oplus.oshare.OshareTileService)</item>
+        <item>custom(com.oplus.battery/com.oplus.powermanager.wirelesscharg.WirelessReverseControService)</item>
+        <item>custom(com.oplus.safecenter/.privacy.control.AppLockSwitchTileService)</item>
+        <item>custom(com.oplus.safecenter/.antitheft.service.AntitheftSwitchTileService)</item>
+        <item>custom(com.oplus.screenrecorder/.floatwindow.services.QuickPanelService)</item>
+        <item>custom(com.coloros.floatassistant/.FloatAssistantTileService)</item>
+        <item>custom(com.coloros.phonemanager/com.oplus.phonemanager.voicecallnc.VoiceCallNcTileService)</item>
+        <item>custom(com.google.android.gms/.nearby.sharing.SharingTileService)</item>
+        <item>custom(com.google.android.as/com.google.android.apps.miphone.aiai.captions.quicksetting.CaptionsTileService)</item>
+        <item>custom(com.google.android.apps.wellbeing/.screen.ui.GrayscaleTileService)</item>
+        <item>custom(com.google.android.apps.wellbeing/.focusmode.quicksettings.FocusModeTileService)</item>
+        <item>custom(com.google.android.permissioncontroller/com.android.permissioncontroller.permission.service.v33.SafetyCenterQsTileService)</item>
+        <item>custom(com.oplus.linker/.synergy.service.TVTileService)</item>
+        <item>custom(com.android.settings/com.oplus.partners.dolby.DolbyTileService)</item>
+        <item>custom(com.coloros.sharescreen/.service.ShareScreenTileService)</item>
+        <item>custom(com.oplus.devicesettings/.atmospherelight.AtmosphereLightEffectTileService)</item>
+    </array>
+    <array name="quick_settings_tiles_static_common_mapper">
+        <item>custom(com.android.settings/com.oplus.settings.feature.display.video.Iris5TileService):lris</item>
+        <item>custom(com.android.settings/com.coloros.settings.feature.display.video.Iris5TileService):lris</item>
+        <item>custom(com.android.settings/com.oplus.settings.feature.display.video.OsieTileService):osie</item>
+        <item>custom(com.android.settings/com.coloros.settings.feature.display.video.OsieTileService):osie</item>
+        <item>custom(com.android.settings/com.oplus.settings.feature.display.darkmode.DarkModeTileService):darkmode</item>
+        <item>custom(com.android.settings/com.coloros.settings.feature.display.darkmode.DarkModeTileService):darkmode</item>
+        <item>custom(com.android.settings/com.oplus.settings.feature.display.video.InputMethodTile):inputmethod</item>
+        <item>custom(com.android.settings/com.coloros.settings.feature.display.video.InputMethodTile):inputmethod</item>
+        <item>custom(com.android.settings/com.oplus.settings.feature.display.nightmode.AutoScreenTemperatureTileService):autoscreentemperature</item>
+        <item>custom(com.oplus.eyeprotect/.services.AutoScreenTemperatureTileService):autoscreentemperature</item>
+        <item>custom(com.oplus.eyeprotect/.services.AmbientColorAdaptationTileService):autoscreentemperature</item>
+        <item>custom(com.android.settings/com.coloros.settings.feature.display.nightmode.AutoScreenTemperatureTileService):autoscreentemperature</item>
+        <item>night:custom(com.oplus.eyeprotect/.services.EyeProtectTileService)</item>
+        <item>custom(com.coloros.eyeprotect/com.color.eyeprotect.services.ColorEyeProtectTileService):custom(com.oplus.eyeprotect/.services.EyeProtectTileService)</item>
+        <item>cast:custom(com.oplus.linker/.synergy.service.TVTileService)</item>
+        <item>custom(com.heytap.synergy/.service.TVTileService):custom(com.oplus.linker/.synergy.service.TVTileService)</item>
+        <item>custom(com.oplus.synergy/.service.TVTileService):custom(com.oplus.linker/.synergy.service.TVTileService)</item>
+        <item>custom(com.heytap.synergy/.service.SynergyTileService):custom(com.oplus.linker/.synergy.service.SynergyTileService)</item>
+        <item>custom(com.oplus.synergy/.service.SynergyTileService):custom(com.oplus.linker/.synergy.service.SynergyTileService)</item>
+        <item>custom(com.coloros.safecenter/.privacy.control.AppLockSwitchTileService):custom(com.oplus.safecenter/.privacy.control.AppLockSwitchTileService)</item>
+        <item>phoneantitheft:custom(com.oplus.safecenter/.antitheft.service.AntitheftSwitchTileService)</item>
+        <item>custom(com.coloros.oppoguardelf/com.coloros.powermanager.wirelesscharg.WirelessReverseControService):custom(com.oplus.battery/com.oplus.powermanager.wirelesscharg.WirelessReverseControService)</item>
+        <item>custom(com.coloros.oshare/.OshareTileService):custom(com.coloros.oshare/com.oplus.oshare.OshareTileService)</item>
+        <item>custom(com.android.settings/com.coloros.partners.dolby.DolbyTileService):custom(com.android.settings/com.oplus.partners.dolby.DolbyTileService)</item>
+        <item>custom(com.android.settings/com.oplus.settings.feature.display.atmospherelight.AtmosphereLightEffectTileService):custom(com.oplus.devicesettings/.atmospherelight.AtmosphereLightEffectTileService)</item>
+        <item>custom(com.google.android.apps.wellbeing/.screen.ui.GrayscaleTileService):bedtime</item>
+    </array>
+    <array name="quick_settings_tiles_static_diff_mapper">
+        <item>custom(com.coloros.phonemanager/.voicecallnc.VoiceCallNcTileService):custom(com.coloros.phonemanager/com.oplus.phonemanager.voicecallnc.VoiceCallNcTileService)</item>
+        <item>custom(com.oplus.phonemanager/.voicecallnc.VoiceCallNcTileService):custom(com.coloros.phonemanager/com.oplus.phonemanager.voicecallnc.VoiceCallNcTileService)</item>
+        <item>custom(com.oneplus.oshare/com.oplus.oshare.OshareTileService):custom(com.coloros.oshare/com.oplus.oshare.OshareTileService)</item>
+    </array>
+    <array name="quick_settings_tiles_static_filter">
+        <item>custom(com.bluewhale.vpn.shadowsocks/.bg.TileService)</item>
+        <item>custom(com.oplus.phonemanager/com.oplus.phonemanager.voicecallnc.VoiceCallNcTileService)</item>
+        <item>custom(com.oplus.battery/com.oplus.performance.GTModeTile)</item>
+        <item>custom(com.coloros.oppoguardelf/com.coloros.performance.GTModeTile)</item>
+    </array>
+    <array name="screen_record_color_palette">
+        <item>#8e3e92</item>
+        <item>#232d67</item>
+        <item>#f55e57</item>
+        <item>#4e8ff8</item>
+        <item>#1aa64a</item>
+        <item>#d37b00</item>
+    </array>
+    <array name="services_always_show_magnification_settings">
+        <item>com.android.switchaccess.SwitchAccessService</item>
+        <item>com.google.android.apps.accessibility.voiceaccess.JustSpeakService</item>
+    </array>
+    <array name="sku_need_translate_up_special_symbols">
+        <item>§</item>
+        <item>¡</item>
+        <item>¿</item>
+    </array>
+    <array name="sku_numeric_keyboard_special_symbol">
+        <item>*</item>
+        <item>-</item>
+        <item>@</item>
+        <item>$</item>
+    </array>
+    <array name="super_power_space_whitelist">
+        <item>com.android.calendar</item>
+        <item>com.coloros.note</item>
+        <item>com.coloros.alarmclock</item>
+        <item>com.coloros.calendar</item>
+        <item>com.coloros.favorite</item>
+        <item>com.android.mms</item>
+    </array>
+    <array name="system_avater_package_black_list">
+        <item>com.android.mms</item>
+        <item>com.google.android.apps.messaging</item>
+        <item>com.kddi.android.cmail</item>
+        <item>jp.softbank.mb.plusmessage</item>
+    </array>
+    <array name="tile_states_airplane">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </array>
+    <array name="tile_states_alarm">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </array>
+    <array name="tile_states_battery">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </array>
+    <array name="tile_states_bt">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </array>
+    <array name="tile_states_cameratoggle">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </array>
+    <array name="tile_states_cast">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </array>
+    <array name="tile_states_cell">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </array>
+    <array name="tile_states_color_correction">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </array>
+    <array name="tile_states_controls">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </array>
+    <array name="tile_states_dark">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </array>
+    <array name="tile_states_default">
+        <item>@string/tile_unavailable</item>
+        <item>@string/switch_bar_off</item>
+        <item>@string/switch_bar_on</item>
+    </array>
+    <array name="tile_states_desktopeffects">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </array>
+    <array name="tile_states_dnd">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </array>
+    <array name="tile_states_flashlight">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </array>
+    <array name="tile_states_font_scaling">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </array>
+    <array name="tile_states_hearing_devices">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </array>
+    <array name="tile_states_hotspot">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </array>
+    <array name="tile_states_internet">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </array>
+    <array name="tile_states_inversion">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </array>
+    <array name="tile_states_location">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </array>
+    <array name="tile_states_mictoggle">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </array>
+    <array name="tile_states_modes_dnd">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </array>
+    <array name="tile_states_night">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </array>
+    <array name="tile_states_notes">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </array>
+    <array name="tile_states_onehanded">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </array>
+    <array name="tile_states_qr_code_scanner">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </array>
+    <array name="tile_states_record_issue">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </array>
+    <array name="tile_states_reduce_brightness">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </array>
+    <array name="tile_states_reverse">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </array>
+    <array name="tile_states_rotation">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </array>
+    <array name="tile_states_saver">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </array>
+    <array name="tile_states_screenrecord">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </array>
+    <array name="tile_states_wallet">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </array>
+    <array name="tile_states_wifi">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </array>
+    <array name="tile_states_work">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </array>
+    <array name="toast_text_size">
+        <item>13</item>
+        <item>14</item>
+        <item>14</item>
+        <item>12</item>
+        <item>10</item>
+    </array>
+    <array name="track_event_blacklist">
+        <item>com.tencent.mm</item>
+        <item>com.tencent.mobileqq</item>
+        <item>com.tencent.wework</item>
+        <item>com.android.incallui</item>
+        <item>com.android.systemui</item>
+        <item>com.alibaba.android.rimet</item>
+        <item>com.coloros.securitypermission</item>
+    </array>
+    <array name="updated_bouncer_pin_shapes">
+        <item>@drawable/bouncer_shape_1</item>
+        <item>@drawable/bouncer_shape_2</item>
+        <item>@drawable/bouncer_shape_3</item>
+        <item>@drawable/bouncer_shape_4</item>
+        <item>@drawable/bouncer_shape_5</item>
+        <item>@drawable/bouncer_shape_6</item>
+    </array>
+    <array name="white_channel_list">
+        <item>com.heytap.mcs:excellent recommendation</item>
+    </array>
+    <array name="wifi_status">
+        <item />
+        <item>@string/wifi_scan</item>
+        <item>@string/wifi_Connecting</item>
+        <item>@string/wifi_Verifying_identity</item>
+        <item>@string/wifi_Obtaining_ip_address</item>
+        <item>@string/wifi_Connected</item>
+        <item>@string/wifi_Paused</item>
+        <item>@string/wifi_Disconnecting</item>
+        <item>@string/wifi_Disconnected</item>
+        <item>@string/wifi_Failed</item>
+        <item>@string/wifi_Disabled</item>
+        <item>@string/wifi_Temporarily_closed</item>
+    </array>
+    <array name="wifitrackerlib_wifi_status">
+        <item />
+        <item>Scanning…</item>
+        <item>Connecting…</item>
+        <item>Authenticating…</item>
+        <item>Obtaining IP address…</item>
+        <item>Connected</item>
+        <item>Suspended</item>
+        <item>Disconnecting…</item>
+        <item>Disconnected</item>
+        <item>Unsuccessful</item>
+        <item>Blocked</item>
+        <item>Temporarily avoiding poor connection</item>
+    </array>
+</resources>

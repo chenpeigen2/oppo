@@ -1,0 +1,74 @@
+package com.android.systemui.keyguard.ui.view.layout.sections;
+
+import android.content.res.Resources;
+import android.view.LayoutInflater;
+import android.view.View;
+import android.view.ViewGroup;
+import androidx.constraintlayout.widget.ConstraintLayout;
+import androidx.constraintlayout.widget.ConstraintSet;
+import com.android.systemui.R;
+import com.android.systemui.animation.view.LaunchableLinearLayout;
+import com.android.systemui.keyguard.shared.model.KeyguardSection;
+import com.android.systemui.keyguard.ui.binder.KeyguardSettingsViewBinder;
+import com.android.systemui.keyguard.ui.viewmodel.KeyguardRootViewModel;
+import com.android.systemui.keyguard.ui.viewmodel.KeyguardSettingsMenuViewModel;
+import com.android.systemui.keyguard.ui.viewmodel.KeyguardTouchHandlingViewModel;
+import com.android.systemui.plugins.ActivityStarter;
+import com.android.systemui.statusbar.VibratorHelper;
+import kotlinx.coroutines.DisposableHandle;
+
+/* compiled from: go/retraceme 4af3db2ea527bcd03674ba62c989b6c4123fb8f2965fef6009c964f7d8ada396 */
+/* loaded from: classes3.dex */
+public final class DefaultSettingsPopupMenuSection extends KeyguardSection {
+    private final ActivityStarter activityStarter;
+    private final KeyguardRootViewModel keyguardRootViewModel;
+    private final KeyguardSettingsMenuViewModel keyguardSettingsMenuViewModel;
+    private final KeyguardTouchHandlingViewModel.Factory keyguardTouchHandlingViewModelFactory;
+    private final Resources resources;
+    private DisposableHandle settingsPopupMenuHandle;
+    private final VibratorHelper vibratorHelper;
+
+    public DefaultSettingsPopupMenuSection(Resources resources, KeyguardSettingsMenuViewModel keyguardSettingsMenuViewModel, KeyguardTouchHandlingViewModel.Factory factory, KeyguardRootViewModel keyguardRootViewModel, VibratorHelper vibratorHelper, ActivityStarter activityStarter) {
+        this.resources = resources;
+        this.keyguardSettingsMenuViewModel = keyguardSettingsMenuViewModel;
+        this.keyguardTouchHandlingViewModelFactory = factory;
+        this.keyguardRootViewModel = keyguardRootViewModel;
+        this.vibratorHelper = vibratorHelper;
+        this.activityStarter = activityStarter;
+    }
+
+    @Override // com.android.systemui.keyguard.shared.model.KeyguardSection
+    public void addViews(ConstraintLayout constraintLayout) {
+        View viewInflate = LayoutInflater.from(constraintLayout.getContext()).inflate(R.layout.keyguard_settings_popup_menu, (ViewGroup) constraintLayout, false);
+        viewInflate.setId(R.id.keyguard_settings_button);
+        viewInflate.setVisibility(8);
+        viewInflate.setAlpha(0.0f);
+        constraintLayout.addView((LaunchableLinearLayout) viewInflate);
+    }
+
+    @Override // com.android.systemui.keyguard.shared.model.KeyguardSection
+    public void applyConstraints(ConstraintSet constraintSet) throws Resources.NotFoundException {
+        int dimensionPixelSize = this.resources.getDimensionPixelSize(R.dimen.keyguard_affordance_horizontal_offset);
+        constraintSet.constrainWidth(R.id.keyguard_settings_button, -2);
+        constraintSet.constrainHeight(R.id.keyguard_settings_button, -2);
+        constraintSet.constrainMinHeight(R.id.keyguard_settings_button, this.resources.getDimensionPixelSize(R.dimen.keyguard_affordance_fixed_height));
+        constraintSet.connect(R.id.keyguard_settings_button, 6, 0, 6, dimensionPixelSize);
+        constraintSet.connect(R.id.keyguard_settings_button, 7, 0, 7, dimensionPixelSize);
+        constraintSet.connect(R.id.keyguard_settings_button, 4, 0, 4, this.resources.getDimensionPixelSize(R.dimen.keyguard_affordance_vertical_offset));
+        constraintSet.setVisibilityMode(R.id.keyguard_settings_button, 1);
+    }
+
+    @Override // com.android.systemui.keyguard.shared.model.KeyguardSection
+    public void bindData(ConstraintLayout constraintLayout) {
+        this.settingsPopupMenuHandle = KeyguardSettingsViewBinder.INSTANCE.bind(constraintLayout.requireViewById(R.id.keyguard_settings_button), this.keyguardSettingsMenuViewModel, this.keyguardTouchHandlingViewModelFactory, this.keyguardRootViewModel, this.vibratorHelper, this.activityStarter);
+    }
+
+    @Override // com.android.systemui.keyguard.shared.model.KeyguardSection
+    public void removeViews(ConstraintLayout constraintLayout) {
+        DisposableHandle disposableHandle = this.settingsPopupMenuHandle;
+        if (disposableHandle != null) {
+            disposableHandle.dispose();
+        }
+        ExtensionsKt.removeView(constraintLayout, R.id.keyguard_settings_button);
+    }
+}
